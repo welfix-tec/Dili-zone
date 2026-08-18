@@ -122,9 +122,9 @@
     }
 
     .header-top {
-      background: linear-gradient(135deg, var(--navy-dk), var(--navy) 60%, #1a3a8c);
+      background: transparent;
       padding: 9px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.07)
+      border-bottom: none;
     }
 
     .ht-inner {
@@ -171,10 +171,10 @@
     }
 
     .header-main {
-      background: rgba(15, 26, 74, 0.97);
+      background: transparent;
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.07)
+      border-bottom: none;
     }
 
     .hm-inner {
@@ -440,12 +440,14 @@
 ====================================================== */
     .hero {
       min-height: 560px;
-      padding: 80px 20px;
+      padding: calc(80px + 108px) 20px 80px; /* preserve hero spacing while allowing it to extend behind the fixed header */
+      margin-top: -108px; /* lift hero so its background extends behind the fixed header */
       position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
-      overflow: hidden
+      overflow: hidden;
+      z-index: 0;
     }
 
     .hero-bg {
@@ -2609,7 +2611,7 @@
     }
 
     header.scrolled {
-      background: rgba(26, 42, 108, .97);
+      background: rgba(11, 22, 64, .97);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       box-shadow: 0 2px 24px rgba(0, 0, 0, .18);
@@ -2631,12 +2633,12 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: var(--font-d);
+      font-family: 'Syne', sans-serif;
       font-weight: 800;
       font-size: 1.1rem;
       color: var(--navy);
       flex-shrink: 0;
-      transition: transform .3s var(--spring)
+      transition: transform .3s var(--bounce)
     }
 
     .logo-container:hover .logo-icon {
@@ -2644,7 +2646,7 @@
     }
 
     .site-title {
-      font-family: var(--font-d);
+      font-family: 'Syne', sans-serif;
       font-size: clamp(1.3rem, 2.5vw, 1.7rem);
       font-weight: 800;
       color: white;
@@ -2684,29 +2686,25 @@
       background: rgba(255, 255, 255, .1)
     }
 
-    .navbar a.active {
-      color: var(--gold);
-      font-weight: 700;
-    }
-
     .nav-cta {
-      background: var(--red) !important;
+      background: var(--crimson) !important;
       color: white !important;
       padding: .5rem 1.1rem !important;
       border-radius: 24px !important;
       font-weight: 600 !important;
       font-size: .85rem !important;
-      box-shadow: 0 2px 12px rgba(178, 31, 31, .3);
-      transition: background .2s, transform .2s var(--spring), box-shadow .2s !important
+      box-shadow: 0 2px 12px rgba(192, 32, 42, .3);
+      transition: background .2s, transform .2s var(--bounce), box-shadow .2s !important
     }
 
     .nav-cta:hover {
-      background: var(--red-lt) !important;
+      background: var(--crimson-light) !important;
       transform: translateY(-2px) !important;
-      box-shadow: 0 4px 20px rgba(178, 31, 31, .45) !important
+      box-shadow: 0 4px 20px rgba(192, 32, 42, .45) !important
     }
 
     .menu-toggle {
+      z-index: 1000;
       display: none;
       background: none;
       border: none;
@@ -2740,6 +2738,7 @@
 
     @media(max-width:860px) {
       .menu-toggle {
+      z-index: 1000;
         display: flex
       }
 
@@ -3017,25 +3016,17 @@
         <a href="index.html">Home</a>
         <a href="Restaurants.html">Restaurants</a>
         <a href="Accomodation.html">Hotels</a>
-        <a href="Supermarket.html">Supermarkets</a>
+        <a href="supermarkets.html">Supermarkets</a>
         <a href="Services.html">Services</a>
         <a href="industries.html">Industries</a>
         <a href="Shops.html" class="active">Shops</a>
         <a href="#" class="nav-cta" onclick="openVendorModal();return false;">Become a Vendor</a>
       </nav>
     </div>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle menu"><span></span><span></span><span></span></button>
   </header>
 
-  <!-- Breadcrumb -->
-  <div class="breadcrumb-bar">
-    <div class="breadcrumb">
-      <a href="index.html">Home</a><i class="fas fa-chevron-right"></i>
-      <span class="current">Shops</span>
-    </div>
-  </div>
 
   <!-- ════════════════════════════ HERO ════════════════════════════ -->
   <section class="hero">
@@ -3312,11 +3303,11 @@
           <h4>Quick Links</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
-            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="Restaurants.html">Restaurants</a></li>
             <li><a href="Accomodation.html">Hotels</a></li>
-            <li><a href="services.html">Services</a></li>
+            <li><a href="Services.html">Services</a></li>
             <li><a href="industries.html">Industries</a></li>
-            <li><a href="list-your-store.html">List Your Store</a></li>
+            <li><a href="#" onclick="openVendorModal();return false;">List Your Store</a></li>
             <li><a href="about.html">About Dili-Zone</a></li>
           </ul>
         </div>
