@@ -111,9 +111,9 @@
     }
 
     .header-top {
-      background: linear-gradient(135deg, var(--navy-dk), var(--navy) 60%, #1a3a8c);
+      background: transparent;
       padding: 9px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, .07)
+      border-bottom: none;
     }
 
     .ht-inner {
@@ -160,9 +160,9 @@
     }
 
     .header-main {
-      background: rgba(15, 26, 74, .97);
+      background: transparent;
       backdrop-filter: blur(20px);
-      border-bottom: 1px solid rgba(255, 255, 255, .07)
+      border-bottom: none;
     }
 
     .hm-inner {
@@ -388,12 +388,14 @@
     /* HERO */
     .hero {
       min-height: 560px;
-      padding: 80px 20px;
+      padding: calc(80px + 108px) 20px 80px; /* preserve hero spacing while allowing it to extend behind the fixed header */
+      margin-top: -108px; /* lift hero so its background extends behind the fixed header */
       position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
-      overflow: hidden
+      overflow: hidden;
+      z-index: 0;
     }
 
     .hero-bg {
@@ -422,9 +424,9 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(16, 185, 129, .15);
+      background: rgba(2, 42, 29, 0.945);
       border: 1px solid rgba(16, 185, 129, .3);
-      color: #10b981;
+      color: #aeb910;
       padding: 6px 18px;
       border-radius: 100px;
       font-size: 12px;
@@ -1603,7 +1605,7 @@
       position: absolute;
       bottom: 16px;
       left: 16px;
-      background: rgba(16, 185, 129, .9);
+      background: rgba(1, 31, 21, 0.9);
       color: white;
       padding: 5px 14px;
       border-radius: 100px;
@@ -2876,7 +2878,206 @@
 
     @media(max-width:400px) {
       .prod-grid {
-        grid-template-columns: 1fr
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* STANDARDIZED HEADER */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 0 clamp(1.2rem, 4vw, 3rem);
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background .4s var(--ease), box-shadow .4s, height .3s;
+      background: rgba(16, 185, 129, 0);
+      box-shadow: 0 2px 16px rgba(16, 185, 129, .18);
+    }
+
+    header.scrolled {
+      background:  rgba(11, 22,64, .97);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 2px 24px rgba(16, 185, 129, .25);
+      height: 62px;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .logo-icon {
+      width: 38px;
+      height: 38px;
+      background: var(--gold);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--navy);
+      flex-shrink: 0;
+      transition: transform .3s var(--ease-bounce);
+    }
+
+    .logo-container:hover .logo-icon {
+      transform: rotate(-8deg) scale(1.08);
+    }
+
+    .site-title {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+      font-weight: 800;
+      color: white;
+      letter-spacing: -.5px;
+    }
+
+    .site-title span {
+      color: var(--gold);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .navbar {
+      display: flex;
+      gap: .2rem;
+      list-style: none;
+    }
+
+    .navbar a {
+      color: rgba(255, 255, 255, .96);
+      text-decoration: none;
+      font-size: .88rem;
+      font-weight: 600;
+      padding: .45rem .85rem;
+      border-radius: 6px;
+      letter-spacing: .2px;
+      transition: color .2s, background .2s;
+      white-space: nowrap;
+    }
+
+    .navbar a:hover {
+      color: white;
+      background: rgba(255, 255, 255, .12);
+    }
+
+    .nav-cta {
+      background: var(--red) !important;
+      color: white !important;
+      padding: .5rem 1.1rem !important;
+      border-radius: 24px !important;
+      font-weight: 600 !important;
+      font-size: .85rem !important;
+      box-shadow: 0 2px 12px rgba(178, 31, 31, .3);
+      transition: background .2s, transform .2s var(--spring), box-shadow .2s !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--red-lt) !important;
+      transform: translateY(-2px) !important;
+      box-shadow: 0 4px 20px rgba(178, 31, 31, .45) !important;
+    }
+
+    .menu-toggle {
+      z-index: 1000;
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      flex-direction: column;
+      gap: 5px;
+      padding: 4px;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: white;
+      border-radius: 2px;
+      transition: all .3s var(--ease);
+    }
+
+    .menu-toggle.open span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .menu-toggle.open span:nth-child(2) {
+      opacity: 0;
+      transform: translateX(-8px);
+    }
+
+    .menu-toggle.open span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .nav-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, .45);
+      backdrop-filter: blur(2px);
+      z-index: 998;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .3s ease;
+    }
+
+    .nav-overlay.open {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    @media(max-width:1100px) {
+      .nav-wrapper {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: min(320px, 85vw);
+        background: rgb(16, 185, 129);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 5rem 1.4rem 2rem;
+        transform: translateX(100%);
+        transition: transform .4s var(--ease);
+        z-index: 999;
+        box-shadow: -8px 0 40px rgba(0, 0, 0, .3);
+      }
+
+      .nav-wrapper.open {
+        transform: translateX(0);
+      }
+
+      .navbar {
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+      }
+
+      .navbar a {
+        width: 100%;
+        font-size: 1rem;
+        padding: .75rem .5rem;
+        border-radius: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, .08);
+      }
+
+      .menu-toggle {
+        display: flex;
       }
     }
   </style>
@@ -2884,53 +3085,38 @@
 
 <body>
 
+  <div class="nav-overlay" id="navOverlay"></div>
+
   <!-- HEADER -->
-  <div id="header">
-    <div class="header-top">
-      <div class="ht-inner">
-        <div class="left">
-          <span><i class="fas fa-phone"></i>+250780491406</span>
-          <span><i class="fas fa-envelope"></i>info&#64;dilizone.com</span>
-          <span><i class="fas fa-truck"></i>Free delivery over Rwf 50,000</span>
-        </div>
-        <div class="right"><a href="#" class="active">EN</a><a href="#">KIN</a><a href="#">FR</a></div>
-      </div>
+  <header id="mainHeader">
+    <a href="index.html" class="logo-container">
+      <div class="logo-icon">DZ</div>
+      <span class="site-title">Dili<span>-Zone</span></span>
+    </a>
+    <div class="nav-wrapper" id="navWrapper">
+      <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="Restaurants.html">Restaurants</a>
+        <a href="Accomodation.html">Hotels</a>
+        <a href="supermarkets.html" class="active">Supermarkets</a>
+        <a href="Services.html">Services</a>
+        <a href="industries.html">Industries</a>
+        <a href="Shops.html">Shops</a>
+        <a href="#" class="nav-cta" onclick="openVendorModal();return false;">Become a Vendor</a>
+      </nav>
     </div>
-    <div class="header-main">
-      <div class="hm-inner">
-        <a href="/" class="logo">
-          <div class="logo-mark">D</div>
-          <div class="logo-text">
-            <div class="main">Dili-Zone</div>
-            <div class="sub">Your City Guide</div>
-          </div>
-        </a>
-        <nav class="main-nav">
-          <a href="index.html">Home</a><a href="restaurants.html">Restaurants</a><a href="Accomodation.html">Hotels</a>
-          <a href="Supermarket.html" class="active">Supermarkets</a><a href="services.html">Services</a>
-          <a href="industries.html">Industries</a><a href="Shops.html">Shops</a>
-        </nav>
-        <div class="header-right">
-          <button class="btn-hdr-cta" onclick="openVendorModal()"><i class="fas fa-store"
-              style="margin-right:7px;font-size:11px"></i>List Store</button>
-          <button class="hamburger" id="hbg"><span></span><span></span><span></span></button>
-        </div>
-      </div>
-    </div>
-  </div>
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </header>
   <nav class="mob-menu" id="mobMenu">
     <a href="index.html"><i class="fas fa-home"></i>Home</a><a href="Restaurants.html"><i
         class="fas fa-utensils"></i>Restaurants</a>
-    <a href="Accomodation.html"><i class="fas fa-bed"></i>Hotels</a><a href="Supermarket.html" class="active"><i
+    <a href="Accomodation.html"><i class="fas fa-bed"></i>Hotels</a><a href="supermarkets.html" class="active"><i
         class="fas fa-shopping-basket"></i>Supermarkets</a>
     <a href="Services.html"><i class="fas fa-concierge-bell"></i>Services</a><a href="industries.html"><i
         class="fas fa-industry"></i>Industries</a><a href="Shops.html"><i class="fas fa-store"></i>Shops</a>
   </nav>
   <div class="mob-ov" id="mobOv"></div>
-  <div class="breadcrumb-bar">
-    <div class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span
-        class="current">Supermarkets</span></div>
-  </div>
 
   <!-- HERO -->
   <section class="hero">
@@ -3132,7 +3318,7 @@
           <h4>Discover</h4>
           <ul>
             <li><a href="supermarkets.html">Supermarkets</a></li>
-            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="Restaurants.html">Restaurants</a></li>
             <li><a href="Accomodation.html">Hotels</a></li>
             <li><a href="industries.html">Industries</a></li>
             <li><a href="Shops.html">Shops</a></li>
@@ -3530,6 +3716,12 @@
       });
     });
 
+    /* ── HEADER SCROLL ── */
+    const header = document.getElementById('mainHeader');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
     /* ── SCROLL ANIM ── */
     function initScrollAnim() {
       const ob = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); ob.unobserve(e.target); } }), { threshold: .08, rootMargin: '0px 0px -40px 0px' });
@@ -3538,10 +3730,39 @@
 
     /* ── HAMBURGER ── */
     function initHamburger() {
-      const hbg = document.getElementById('hbg'), mm = document.getElementById('mobMenu'), mo = document.getElementById('mobOv');
-      const t = () => { hbg.classList.toggle('open'); mm.classList.toggle('open'); mo.classList.toggle('open'); document.body.style.overflow = mm.classList.contains('open') ? 'hidden' : ''; };
-      hbg.addEventListener('click', t); mo.addEventListener('click', t);
-      mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { hbg.classList.remove('open'); mm.classList.remove('open'); mo.classList.remove('open'); document.body.style.overflow = ''; }));
+      const toggle = document.getElementById('menuToggle');
+      const navWrapper = document.getElementById('navWrapper');
+      const overlay = document.getElementById('navOverlay');
+      const mobMenu = document.getElementById('mobMenu');
+      const mobOv = document.getElementById('mobOv');
+
+      if (!toggle) return;
+
+      const closeMenu = () => {
+        toggle.classList.remove('open');
+        if (navWrapper) navWrapper.classList.remove('open');
+        if (overlay) overlay.classList.remove('open');
+        if (mobMenu) mobMenu.classList.remove('open');
+        if (mobOv) mobOv.classList.remove('open');
+        document.body.style.overflow = '';
+      };
+
+      const toggleMenu = () => {
+        toggle.classList.toggle('open');
+        if (navWrapper) navWrapper.classList.toggle('open');
+        if (overlay) overlay.classList.toggle('open');
+        if (mobMenu) mobMenu.classList.toggle('open');
+        if (mobOv) mobOv.classList.toggle('open');
+        document.body.style.overflow = (navWrapper && navWrapper.classList.contains('open')) || (mobMenu && mobMenu.classList.contains('open')) ? 'hidden' : '';
+      };
+
+      toggle.addEventListener('click', toggleMenu);
+      if (overlay) overlay.addEventListener('click', closeMenu);
+      if (mobOv) mobOv.addEventListener('click', closeMenu);
+
+      document.querySelectorAll('.navbar a, .mob-menu a').forEach(a => {
+        a.addEventListener('click', closeMenu);
+      });
     }
 
     /* ── BTT ── */
