@@ -153,20 +153,20 @@
       left: 0;
       right: 0;
       z-index: 1000;
-      height: 70px;
       padding: 0 clamp(1.2rem, 4vw, 3rem);
+      height: 72px;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      transition: background .4s var(--ease), box-shadow .4s, height .3s;
       background: transparent;
-      transition: background .4s var(--ease-out), box-shadow .4s var(--ease-out), height .3s;
     }
 
     header.scrolled {
       background: rgba(11, 22, 64, .97);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      box-shadow: 0 2px 24px rgba(0, 0, 0, .2);
+      box-shadow: 0 2px 24px rgba(0, 0, 0, .18);
       height: 62px;
     }
 
@@ -178,16 +178,16 @@
     }
 
     .logo-icon {
-      width: 36px;
-      height: 36px;
-      border-radius: 9px;
+      width: 38px;
+      height: 38px;
       background: var(--gold);
+      border-radius: 10px;
       display: flex;
       align-items: center;
       justify-content: center;
       font-family: 'Syne', sans-serif;
       font-weight: 800;
-      font-size: 1rem;
+      font-size: 1.1rem;
       color: var(--navy);
       flex-shrink: 0;
       transition: transform .3s var(--ease-bounce);
@@ -199,7 +199,7 @@
 
     .site-title {
       font-family: 'Syne', sans-serif;
-      font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+      font-size: clamp(1.3rem, 2.5vw, 1.7rem);
       font-weight: 800;
       color: white;
       letter-spacing: -.5px;
@@ -212,6 +212,7 @@
     .nav-wrapper {
       display: flex;
       align-items: center;
+      gap: 1.5rem;
     }
 
     .navbar {
@@ -223,12 +224,13 @@
     .navbar a {
       color: rgba(255, 255, 255, .82);
       text-decoration: none;
-      font-size: .86rem;
+      font-size: .88rem;
       font-weight: 500;
-      padding: .44rem .85rem;
+      padding: .45rem .85rem;
       border-radius: 6px;
-      white-space: nowrap;
+      letter-spacing: .2px;
       transition: color .2s, background .2s;
+      white-space: nowrap;
     }
 
     .navbar a:hover {
@@ -236,11 +238,25 @@
       background: rgba(255, 255, 255, .1);
     }
 
-    .navbar a.active {
-      color: var(--gold);
+    .nav-cta {
+      background: var(--crimson) !important;
+      color: white !important;
+      padding: .5rem 1.1rem !important;
+      border-radius: 24px !important;
+      font-weight: 600 !important;
+      font-size: .85rem !important;
+      box-shadow: 0 2px 12px rgba(192, 32, 42, .3);
+      transition: background .2s, transform .2s var(--bounce), box-shadow .2s !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--crimson-light) !important;
+      transform: translateY(-2px) !important;
+      box-shadow: 0 4px 20px rgba(192, 32, 42, .45) !important;
     }
 
     .menu-toggle {
+      z-index: 1000;
       display: none;
       background: none;
       border: none;
@@ -256,7 +272,7 @@
       height: 2px;
       background: white;
       border-radius: 2px;
-      transition: all .3s var(--ease-out);
+      transition: all .3s var(--ease);
     }
 
     .menu-toggle.open span:nth-child(1) {
@@ -292,6 +308,8 @@
     ═══════════════════════════════════════════ */
     .hero-section {
       min-height: 100svh;
+      padding: calc(80px + 72px) clamp(1.2rem, 4vw, 3rem) 80px;
+      margin-top: -72px;
       background:
         linear-gradient(160deg, rgba(0, 0, 0, .75) 0%, rgba(0, 0, 0, .45) 50%, rgba(0, 0, 0, .72) 100%),
         url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat;
@@ -300,6 +318,7 @@
       justify-content: center;
       position: relative;
       overflow: hidden;
+      z-index: 0;
     }
 
     /* animated grain overlay */
@@ -1493,40 +1512,86 @@
        FOOTER
     ═══════════════════════════════════════════ */
     footer {
-      background: var(--navy-dk);
+      background: linear-gradient(160deg, #04091f 0%, #0b1640 28%, #1e0b14 68%, #3a0d18 100%);
       padding: 60px 20px 0;
-      color: rgba(255, 255, 255, 0.65)
+      color: rgba(255, 255, 255, 0.9);
+      position: relative;
+      overflow: hidden;
+    }
+
+    footer::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+      background-size: 28px 28px;
+      pointer-events: none;
+      opacity: 0.65;
     }
 
     .ft-inner {
       max-width: 1200px;
-      margin: 0 auto
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
     }
 
     .ft-grid {
       display: grid;
       grid-template-columns: 2fr 1fr 1fr 1fr;
       gap: 44px;
-      margin-bottom: 48px
+      margin-bottom: 48px;
+      position: relative;
+      z-index: 1;
     }
 
     .ft-logo {
       display: flex;
       align-items: center;
       gap: 10px;
-      margin-bottom: 14px
+      margin-bottom: 14px;
+    }
+
+    .ft-logo .logo-mark {
+      width: 38px;
+      height: 38px;
+      background: var(--gold);
+      color: var(--navy);
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      box-shadow: 0 10px 22px rgba(245, 197, 24, 0.25);
+    }
+
+    .ft-logo .logo-text .main {
+      color: #fff;
+      font-family: 'Syne', sans-serif;
+      font-size: 1.16rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .ft-logo .logo-text .sub {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
     }
 
     .ft-desc {
       font-size: 14px;
       line-height: 1.72;
       margin-bottom: 20px;
-      max-width: 255px
+      max-width: 255px;
+      color: rgba(255, 255, 255, 0.72);
     }
 
     .soc-links {
       display: flex;
-      gap: 8px
+      gap: 8px;
     }
 
     .soc-btn {
@@ -1534,20 +1599,21 @@
       height: 36px;
       border-radius: 9px;
       background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       display: flex;
       align-items: center;
       justify-content: center;
-      color: rgba(255, 255, 255, 0.55);
+      color: rgba(255, 255, 255, 0.82);
       font-size: 13px;
-      transition: all .3s var(--ease)
+      transition: all .3s var(--ease);
     }
 
     .soc-btn:hover {
-      background: var(--red);
-      border-color: var(--red);
+      background: var(--crimson);
+      border-color: var(--crimson);
       color: white;
-      transform: translateY(-2px)
+      transform: translateY(-2px);
+      box-shadow: 0 10px 18px rgba(192, 32, 42, 0.25);
     }
 
     .ft-col h4 {
@@ -1556,7 +1622,7 @@
       color: white;
       letter-spacing: .8px;
       text-transform: uppercase;
-      margin-bottom: 16px
+      margin-bottom: 16px;
     }
 
     .ft-col ul {
@@ -1566,18 +1632,20 @@
     }
 
     .ft-col ul li {
-      margin-bottom: 10px
+      margin-bottom: 10px;
     }
 
     .ft-col a {
       font-size: 14px;
-      color: rgba(255, 255, 255, 0.5);
-      transition: color .2s;
+      color: rgba(255, 255, 255, 0.72);
+      transition: color .2s, padding-left .2s;
       text-decoration: none;
+      display: inline-block;
     }
 
     .ft-col a:hover {
-      color: var(--gold)
+      color: var(--gold);
+      padding-left: 4px;
     }
 
     .ft-contact {
@@ -1585,35 +1653,48 @@
       align-items: flex-start;
       gap: 9px;
       margin-bottom: 12px;
-      font-size: 13px
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.72);
     }
 
     .ft-contact i {
       color: var(--gold);
       font-size: 12px;
       margin-top: 2px;
-      flex-shrink: 0
+      flex-shrink: 0;
+    }
+
+    .ft-contact span,
+    .ft-contact a {
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: none;
+    }
+
+    .ft-contact a:hover {
+      color: var(--gold);
     }
 
     .ft-bot {
-      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
       padding: 20px 0;
       display: flex;
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 12px;
-      font-size: 13px
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.7);
     }
 
+    .ft-bot p,
     .ft-bot a {
-      color: rgba(255, 255, 255, 0.35);
+      color: rgba(255, 255, 255, 0.72);
       transition: color .2s;
       text-decoration: none;
     }
 
     .ft-bot a:hover {
-      color: var(--gold)
+      color: var(--gold);
     }
 
     @media(max-width: 860px) {
@@ -1639,6 +1720,7 @@
     ═══════════════════════════════════════════ */
     @media(max-width:860px) {
       .menu-toggle {
+      z-index: 1000;
         display: flex;
       }
 
@@ -1862,7 +1944,7 @@
 
   <div class="nav-overlay" id="navOverlay"></div>
 
-  <!-- ═══════════════ HEADER ═══════════════ -->
+  <!-- HEADER -->
   <header id="mainHeader">
     <a href="index.html" class="logo-container">
       <div class="logo-icon">DZ</div>
@@ -1873,18 +1955,15 @@
         <a href="index.html">Home</a>
         <a href="Restaurants.html" class="active">Restaurants</a>
         <a href="Accomodation.html">Hotels</a>
-        <a href="Supermarket.html">Supermarkets</a>
+        <a href="supermarkets.html">Supermarkets</a>
         <a href="Services.html">Services</a>
         <a href="industries.html">Industries</a>
         <a href="Shops.html">Shops</a>
-        <a href="#" onclick="openVendorModal();return false;"
-          style="background:var(--crimson);color:white;padding:.44rem .85rem;border-radius:20px;font-weight:700;font-size:.82rem">Partner
-          with Us</a>
+        <a href="#" class="nav-cta" onclick="openVendorModal();return false;">Become a Vendor</a>
       </nav>
     </div>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle menu"><span></span><span></span><span></span></button>
   </header>
 
   <!-- ═══════════════ HERO ═══════════════ -->
@@ -2104,11 +2183,11 @@
           <h4>Quick Links</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
-            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="Restaurants.html">Restaurants</a></li>
             <li><a href="Accomodation.html">Hotels</a></li>
-            <li><a href="services.html">Services</a></li>
+            <li><a href="Services.html">Services</a></li>
             <li><a href="industries.html">Industries</a></li>
-            <li><a href="list-your-store.html" onclick="openVendorModal(); return false;">List Your Store</a></li>
+            <li><a href="#" onclick="openVendorModal();return false;" onclick="openVendorModal(); return false;">List Your Store</a></li>
             <li><a href="#">About Dili-Zone</a></li>
           </ul>
         </div>
