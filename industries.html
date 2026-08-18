@@ -1,21 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Dili-Zone Industries – Discover the best manufacturing, wholesale, and B2B deals in the city.">
-  <title>Industries – Dili-Zone | Citywide Deals &amp; Partners</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dili-Zone Industries â€“ Discover the best manufacturing, wholesale, and B2B deals in the city.">
+<title>Industries â€“ Dili-Zone | Citywide Deals & Partners</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
     /* ======================================================
-   DESIGN TOKENS – Dili-Zone Brand System
+   DESIGN TOKENS â€” Dili-Zone Brand System
 ====================================================== */
     :root {
       --navy: #1a2a6c;
@@ -32,7 +28,6 @@
       --gray-200: #e8eaf0;
       --gray-300: #d0d4e2;
       --gray-400: #9ba3b8;
-      --gray-500: #7a829a;
       --gray-600: #5a6282;
       --gray-800: #2c3350;
       --text: #1e2240;
@@ -123,9 +118,9 @@
     }
 
     .header-top {
-      background: linear-gradient(135deg, var(--navy-dk), var(--navy) 60%, #1a3a8c);
+      background: transparent;
       padding: 9px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.07)
+      border-bottom: none;
     }
 
     .ht-inner {
@@ -172,10 +167,10 @@
     }
 
     .header-main {
-      background: rgba(15, 26, 74, 0.97);
+      background: transparent;
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.07)
+      border-bottom: none;
     }
 
     .hm-inner {
@@ -262,6 +257,42 @@
       flex-shrink: 0
     }
 
+    .btn-cart {
+      position: relative;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: rgba(255, 255, 255, 0.8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all .3s var(--ease)
+    }
+
+    .btn-cart:hover {
+      background: var(--gold);
+      color: var(--navy-dk)
+    }
+
+    .cart-badge {
+      position: absolute;
+      top: -5px;
+      right: -5px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--red);
+      color: white;
+      font-size: 9px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--navy-dk)
+    }
+
     .btn-hdr-cta {
       background: var(--gold);
       color: var(--navy-dk);
@@ -280,15 +311,13 @@
       box-shadow: 0 6px 16px rgba(255, 204, 0, 0.4)
     }
 
-    /* Hamburger */
     .hamburger {
       display: none;
       flex-direction: column;
       gap: 5px;
       background: none;
       border: none;
-      padding: 5px;
-      cursor: pointer
+      padding: 5px
     }
 
     .hamburger span {
@@ -312,9 +341,6 @@
       transform: rotate(-45deg) translate(5px, -5px)
     }
 
-    /* ======================================================
-   MOBILE MENU  (FIX: was missing from HTML entirely)
-====================================================== */
     .mob-menu {
       position: fixed;
       top: 0;
@@ -410,17 +436,20 @@
 ====================================================== */
     .hero {
       min-height: 560px;
-      padding: 80px 20px;
+      padding: calc(80px + 108px) 20px 80px; /* preserve hero spacing while allowing it to extend behind the fixed header */
+      margin-top: -108px; /* lift hero so its background extends behind the fixed header */
       position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
-      overflow: hidden
+      overflow: hidden;
+      z-index: 0;
     }
 
     .hero-bg {
       position: absolute;
       inset: 0;
+      background-image: url('https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=1800&q=85');
       background-size: cover;
       background-position: center
     }
@@ -436,8 +465,7 @@
       position: relative;
       z-index: 2;
       text-align: center;
-      max-width: 760px;
-      width: 100%
+      max-width: 760px
     }
 
     .hero-badge {
@@ -458,7 +486,7 @@
 
     .hero h1 {
       font-family: var(--font-d);
-      font-size: clamp(2rem, 5.5vw, 3.8rem);
+      font-size: clamp(2.2rem, 5.5vw, 3.8rem);
       font-weight: 800;
       color: white;
       line-height: 1.1;
@@ -472,7 +500,7 @@
     }
 
     .hero p {
-      font-size: clamp(.95rem, 2.5vw, 1.15rem);
+      font-size: clamp(1rem, 2.5vw, 1.15rem);
       color: rgba(255, 255, 255, 0.76);
       font-weight: 300;
       margin-bottom: 36px;
@@ -514,8 +542,7 @@
       color: var(--text);
       background: transparent;
       cursor: pointer;
-      padding: 18px 6px 18px 0;
-      width: 100%
+      padding: 18px 6px 18px 0
     }
 
     .hs-input {
@@ -539,8 +566,7 @@
       font-size: 14px;
       color: var(--text);
       background: transparent;
-      padding: 18px 0;
-      min-width: 0
+      padding: 18px 0
     }
 
     .hs-input input::placeholder {
@@ -555,8 +581,7 @@
       font-size: 14px;
       font-weight: 700;
       transition: all .3s var(--ease);
-      flex-shrink: 0;
-      cursor: pointer
+      flex-shrink: 0
     }
 
     .hs-btn:hover {
@@ -613,22 +638,21 @@
       align-items: center;
       justify-content: center;
       gap: 28px;
-      animation: fup .7s .4s var(--ease) both;
-      flex-wrap: wrap
+      animation: fup .7s .4s var(--ease) both
     }
 
-    .hs-stat {
+    .hs {
       text-align: center
     }
 
-    .hs-stat strong {
+    .hs strong {
       display: block;
       font-size: 1.4rem;
       font-weight: 800;
       color: var(--gold)
     }
 
-    .hs-stat span {
+    .hs span {
       font-size: 11px;
       color: rgba(255, 255, 255, 0.55);
       text-transform: uppercase;
@@ -707,7 +731,7 @@
 
     .sec-ttl {
       font-family: var(--font-d);
-      font-size: clamp(1.6rem, 3.5vw, 2.8rem);
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
       font-weight: 800;
       color: var(--text);
       line-height: 1.2;
@@ -719,12 +743,24 @@
       color: var(--red)
     }
 
+    .sec-ttl.lt {
+      color: white
+    }
+
+    .sec-ttl.lt span {
+      color: var(--gold)
+    }
+
     .sec-sub {
       font-size: 1rem;
       font-weight: 300;
       color: var(--gray-600);
       max-width: 520px;
       margin: 0 auto
+    }
+
+    .sec-sub.lt {
+      color: rgba(255, 255, 255, 0.62)
     }
 
     /* Scroll anim */
@@ -761,15 +797,6 @@
 
     .fu.d6 {
       transition-delay: .6s
-    }
-
-    /* ======================================================
-   HOW IT WORKS – 4-column grid with responsive breakpoints
-====================================================== */
-    .how-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 15px
     }
 
     /* ======================================================
@@ -1229,51 +1256,7 @@
     }
 
     /* ======================================================
-   POPULAR / PARTNER CARDS
-====================================================== */
-    .pop-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px
-    }
-
-    .pop-card {
-      background: white;
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      box-shadow: var(--shadow-sm);
-      border: 1.5px solid var(--gray-200);
-      transition: all .35s var(--spring)
-    }
-
-    .pop-card:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-lg);
-      border-color: rgba(26, 42, 108, 0.15)
-    }
-
-    .pop-banner {
-      height: 130px;
-      position: relative;
-      overflow: hidden
-    }
-
-    .pop-banner img {
-      width: 100%;
-      height: 100%;
-      transition: transform .6s var(--ease)
-    }
-
-    .pop-card:hover .pop-banner img {
-      transform: scale(1.05)
-    }
-
-    .pop-body {
-      padding: 26px 16px 16px
-    }
-
-    /* ======================================================
-   PRICE RANGE
+   PRICE RANGE FILTER
 ====================================================== */
     .price-sec {
       background: linear-gradient(135deg, var(--navy-dk), var(--navy));
@@ -1357,87 +1340,104 @@
     }
 
     /* ======================================================
-   NEW ARRIVALS / TENDERS
+   POPULAR STORES
 ====================================================== */
-    .new-scroll {
-      overflow-x: auto;
-      -ms-overflow-style: none;
-      scrollbar-width: none;
-      padding-bottom: 8px
+    .pop-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px
     }
 
-    .new-scroll::-webkit-scrollbar {
-      display: none
-    }
-
-    .new-track {
-      display: flex;
-      gap: 14px;
-      padding: 4px 2px
-    }
-
-    .new-card {
-      flex: 0 0 200px;
+    .pop-card {
       background: white;
-      border-radius: var(--radius);
+      border-radius: var(--radius-lg);
       overflow: hidden;
-      border: 1px solid var(--gray-200);
       box-shadow: var(--shadow-sm);
-      transition: all .3s var(--spring);
-      cursor: pointer
+      border: 1.5px solid var(--gray-200);
+      transition: all .35s var(--spring)
     }
 
-    .new-card:hover {
-      transform: translateY(-5px);
-      box-shadow: var(--shadow-md)
+    .pop-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(26, 42, 108, 0.15)
     }
 
-    .new-img {
-      height: 140px;
+    .pop-banner {
+      height: 130px;
       position: relative;
       overflow: hidden
     }
 
-    .new-img img {
+    .pop-banner img {
       width: 100%;
       height: 100%;
-      transition: transform .5s var(--ease)
+      transition: transform .6s var(--ease)
     }
 
-    .new-card:hover .new-img img {
-      transform: scale(1.07)
+    .pop-card:hover .pop-banner img {
+      transform: scale(1.05)
     }
 
-    .new-badge {
+    .pop-logo-wrap {
       position: absolute;
-      top: 8px;
-      left: 8px;
-      background: var(--gold);
-      color: var(--navy-dk);
-      padding: 3px 8px;
-      border-radius: 5px;
-      font-size: 9px;
-      font-weight: 900;
-      letter-spacing: .5px
+      bottom: -18px;
+      left: 16px
     }
 
-    .new-body {
-      padding: 10px
+    .pop-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 9px;
+      overflow: hidden;
+      border: 2.5px solid white;
+      box-shadow: var(--shadow-sm);
+      background: white
     }
 
-    .new-store {
-      font-size: 9px;
-      font-weight: 700;
-      color: var(--navy);
-      letter-spacing: .8px;
-      text-transform: uppercase
+    .pop-logo img {
+      width: 100%;
+      height: 100%
     }
 
-    .new-name {
-      font-size: .78rem;
-      font-weight: 600;
+    .verified-ico {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      width: 16px;
+      height: 16px;
+      background: var(--navy);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid white
+    }
+
+    .verified-ico i {
+      font-size: 7px;
+      color: white
+    }
+
+    .pop-body {
+      padding: 26px 16px 16px
+    }
+
+    .pop-name {
+      font-size: 1rem;
+      font-weight: 800;
       color: var(--text);
-      margin: 2px 0;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 7px
+    }
+
+    .pop-desc {
+      font-size: 12px;
+      color: var(--gray-600);
+      line-height: 1.6;
+      margin-bottom: 12px;
       display: -webkit-box;
       -webkit-line-clamp: 2;
       line-clamp: 2;
@@ -1445,52 +1445,278 @@
       overflow: hidden
     }
 
-    .new-price {
-      font-size: .85rem;
-      font-weight: 800;
-      color: var(--red)
+    .pop-meta {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 14px;
+      flex-wrap: wrap
+    }
+
+    .pop-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      color: var(--gray-600)
+    }
+
+    .pop-meta-item i {
+      font-size: 10px;
+      color: var(--navy)
+    }
+
+    .pop-meta-item .open-tag {
+      color: var(--green);
+      font-weight: 700
+    }
+
+    .pop-meta-item .closed-tag {
+      color: #ef4444;
+      font-weight: 700
+    }
+
+    .pop-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid var(--gray-200)
+    }
+
+    .viewers {
+      font-size: 11px;
+      color: var(--gray-400);
+      display: flex;
+      align-items: center;
+      gap: 5px
+    }
+
+    .viewers i {
+      color: var(--red);
+      font-size: 10px;
+      animation: pulse-dot 2s infinite
+    }
+
+    .btn-browse {
+      background: linear-gradient(135deg, var(--navy), var(--navy-lt));
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      transition: all .3s var(--ease)
+    }
+
+    .btn-browse:hover {
+      background: linear-gradient(135deg, var(--red), var(--red-lt));
+      transform: scale(1.04)
+    }
+
+    /* Load more */
+    .load-wrap {
+      text-align: center;
+      margin-top: 34px
+    }
+
+    .btn-load {
+      background: white;
+      border: 2px solid var(--navy);
+      color: var(--navy);
+      padding: 13px 36px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      transition: all .3s var(--ease)
+    }
+
+    .btn-load:hover {
+      background: var(--navy);
+      color: white;
+      transform: translateY(-2px)
     }
 
     /* ======================================================
-   GUIDE CARDS
+   CUSTOMER FAVORITES
 ====================================================== */
-    .guide-card {
+    .fav-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px
+    }
+
+    .fav-card {
       background: white;
       border-radius: var(--radius-lg);
-      padding: 32px 28px;
-      text-align: center;
-      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
       border: 1px solid var(--gray-200);
       transition: all .35s var(--spring)
     }
 
-    .guide-card:hover {
-      transform: translateY(-7px);
+    .fav-card:hover {
+      transform: translateY(-6px);
       box-shadow: var(--shadow-lg)
     }
 
-    .guide-ico {
-      width: 60px;
-      height: 60px;
-      border-radius: 16px;
-      margin: 0 auto 18px;
+    .fav-img {
+      height: 200px;
+      position: relative;
+      overflow: hidden
+    }
+
+    .fav-img img {
+      width: 100%;
+      height: 100%;
+      transition: transform .6s var(--ease)
+    }
+
+    .fav-card:hover .fav-img img {
+      transform: scale(1.07)
+    }
+
+    .heart-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: white;
+      border: none;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.5rem
+      font-size: 14px;
+      color: var(--gray-300);
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: all .3s var(--spring);
+      z-index: 1
     }
 
-    .guide-h {
-      font-size: 1.05rem;
+    .heart-btn.active {
+      color: var(--red);
+      transform: scale(1.15)
+    }
+
+    .heart-btn:hover {
+      transform: scale(1.2)
+    }
+
+    .fav-quick {
+      position: absolute;
+      bottom: -40px;
+      left: 0;
+      right: 0;
+      background: rgba(26, 42, 108, 0.9);
+      backdrop-filter: blur(8px);
+      color: white;
+      padding: 10px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 700;
+      transition: bottom .3s var(--ease);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px
+    }
+
+    .fav-card:hover .fav-quick {
+      bottom: 0
+    }
+
+    .stock-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 9px;
       font-weight: 800;
-      color: var(--text);
-      margin-bottom: 8px
+      letter-spacing: .5px
     }
 
-    .guide-p {
-      font-size: .85rem;
-      color: var(--gray-600);
-      line-height: 1.65
+    .in-stock {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: var(--green)
+    }
+
+    .ltd-stock {
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      color: var(--orange)
+    }
+
+    .fav-body {
+      padding: 14px
+    }
+
+    .fav-store {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: .8px;
+      text-transform: uppercase;
+      margin-bottom: 4px
+    }
+
+    .fav-name {
+      font-size: .9rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden
+    }
+
+    .fav-stars {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      margin-bottom: 10px
+    }
+
+    .fav-stars i {
+      font-size: 10px;
+      color: var(--gold)
+    }
+
+    .fav-price {
+      font-size: 1rem;
+      font-weight: 900;
+      color: var(--text);
+      font-family: var(--font-d);
+      margin-bottom: 10px
+    }
+
+    .btn-cart-add {
+      width: 100%;
+      background: var(--navy);
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: all .3s var(--ease)
+    }
+
+    .btn-cart-add:hover {
+      background: var(--red)
+    }
+
+    .btn-cart-add i {
+      font-size: 11px
     }
 
     /* ======================================================
@@ -1565,7 +1791,7 @@
 
     .lb-h {
       font-family: var(--font-d);
-      font-size: clamp(1.6rem, 4vw, 3rem);
+      font-size: clamp(1.8rem, 4vw, 3rem);
       font-weight: 800;
       color: white;
       margin-bottom: 12px
@@ -1649,6 +1875,164 @@
       50% {
         opacity: .4
       }
+    }
+
+    /* ======================================================
+   NEW ARRIVALS
+====================================================== */
+    .new-scroll {
+      overflow-x: auto;
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+      padding-bottom: 8px
+    }
+
+    .new-scroll::-webkit-scrollbar {
+      display: none
+    }
+
+    .new-track {
+      display: flex;
+      gap: 14px;
+      padding: 4px 2px
+    }
+
+    .new-card {
+      flex: 0 0 170px;
+      background: white;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--gray-200);
+      box-shadow: var(--shadow-sm);
+      transition: all .3s var(--spring);
+      cursor: pointer
+    }
+
+    .new-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md)
+    }
+
+    .new-img {
+      height: 140px;
+      position: relative;
+      overflow: hidden
+    }
+
+    .new-img img {
+      width: 100%;
+      height: 100%;
+      transition: transform .5s var(--ease)
+    }
+
+    .new-card:hover .new-img img {
+      transform: scale(1.07)
+    }
+
+    .new-badge {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: var(--gold);
+      color: var(--navy-dk);
+      padding: 3px 8px;
+      border-radius: 5px;
+      font-size: 9px;
+      font-weight: 900;
+      letter-spacing: .5px
+    }
+
+    .new-body {
+      padding: 10px
+    }
+
+    .new-store {
+      font-size: 9px;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: .8px;
+      text-transform: uppercase
+    }
+
+    .new-name {
+      font-size: .78rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 2px 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden
+    }
+
+    .new-price {
+      font-size: .85rem;
+      font-weight: 800;
+      color: var(--red)
+    }
+
+    /* ======================================================
+   SHOPPING GUIDE
+====================================================== */
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px
+    }
+
+    .guide-card {
+      background: white;
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--gray-200);
+      transition: all .35s var(--spring)
+    }
+
+    .guide-card:hover {
+      transform: translateY(-7px);
+      box-shadow: var(--shadow-lg)
+    }
+
+    .guide-ico {
+      width: 60px;
+      height: 60px;
+      border-radius: 16px;
+      margin: 0 auto 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem
+    }
+
+    .guide-ico.a {
+      background: rgba(26, 42, 108, 0.08);
+      color: var(--navy)
+    }
+
+    .guide-ico.b {
+      background: rgba(16, 185, 129, 0.1);
+      color: var(--green)
+    }
+
+    .guide-ico.c {
+      background: rgba(255, 204, 0, 0.15);
+      color: var(--gold-dk)
+    }
+
+    .guide-h {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 8px
+    }
+
+    .guide-p {
+      font-size: .85rem;
+      color: var(--gray-600);
+      line-height: 1.65
     }
 
     /* ======================================================
@@ -1771,7 +2155,7 @@
     }
 
     /* ======================================================
-   FLOATING BUTTONS
+   FLOATING
 ====================================================== */
     #btt {
       position: fixed;
@@ -1807,222 +2191,51 @@
       transform: translateY(-3px)
     }
 
-    /* ======================================================
-   MODALS
-====================================================== */
-    .modal-overlay {
+    .floating-cart {
       position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: rgba(0, 0, 0, 0.65);
-      backdrop-filter: blur(6px);
-      z-index: 2000;
+      bottom: 78px;
+      right: 22px;
+      z-index: 600;
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, var(--red), var(--red-lt));
+      color: white;
+      border: none;
       display: flex;
       align-items: center;
       justify-content: center;
-      opacity: 0;
-      visibility: hidden;
-      transition: all .35s var(--ease);
-      padding: 20px
+      font-size: 17px;
+      box-shadow: 0 8px 24px rgba(178, 31, 31, 0.45);
+      cursor: pointer;
+      transition: all .3s var(--spring)
     }
 
-    .modal-overlay.open {
-      opacity: 1;
-      visibility: visible
+    .floating-cart:hover {
+      transform: scale(1.1) translateY(-3px)
     }
 
-    .modal-content {
-      background: white;
-      border-radius: var(--radius-lg);
-      width: 100%;
-      max-width: 500px;
-      max-height: 90vh;
-      overflow-y: auto;
-      transform: translateY(30px) scale(0.95);
-      transition: all .45s var(--spring);
-      position: relative;
-      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.3)
-    }
-
-    .modal-overlay.open .modal-content {
-      transform: translateY(0) scale(1)
-    }
-
-    .modal-close {
+    .floating-cart .badge {
       position: absolute;
-      top: 20px;
-      right: 20px;
-      background: rgba(0, 0, 0, 0.06);
-      border: none;
-      width: 34px;
-      height: 34px;
+      top: -5px;
+      right: -5px;
+      width: 18px;
+      height: 18px;
       border-radius: 50%;
+      background: var(--gold);
+      color: var(--navy-dk);
+      font-size: 9px;
+      font-weight: 900;
       display: flex;
       align-items: center;
       justify-content: center;
-      cursor: pointer;
-      color: var(--text);
-      transition: all .2s
-    }
-
-    .modal-close:hover {
-      background: var(--red);
-      color: white;
-      transform: scale(1.1)
-    }
-
-    .modal-header {
-      padding: 30px 30px 20px;
-      border-bottom: 1px solid var(--gray-200)
-    }
-
-    .modal-body {
-      padding: 30px
-    }
-
-    .modal-title {
-      font-family: var(--font-d);
-      font-size: 1.5rem;
-      font-weight: 800;
-      color: var(--navy);
-      margin-bottom: 6px
-    }
-
-    .modal-desc {
-      font-size: 13px;
-      color: var(--gray-500);
-      line-height: 1.5
-    }
-
-    .vendor-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px
-    }
-
-    .vendor-item {
-      display: flex;
-      gap: 15px;
-      padding: 15px;
-      border: 1px solid var(--gray-200);
-      border-radius: var(--radius);
-      align-items: center;
-      transition: all 0.2s
-    }
-
-    .vendor-item:hover {
-      border-color: var(--navy);
-      background: rgba(26, 42, 108, 0.03)
-    }
-
-    .vendor-item img {
-      width: 55px;
-      height: 55px;
-      border-radius: 10px;
-      object-fit: cover;
-      border: 1px solid var(--gray-200)
-    }
-
-    .vendor-info {
-      flex: 1
-    }
-
-    .vendor-name {
-      font-weight: 800;
-      color: var(--text);
-      font-size: 1rem;
-      margin-bottom: 2px
-    }
-
-    .vendor-cat {
-      font-size: 10px;
-      color: var(--red);
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.5px
-    }
-
-    .form-group {
-      margin-bottom: 16px
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 12px;
-      font-weight: 700;
-      margin-bottom: 8px;
-      color: var(--navy)
-    }
-
-    .form-control {
-      width: 100%;
-      padding: 13px 16px;
-      border: 1.5px solid var(--gray-200);
-      border-radius: 8px;
-      font-family: var(--font-b);
-      font-size: 14px;
-      transition: border 0.3s
-    }
-
-    .form-control:focus {
-      outline: none;
-      border-color: var(--red);
-      box-shadow: 0 0 0 3px rgba(178, 31, 31, 0.1)
-    }
-
-    .btn-submit {
-      width: 100%;
-      background: var(--navy);
-      color: white;
-      border: none;
-      padding: 15px;
-      border-radius: 8px;
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all .3s;
-      margin-top: 10px
-    }
-
-    .btn-submit:hover {
-      background: var(--red);
-      transform: translateY(-2px);
-      box-shadow: 0 5px 15px rgba(178, 31, 31, 0.3)
-    }
-
-    /* Vendor application modal */
-    @keyframes vpop {
-      from {
-        opacity: 0;
-        transform: scale(.92) translateY(18px)
-      }
-
-      to {
-        opacity: 1;
-        transform: none
-      }
-    }
-
-    .v-modal-ov {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, .88);
-      backdrop-filter: blur(10px);
-      z-index: 9999;
-      align-items: center;
-      justify-content: center;
-      padding: 20px
+      border: 2px solid white
     }
 
     /* ======================================================
-   RESPONSIVE BREAKPOINTS
+   RESPONSIVE
 ====================================================== */
-
-    /* ─── 1100px ─── */
-    @media(max-width: 1100px) {
+    @media(max-width:1100px) {
       nav.main-nav {
         display: none
       }
@@ -2039,23 +2252,26 @@
         flex: 0 0 calc(33.333% - 14px)
       }
 
-      .price-results {
+      .fav-grid {
         grid-template-columns: repeat(2, 1fr)
       }
 
-      .how-grid {
+      .price-results {
         grid-template-columns: repeat(2, 1fr)
       }
     }
 
-    /* ─── 860px ─── */
-    @media(max-width: 860px) {
+    @media(max-width:860px) {
       .deals-grid {
         grid-template-columns: repeat(2, 1fr)
       }
 
       .pop-grid {
         grid-template-columns: repeat(2, 1fr)
+      }
+
+      .guide-grid {
+        grid-template-columns: 1fr
       }
 
       .ft-grid {
@@ -2073,64 +2289,11 @@
       .store-card {
         flex: 0 0 calc(50% - 10px)
       }
-
-      .how-grid {
-        grid-template-columns: repeat(2, 1fr)
-      }
     }
 
-    /* ─── 600px ─── */
-    @media(max-width: 600px) {
+    @media(max-width:600px) {
       .sec {
-        padding: 44px 14px
-      }
-
-      .breadcrumb-bar {
-        margin-top: 90px
-      }
-
-      .header-top {
-        display: none
-      }
-
-      /* Hero search stacks vertically */
-      .hero-search {
-        flex-direction: column;
-        border-radius: 12px
-      }
-
-      .hs-cat {
-        border-right: none;
-        border-bottom: 1px solid var(--gray-200);
-        min-width: unset;
-        width: 100%;
-        padding: 12px 16px
-      }
-
-      .hs-cat select {
-        padding: 4px 0
-      }
-
-      .hs-input {
-        padding: 12px 16px
-      }
-
-      .hs-input input {
-        padding: 4px 0
-      }
-
-      .hs-btn {
-        padding: 14px;
-        border-radius: 0 0 12px 12px;
-        width: 100%
-      }
-
-      .hero-stats {
-        gap: 16px
-      }
-
-      .hdiv {
-        display: none
+        padding: 52px 14px
       }
 
       .cat-gallery {
@@ -2149,9 +2312,36 @@
         grid-template-columns: 1fr
       }
 
+      .fav-grid {
+        grid-template-columns: 1fr 1fr
+      }
+
       .ft-grid {
         grid-template-columns: 1fr;
         gap: 28px
+      }
+
+      .hero-stats {
+        gap: 16px;
+        flex-wrap: wrap
+      }
+
+      .hero-search {
+        flex-direction: column
+      }
+
+      .hs-cat {
+        border-right: none;
+        border-bottom: 1px solid var(--gray-200);
+        min-width: unset
+      }
+
+      .hs-btn {
+        padding: 14px
+      }
+
+      .header-top {
+        display: none
       }
 
       .price-results {
@@ -2161,921 +2351,1212 @@
       .store-card {
         flex: 0 0 85%
       }
+    }
 
-      .how-grid {
+    @media(max-width:400px) {
+      .fav-grid {
         grid-template-columns: 1fr
       }
 
-      /* Modal full-width on mobile */
-      .modal-content {
-        max-width: 100%;
-        margin: 0
-      }
-
-      .modal-header,
-      .modal-body {
-        padding: 20px
-      }
-
-      .new-card {
-        flex: 0 0 160px
-      }
-    }
-
-    /* ─── 400px ─── */
-    @media(max-width: 400px) {
       .price-results {
         grid-template-columns: 1fr
       }
+    }
 
-      .lb-actions {
-        flex-direction: column;
-        align-items: center
+    /* ======================================================
+   MODALS (COMMON)
+====================================================== */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(6px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: all .35s var(--ease);
+      padding: 20px;
+    }
+
+    .modal-overlay.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal-content {
+      background: white;
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 500px;
+      max-height: 90vh;
+      overflow-y: auto;
+      transform: translateY(30px) scale(0.95);
+      transition: all .45s var(--spring);
+      position: relative;
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.3);
+    }
+
+    .modal-overlay.open .modal-content {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: rgba(0, 0, 0, 0.06);
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--text);
+      transition: all .2s;
+      z-index: 10;
+    }
+
+    .modal-close:hover {
+      background: var(--red);
+      color: white;
+      transform: scale(1.1);
+    }
+
+    .modal-header {
+      padding: 30px 30px 20px;
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    .modal-body {
+      padding: 30px;
+    }
+
+    .modal-title {
+      font-family: var(--font-d);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .modal-desc {
+      font-size: 13px;
+      color: var(--gray-500);
+      line-height: 1.5;
+    }
+
+    /* Modals elements */
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--navy);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 13px 16px;
+      border: 1.5px solid var(--gray-200);
+      border-radius: 8px;
+      font-family: var(--font-b);
+      font-size: 14px;
+      transition: border 0.3s;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--red);
+      box-shadow: 0 0 0 3px rgba(178, 31, 31, 0.1);
+    }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--navy);
+      color: white;
+      border: none;
+      padding: 15px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all .3s;
+      margin-top: 10px;
+    }
+
+    .btn-submit:hover {
+      background: var(--red);
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(178, 31, 31, 0.3);
+    }
+
+    /* Modal Carousel for Shops deals */
+    .m-carousel {
+      position: relative;
+      width: 100%;
+      height: 250px;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 16px;
+      background: #000;
+    }
+
+    .mc-track {
+      display: flex;
+      height: 100%;
+      transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    .mc-slide {
+      flex: 0 0 100%;
+      height: 100%;
+    }
+
+    .mc-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .mc-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.8);
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy);
+      cursor: pointer;
+      transition: all 0.2s;
+      z-index: 2;
+    }
+
+    .mc-btn:hover {
+      background: white;
+      color: var(--red);
+      transform: translateY(-50%) scale(1.1);
+    }
+
+    .mc-prev {
+      left: 10px;
+    }
+
+    .mc-next {
+      right: 10px;
+    }
+
+    .mc-dots {
+      position: absolute;
+      bottom: 12px;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      z-index: 2;
+    }
+
+    .mc-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.4);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .mc-dot.active {
+      background: white;
+      width: 18px;
+      border-radius: 10px;
+    }
+
+    /* ======================================================
+   NEW HEADER CSS (Standardized)
+====================================================== */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 0 clamp(1.2rem, 4vw, 3rem);
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background .4s var(--ease), box-shadow .4s, height .3s;
+      background: transparent
+    }
+
+    header.scrolled {
+      background: rgba(11, 22, 64, .97);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 2px 24px rgba(0, 0, 0, .18);
+      height: 62px
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none
+    }
+
+    .logo-icon {
+      width: 38px;
+      height: 38px;
+      background: var(--gold);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--navy);
+      flex-shrink: 0;
+      transition: transform .3s var(--bounce)
+    }
+
+    .logo-container:hover .logo-icon {
+      transform: rotate(-8deg) scale(1.08)
+    }
+
+    .site-title {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+      font-weight: 800;
+      color: white;
+      letter-spacing: -.5px
+    }
+
+    .site-title span {
+      color: var(--gold)
+    }
+
+    .nav-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem
+    }
+
+    .navbar {
+      display: flex;
+      gap: .2rem;
+      list-style: none
+    }
+
+    .navbar a {
+      color: rgba(255, 255, 255, .82);
+      text-decoration: none;
+      font-size: .88rem;
+      font-weight: 500;
+      padding: .45rem .85rem;
+      border-radius: 6px;
+      letter-spacing: .2px;
+      transition: color .2s, background .2s;
+      white-space: nowrap
+    }
+
+    .navbar a:hover {
+      color: white;
+      background: rgba(255, 255, 255, .1)
+    }
+
+    .nav-cta {
+      background: var(--crimson) !important;
+      color: white !important;
+      padding: .5rem 1.1rem !important;
+      border-radius: 24px !important;
+      font-weight: 600 !important;
+      font-size: .85rem !important;
+      box-shadow: 0 2px 12px rgba(192, 32, 42, .3);
+      transition: background .2s, transform .2s var(--bounce), box-shadow .2s !important
+    }
+
+    .nav-cta:hover {
+      background: var(--crimson-light) !important;
+      transform: translateY(-2px) !important;
+      box-shadow: 0 4px 20px rgba(192, 32, 42, .45) !important
+    }
+
+    .menu-toggle {
+      z-index: 1000;
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      flex-direction: column;
+      gap: 5px;
+      padding: 4px
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: white;
+      border-radius: 2px;
+      transition: all .3s var(--ease)
+    }
+
+    .menu-toggle.open span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg)
+    }
+
+    .menu-toggle.open span:nth-child(2) {
+      opacity: 0;
+      transform: translateX(-8px)
+    }
+
+    .menu-toggle.open span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg)
+    }
+
+    @media(max-width:860px) {
+      .menu-toggle {
+      z-index: 1000;
+        display: flex
       }
 
-      .btn-lb-p,
-      .btn-lb-s {
+      .nav-wrapper {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: min(320px, 85vw);
+        background: var(--navy);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 5rem 2rem 2rem;
+        transform: translateX(100%);
+        transition: transform .4s var(--ease);
+        box-shadow: -8px 0 40px rgba(0, 0, 0, .3);
+        z-index: 999
+      }
+
+      .nav-wrapper.open {
+        transform: translateX(0)
+      }
+
+      .navbar {
+        flex-direction: column;
         width: 100%;
+        gap: 0
+      }
+
+      .navbar a {
+        width: 100%;
+        font-size: 1rem;
+        padding: .75rem .5rem;
+        border-radius: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, .06)
+      }
+
+      .nav-cta {
+        margin-top: 1rem;
         text-align: center
       }
+
+      .nav-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, .5);
+        z-index: 998;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity .3s
+      }
+
+      .nav-overlay.open {
+        opacity: 1;
+        pointer-events: all
+      }
+    }
+
+    /* â”€â”€ VENDOR MODAL â”€â”€ */
+    .v-modal-ov {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, .88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      z-index: 5000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px
+    }
+
+    .v-modal-ov.open {
+      display: flex
+    }
+
+    .v-modal-box {
+      background: white;
+      border-radius: 24px;
+      max-width: 600px;
+      width: 100%;
+      overflow: hidden;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, .45);
+      position: relative;
+      animation: modal-pop .45s var(--bounce);
+      max-height: 90vh;
+      overflow-y: auto
+    }
+
+    @keyframes modal-pop {
+      from {
+        opacity: 0;
+        transform: scale(.92) translateY(20px)
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0)
+      }
+    }
+
+    .v-modal-head {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--red) 100%);
+      padding: 32px 36px 28px;
+      color: white
+    }
+
+    .v-modal-head h3 {
+      font-family: var(--font-d);
+      font-size: 1.7rem;
+      font-weight: 800;
+      margin-bottom: 6px
+    }
+
+    .v-modal-head p {
+      font-size: .9rem;
+      opacity: .75
+    }
+
+    .v-modal-body {
+      padding: 28px 36px 32px
+    }
+
+    .v-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .2);
+      border: none;
+      cursor: pointer;
+      color: white;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background .2s
+    }
+
+    .v-close:hover {
+      background: rgba(255, 255, 255, .35)
+    }
+
+    .v-fg {
+      margin-bottom: 14px
+    }
+
+    .v-fg label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--gray-600);
+      letter-spacing: 1px;
+      margin-bottom: 6px
+    }
+
+    .v-fg input,
+    .v-fg select,
+    .v-fg textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid var(--gray-300);
+      border-radius: 10px;
+      font-family: var(--font-b);
+      font-size: 14px;
+      outline: none;
+      transition: border .25s, box-shadow .25s;
+      background: #fff;
+      color: var(--text)
+    }
+
+    .v-fg input:focus,
+    .v-fg select:focus,
+    .v-fg textarea:focus {
+      border-color: var(--red);
+      box-shadow: 0 0 0 3px rgba(178, 31, 31, .1)
+    }
+
+    .v-fg textarea {
+      min-height: 80px;
+      resize: vertical
+    }
+
+    .v-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px
+    }
+
+    .v-btn-submit {
+      width: 100%;
+      padding: 15px;
+      background: var(--red);
+      color: white;
+      border-radius: 50px;
+      font-family: var(--font-d);
+      font-weight: 700;
+      font-size: 1rem;
+      border: none;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: background .2s, transform .2s var(--bounce), box-shadow .2s;
+      box-shadow: 0 6px 20px rgba(178, 31, 31, .35)
+    }
+
+    .v-btn-submit:hover {
+      background: var(--red-lt);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 28px rgba(178, 31, 31, .4)
+    }
+
+    .v-success {
+      display: none;
+      text-align: center;
+      padding: 20px 0 10px
+    }
+
+    .v-success .vs-icon {
+      font-size: 52px;
+      margin-bottom: 12px
+    }
+
+    .v-success h4 {
+      font-family: var(--font-d);
+      font-size: 1.3rem;
+      color: var(--navy);
+      margin-bottom: 8px
+    }
+
+    .v-success p {
+      font-size: .88rem;
+      color: var(--gray-600)
+    }
+
+    .v-status {
+      font-size: 12px;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-weight: 600;
+      margin-top: 8px;
+      display: none
+    }
+
+    .v-status.error {
+      background: #fef2f2;
+      color: var(--red);
+      border: 1px solid #fca5a5;
+      display: block
+    }
+
+    .v-status.loading {
+      background: #eff6ff;
+      color: #2563eb;
+      border: 1px solid #93c5fd;
+      display: block
     }
   </style>
 </head>
-
 <body>
 
-  <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
-  <div id="header">
-    <div class="header-top">
-      <div class="ht-inner">
-        <div class="left">
-          <span><i class="fas fa-phone"></i>+250780491406</span>
-          <span><i class="fas fa-envelope"></i>info@dilizone.com</span>
-          <span><i class="fas fa-truck"></i>Citywide Freight &amp; Logistics available</span>
-        </div>
-        <div class="right">
-          <a href="#" class="active">EN</a><a href="#">KIN</a><a href="#">FR</a>
-        </div>
-      </div>
-    </div>
-    <div class="header-main">
-      <div class="hm-inner">
-        <a href="/" class="logo">
-          <div class="logo-mark">D</div>
-          <div class="logo-text">
-            <div class="main">Dili-Zone</div>
-            <div class="sub">Your City Guide</div>
-          </div>
-        </a>
-        <nav class="main-nav">
-          <a href="index.html">Home</a>
-          <a href="restaurants.html">Restaurants</a>
-          <a href="Accomodation.html">Hotels</a>
-          <a href="Supermarket.html">Supermarkets</a>
-          <a href="services.html">Services</a>
-          <a href="industries.html" class="active">Industries</a>
-          <a href="Shops.html">Shops</a>
-        </nav>
-        <div class="header-right">
-          <button class="btn-hdr-cta" onclick="openVendorModal()">
-            <i class="fas fa-industry" style="margin-right:7px;font-size:11px"></i>Partner With Us
-          </button>
-          <button class="hamburger" id="hbg" aria-label="Menu">
-            <span></span><span></span><span></span>
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• HEADER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+  <div class="nav-overlay" id="navOverlay"></div>
 
-  <!-- FIX: Mobile menu elements were missing from HTML entirely -->
-  <nav class="mob-menu" id="mobMenu" aria-label="Mobile navigation">
-    <a href="index.html"><i class="fas fa-home"></i>Home</a>
-    <a href="restaurants.html"><i class="fas fa-utensils"></i>Restaurants</a>
-    <a href="Accomodation.html"><i class="fas fa-bed"></i>Hotels</a>
-    <a href="supermarkets.html"><i class="fas fa-shopping-cart"></i>Supermarkets</a>
-    <a href="services.html"><i class="fas fa-concierge-bell"></i>Services</a>
-    <a href="industries.html" class="active"><i class="fas fa-industry"></i>Industries</a>
-    <a href="Shops.html"><i class="fas fa-store"></i>Shops</a>
-    <a href="#" onclick="openVendorModal(); return false;" style="margin-top:16px; background:var(--red); color:white;">
-      <i class="fas fa-plus-circle"></i>Partner With Us
+  <!-- HEADER -->
+  <header id="mainHeader">
+    <a href="index.html" class="logo-container">
+      <div class="logo-icon">DZ</div>
+      <span class="site-title">Dili<span>-Zone</span></span>
     </a>
-  </nav>
-  <div class="mob-ov" id="mobOv"></div>
+    <div class="nav-wrapper" id="navWrapper">
+      <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="Restaurants.html">Restaurants</a>
+        <a href="Accomodation.html">Hotels</a>
+        <a href="supermarkets.html">Supermarkets</a>
+        <a href="Services.html">Services</a>
+        <a href="industries.html" class="active">Industries</a>
+        <a href="Shops.html">Shops</a>
+        <a href="#" class="nav-cta" onclick="openVendorModal();return false;">Become a Vendor</a>
+      </nav>
+    </div>
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </header>
 
-  <!-- Breadcrumb -->
-  <div class="breadcrumb-bar">
-    <div class="breadcrumb">
-      <a href="index.html">Home</a>
-      <i class="fas fa-chevron-right"></i>
-      <span class="current">Industries</span>
+
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• HERO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="hero" style="min-height:600px;">
+  <!-- Industrial aesthetic bg -->
+  <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1800&q=85');"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <i class="fas fa-cogs"></i> The City's Industrial Hub
+    </div>
+    <h1>Connect with <span>Local Industries</span></h1>
+    <p>Discover citywide deals on manufacturing, wholesale, and bulk B2B operations.</p>
+    <div class="search-wrap">
+      <div class="hero-search">
+        <div class="hs-cat">
+          <i class="fas fa-industry"></i>
+          <select id="catSel">
+            <option>All Sectors</option>
+            <option>Manufacturing</option>
+            <option>Construction</option>
+            <option>Technology</option>
+            <option>Agriculture</option>
+            <option>Logistics</option>
+          </select>
+        </div>
+        <div class="hs-input">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Search for suppliers, manufacturers, or bulk deals..." id="heroSrc" autocomplete="off">
+        </div>
+        <button class="hs-btn" onclick="doSearch()">Search</button>
+      </div>
+      <div class="autocomplete" id="acDrop"></div>
+    </div>
+    <div class="hero-stats">
+      <div class="hs"><strong>120+</strong><span>Manufacturers</span></div>
+      <div class="hdiv"></div>
+      <div class="hs"><strong>500+</strong><span>B2B Deals</span></div>
+      <div class="hdiv"></div>
+      <div class="hs"><strong>Bulk</strong><span>Discounts</span></div>
+      <div class="hdiv"></div>
+      <div class="hs"><strong>4.8â˜…</strong><span>Avg Rating</span></div>
     </div>
   </div>
+</section>
 
-  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
-  <section class="hero" style="min-height:600px;">
-    <div class="hero-bg"
-      style="background-image:url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1800&q=85');"></div>
-    <div class="hero-content">
-      <div class="hero-badge">
-        <i class="fas fa-cogs"></i> The City's Industrial Hub
-      </div>
-      <h1>Connect with <span>Local Industries</span></h1>
-      <p>Discover citywide deals on manufacturing, wholesale, and bulk B2B operations.</p>
-      <div class="search-wrap">
-        <div class="hero-search">
-          <div class="hs-cat">
-            <i class="fas fa-industry"></i>
-            <select id="catSel">
-              <option>All Sectors</option>
-              <option>Manufacturing</option>
-              <option>Construction</option>
-              <option>Technology</option>
-              <option>Agriculture</option>
-              <option>Logistics</option>
-            </select>
-          </div>
-          <div class="hs-input">
-            <i class="fas fa-search"></i>
-            <input type="text" placeholder="Search suppliers, manufacturers, bulk deals…" id="heroSrc"
-              autocomplete="off">
-          </div>
-          <button class="hs-btn" onclick="doSearch()">Search</button>
-        </div>
-        <div class="autocomplete" id="acDrop"></div>
-      </div>
-      <div class="hero-stats">
-        <div class="hs-stat"><strong>120+</strong><span>Manufacturers</span></div>
-        <div class="hdiv"></div>
-        <div class="hs-stat"><strong>500+</strong><span>B2B Deals</span></div>
-        <div class="hdiv"></div>
-        <div class="hs-stat"><strong>Bulk</strong><span>Discounts</span></div>
-        <div class="hdiv"></div>
-        <div class="hs-stat"><strong>4.8 &#9733;</strong><span>Avg Rating</span></div>
-      </div>
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• HOW IT WORKS (NEW SECTION) â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="sec sec-white">
+  <div class="con">
+    <div class="sec-hd fu">
+      <div class="sec-lbl">The System</div>
+      <h2 class="sec-ttl">How <span>Dili-Zone Industries</span> Works</h2>
+      <p class="sec-sub">We make it simple to understand the city's industrial landscape and secure the best B2B partnerships.</p>
     </div>
-  </section>
-
-  <!-- ═══════════════════════════ HOW IT WORKS ═══════════════════════════ -->
-  <section class="sec sec-white">
-    <div class="con">
-      <div class="sec-hd fu">
-        <div class="sec-lbl">The System</div>
-        <h2 class="sec-ttl">How <span>Dili-Zone Industries</span> Works</h2>
-        <p class="sec-sub">We make it simple to understand the city's industrial landscape and secure the best B2B
-          partnerships.</p>
+    <div class="guide-grid" style="grid-template-columns:repeat(4,1fr); gap:15px;">
+      <div class="guide-card fu d1" style="padding:20px 15px;">
+        <div class="guide-ico a" style="background:rgba(26,42,108,0.1);color:var(--navy);"><i class="fas fa-search"></i></div>
+        <div class="guide-h">1. Discover Suppliers</div>
+        <p class="guide-p" style="font-size:12px;">Browse verified local manufacturers and wholesale distributors operating in the city.</p>
       </div>
-      <!-- FIX: was inline style with no responsive override; now uses .how-grid class -->
-      <div class="how-grid">
-        <div class="guide-card fu d1" style="padding:20px 15px;">
-          <div class="guide-ico" style="background:rgba(26,42,108,0.1);color:var(--navy);"><i class="fas fa-search"></i>
-          </div>
-          <div class="guide-h">1. Discover Suppliers</div>
-          <p class="guide-p" style="font-size:12px;">Browse verified local manufacturers and wholesale distributors
-            operating in the city.</p>
-        </div>
-        <div class="guide-card fu d2" style="padding:20px 15px;">
-          <div class="guide-ico" style="background:rgba(245,158,11,0.1);color:var(--orange)"><i
-              class="fas fa-handshake"></i></div>
-          <div class="guide-h">2. Negotiate Deals</div>
-          <p class="guide-p" style="font-size:12px;">Unlock direct contact with factory managers to secure bulk pricing
-            and exclusive B2B deals.</p>
-        </div>
-        <div class="guide-card fu d3" style="padding:20px 15px;">
-          <div class="guide-ico" style="background:rgba(16,185,129,0.1);color:var(--green)"><i
-              class="fas fa-truck-loading"></i></div>
-          <div class="guide-h">3. Arrange Logistics</div>
-          <p class="guide-p" style="font-size:12px;">Easily integrate with our citywide freight partners for seamless
-            transport to your location.</p>
-        </div>
-        <div class="guide-card fu d4" style="padding:20px 15px;">
-          <div class="guide-ico" style="background:rgba(178,31,31,0.1);color:var(--red);"><i
-              class="fas fa-chart-line"></i></div>
-          <div class="guide-h">4. Scale Growth</div>
-          <p class="guide-p" style="font-size:12px;">Build lasting supply chains that allow your local business or
-            project to scale effectively.</p>
-        </div>
+      <div class="guide-card fu d2" style="padding:20px 15px;">
+        <div class="guide-ico b" style="background:rgba(245,158,11,0.1);color:var(--orange)"><i class="fas fa-handshake"></i></div>
+        <div class="guide-h">2. Negotiate Deals</div>
+        <p class="guide-p" style="font-size:12px;">Unlock direct contact with factory managers to secure bulk pricing and exclusive B2B deals.</p>
       </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════ INDUSTRY DEALS ═══════════════════════════ -->
-  <section class="sec sec-alt" id="deals">
-    <div class="con">
-      <div class="deals-hdr fu">
-        <div style="display:flex; flex-direction:column;">
-          <div class="sec-lbl" style="justify-content:flex-start">Wholesale &amp; Bulk</div>
-          <h2 style="font-family:var(--font-d);font-size:1.8rem;font-weight:800;color:var(--text);margin-bottom:5px;">
-            Citywide <span style="color:var(--red)">Industry Deals</span>
-          </h2>
-          <p style="color:var(--gray-600);font-size:14px;">Special bulk rates available round the city right now.</p>
-        </div>
-        <a href="#" class="view-all">View all deals <i class="fas fa-arrow-right"></i></a>
+      <div class="guide-card fu d3" style="padding:20px 15px;">
+        <div class="guide-ico c" style="background:rgba(16,185,129,0.1);color:var(--green)"><i class="fas fa-truck-loading"></i></div>
+        <div class="guide-h">3. Arrange Logistics</div>
+        <p class="guide-p" style="font-size:12px;">Easily integrate with our citywide freight partners for seamless transport to your location.</p>
       </div>
-      <div class="deals-grid" id="dealsGrid"></div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════ EXPLORE SECTORS ═══════════════════════════ -->
-  <section class="sec sec-white" id="categories">
-    <div class="con">
-      <div class="sec-hd fu">
-        <div class="sec-lbl">Sectors</div>
-        <h2 class="sec-ttl">Explore <span>Industrial Sectors</span></h2>
-        <p class="sec-sub">Find specific suppliers across key areas of manufacturing and production</p>
-      </div>
-      <div class="cat-gallery fu" id="catGallery"></div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════ FEATURED MANUFACTURERS ═══════════════════════════ -->
-  <section class="sec sec-alt" id="featured">
-    <div class="con-wide">
-      <div class="sec-hd fu">
-        <div class="sec-lbl">Verified</div>
-        <h2 class="sec-ttl">Featured <span>Manufacturers</span></h2>
-        <p class="sec-sub">Top-rated industrial partners ensuring quality and scale in the city</p>
-      </div>
-      <div style="position:relative" class="fu">
-        <div class="carousel-outer">
-          <div class="carousel-track" id="carTrack"></div>
-        </div>
-        <div class="car-nav">
-          <button class="car-arrow" id="carPrev"><i class="fas fa-chevron-left"></i></button>
-          <div class="car-dots" id="carDots"></div>
-          <button class="car-arrow" id="carNext"><i class="fas fa-chevron-right"></i></button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════ CITY PROJECTS / TENDERS ═══════════════════════════ -->
-  <section class="sec sec-white" id="new-arrivals">
-    <div class="con">
-      <div
-        style="display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:12px"
-        class="fu">
-        <div>
-          <div class="sec-lbl" style="justify-content:flex-start">Opportunities</div>
-          <h2 class="sec-ttl" style="text-align:left;margin-bottom:0">Latest <span>City Projects</span> &amp; Tenders
-          </h2>
-        </div>
-        <a href="#" class="view-all">View all <i class="fas fa-arrow-right"></i></a>
-      </div>
-      <div class="new-scroll fu">
-        <div class="new-track" id="newTrack"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════ BANNER ═══════════════════════════ -->
-  <section class="local-banner">
-    <div class="lb-circles">
-      <div class="lb-c a"></div>
-      <div class="lb-c b"></div>
-      <div class="lb-c c"></div>
-    </div>
-    <div class="lb-content fu">
-      <div class="lb-counter">
-        <i class="fas fa-circle" style="font-size:8px"></i>
-        <span id="purchaseCount">850+</span> B2B Contracts this year
-      </div>
-      <h2 class="lb-h">Powering the City's Business Ecosystem</h2>
-      <p class="lb-p">Partner with local factories to reduce logistics costs, improve quality control, and support the
-        community's economic growth.</p>
-      <div class="lb-actions">
-        <button class="btn-lb-p"><i class="fas fa-industry" style="margin-right:8px"></i>Explore B2B Deals</button>
-        <button class="btn-lb-s"><li><a href="#" onclick="openVendorModal(); return false;">List Your Store
-  </button>
-
-
-      </div>
-
-      <div class="lb-trust">
-        <div class="lb-t"><i class="fas fa-check-circle"></i>Verified Factories</div>
-        <div class="lb-t"><i class="fas fa-check-circle"></i>Bulk Pricing</div>
-        <div class="lb-t"><i class="fas fa-check-circle"></i>Secure Contracts</div>
-        <div class="lb-t"><i class="fas fa-check-circle"></i>ISO Certified</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
-  <footer>
-    <div class="ft-inner">
-      <div class="ft-grid">
-        <div>
-          <div class="ft-logo">
-            <div class="logo-mark">D</div>
-            <div class="logo-text">
-              <div class="main">Dili-Zone</div>
-              <div class="sub">Your City Guide</div>
-            </div>
-          </div>
-          <p class="ft-desc">Dili's premier business and shopping directory. Connecting locals with the best stores and
-            services since 2025.</p>
-          <div class="soc-links">
-            <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
-            <a href="#" class="soc-btn"><i class="fab fa-twitter"></i></a>
-            <a href="#" class="soc-btn"><i class="fab fa-whatsapp"></i></a>
-          </div>
-        </div>
-        <div class="ft-col">
-          <h4>Shop Categories</h4>
-          <ul>
-            <li><a href="#">Fashion &amp; Clothing</a></li>
-            <li><a href="#">Electronics</a></li>
-            <li><a href="#">Home &amp; Decor</a></li>
-            <li><a href="#">Beauty &amp; Cosmetics</a></li>
-            <li><a href="#">Groceries</a></li>
-            <li><a href="#">Jewelry</a></li>
-            <li><a href="#">Sports</a></li>
-          </ul>
-        </div>
-        <div class="ft-col">
-          <h4>Quick Links</h4>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="restaurants.html">Restaurants</a></li>
-            <li><a href="Accomodation.html">Hotels</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="industries.html">Industries</a></li>
-            <li><a href="#" onclick="openVendorModal(); return false;">List Your Store</a></li>
-            <li><a href="#">About Dili-Zone</a></li>
-          </ul>
-        </div>
-        <div class="ft-col">
-          <h4>Contact Us</h4>
-          <div class="ft-contact"><i class="fas fa-map-marker-alt"></i><span>Kigali-Gasabo-Rwanda</span></div>
-          <div class="ft-contact"><i class="fas fa-phone"></i><span>+250780491405</span></div>
-          <div class="ft-contact"><i class="fas fa-envelope"></i><span>info@dilizone.com</span></div>
-          <div class="ft-contact"><i class="fas fa-clock"></i><span>Mon–Fri: 8am–6pm</span></div>
-          <div style="margin-top:16px">
-            <h4 style="margin-bottom:10px">Newsletter</h4>
-            <div style="display:flex;border:1px solid rgba(255,255,255,0.15);border-radius:8px;overflow:hidden">
-              <input type="email" placeholder="Your email"
-                style="flex:1;background:transparent;border:none;outline:none;padding:10px 12px;font-family:var(--font-b);font-size:12px;color:white">
-              <button
-                style="background:var(--red);border:none;padding:0 14px;color:white;font-size:12px;font-weight:700;cursor:pointer">Go</button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="ft-bot">
-        <p>&copy; <span id="yr"></span> Dili-Zone. All rights reserved. Made with &#10084;&#65039; by Wilfix.</p>
-        <div style="display:flex;gap:18px">
-          <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Sitemap</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <button id="btt" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
-
-  <!-- ═══════════════════════════ COMMON MODAL ═══════════════════════════ -->
-  <!-- FIX: closeModal logic corrected – overlay click now works properly -->
-  <div class="modal-overlay" id="commonModal">
-    <div class="modal-content" id="modalInner">
-      <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
-      <div class="modal-header">
-        <h3 class="modal-title" id="modalTitle">Modal Title</h3>
-        <p class="modal-desc" id="modalDesc">Modal Description</p>
-      </div>
-      <div class="modal-body" id="modalBody"></div>
-    </div>
-  </div>
-
-  <!-- ═══════════════════════════ VENDOR MODAL ═══════════════════════════ -->
-  <div id="vendorModal" class="v-modal-ov">
-    <div
-      style="background:#fff;border-radius:24px;max-width:560px;width:100%;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);position:relative;animation:vpop .4s cubic-bezier(.34,1.56,.64,1)">
-      <div style="background:linear-gradient(135deg,#0b1640,#c0202a);padding:28px 32px 22px;color:#fff">
-        <button onclick="closeVendorModal()"
-          style="position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.2);border:none;cursor:pointer;color:#fff;font-size:15px;display:flex;align-items:center;justify-content:center"><i
-            class="fas fa-times"></i></button>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:800;margin-bottom:4px">&#127981;
-          Partner With Us</h3>
-        <p style="font-size:.88rem;opacity:.75">Join Dili-Zone and reach thousands of customers.</p>
-      </div>
-      <div style="padding:24px 32px 28px;max-height:70vh;overflow-y:auto">
-        <div id="vSuccess" style="display:none;text-align:center;padding:20px 0">
-          <div style="font-size:52px;margin-bottom:12px">&#9989;</div>
-          <h4 style="font-family:'Playfair Display',serif;color:#0b1640;margin-bottom:8px">Application Received!</h4>
-          <p style="font-size:.88rem;color:#4a4a6a">Our team will contact you within 24–48 hours.</p>
-          <button onclick="closeVendorModal()"
-            style="margin-top:16px;padding:12px 32px;background:#c0202a;color:#fff;border:none;border-radius:50px;font-weight:700;cursor:pointer">Done</button>
-        </div>
-        <form id="vendorForm" onsubmit="submitVendor(event)">
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
-            <div>
-              <label
-                style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">First
-                Name</label>
-              <input type="text" name="vFirstName" required placeholder="Jean"
-                style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none">
-            </div>
-            <div>
-              <label
-                style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">Last
-                Name</label>
-              <input type="text" name="vLastName" required placeholder="Pierre"
-                style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none">
-            </div>
-          </div>
-          <div style="margin-bottom:12px">
-            <label
-              style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">Business
-              Sector</label>
-            <select name="vSector" required
-              style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none">
-              <option value="">Select sector</option>
-              <option>Restaurants &amp; Bars</option>
-              <option>Hotels &amp; Accommodation</option>
-              <option>Supermarkets &amp; Grocery</option>
-              <option>Shops &amp; Retail</option>
-              <option>Services</option>
-              <option>Industries &amp; Manufacturing</option>
-              <option>Other</option>
-            </select>
-          </div>
-          <div style="margin-bottom:12px">
-            <label
-              style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">Email
-              Address</label>
-            <input type="email" name="vEmail" required placeholder="yourname@company.com"
-              style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none">
-          </div>
-          <div style="margin-bottom:12px">
-            <label
-              style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">Phone
-              / WhatsApp</label>
-            <input type="tel" name="vPhone" required placeholder="078..."
-              style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none">
-          </div>
-          <div style="margin-bottom:12px">
-            <label
-              style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">Business
-              Address</label>
-            <input type="text" name="vAddress" placeholder="e.g. Kiyovu, Kigali"
-              style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none">
-          </div>
-          <div style="margin-bottom:12px">
-            <label
-              style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">Reason
-              of Interest</label>
-            <textarea name="vReason" rows="3" placeholder="Tell us about your business..."
-              style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none;resize:vertical"></textarea>
-          </div>
-          <button type="submit" id="vSubmitBtn"
-            style="width:100%;padding:14px;background:#c0202a;color:#fff;border:none;border-radius:50px;font-weight:700;font-size:1rem;cursor:pointer;margin-top:6px;box-shadow:0 6px 18px rgba(192,32,42,.3)">
-            Submit Application <i class="fas fa-arrow-right"></i>
-          </button>
-        </form>
+      <div class="guide-card fu d4" style="padding:20px 15px;">
+        <div class="guide-ico a" style="background:rgba(178,31,31,0.1);color:var(--red);"><i class="fas fa-chart-line"></i></div>
+        <div class="guide-h">4. Scale Growth</div>
+        <p class="guide-p" style="font-size:12px;">Build lasting supply chains that allow your local business or project to scale effectively.</p>
       </div>
     </div>
   </div>
+</section>
 
-  <!-- ═══════════════════════════ JAVASCRIPT ═══════════════════════════ -->
-  <script>
-    /* ── DATA ──────────────────────────────────────────────────── */
-    const CATEGORIES = [
-      { img: 'https://images.unsplash.com/photo-1565514020179-026b92b84bb8?w=600&q=80', name: 'Manufacturing', count: 45, wide: false },
-      { img: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80', name: 'Construction', count: 32, wide: true },
-      { img: 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80', name: 'Technology & IT', count: 58, wide: false },
-      { img: 'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&q=80', name: 'Agriculture & Food', count: 76, wide: false },
-      { img: 'https://images.unsplash.com/photo-1586528116311-ad8ed745d140?w=600&q=80', name: 'Logistics', count: 24, wide: false },
-      { img: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80', name: 'Energy & Solar', count: 19, wide: true },
-    ];
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• CITYWIDE INDUSTRY DEALS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="sec sec-alt" id="deals">
+  <div class="con">
+    <div class="deals-hdr fu">
+      <div style="display:flex; flex-direction:column;">
+         <div class="sec-lbl" style="justify-content:flex-start">Wholesale & Bulk</div>
+         <h2 style="font-family:var(--font-d);font-size:1.8rem;font-weight:800;color:var(--text); margin-bottom:5px;">Citywide <span>Industry Deals</span></h2>
+         <p style="color:var(--gray-600); font-size:14px;">Special bulk rates available round the city right now.</p>
+      </div>
+      <a href="#" class="view-all">View all deals <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="deals-grid" id="dealsGrid"></div>
+  </div>
+</section>
 
-    const FEATURED_STORES = [
-      { banner: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=500&q=80', logo: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=100&q=80', name: 'Kigali Cement Corp', cat: 'Construction', rating: 4.9, reviews: 214, dist: '1.2 km', open: true },
-      { banner: 'https://images.unsplash.com/photo-1521661642954-20a22cfaebaf?w=500&q=80', logo: 'https://images.unsplash.com/photo-1521661642954-20a22cfaebaf?w=100&q=80', name: 'AgriPro Processors', cat: 'Agriculture', rating: 4.7, reviews: 167, dist: '8.5 km', open: true },
-      { banner: 'https://images.unsplash.com/photo-1542621334-a254cf47733d?w=500&q=80', logo: 'https://images.unsplash.com/photo-1542621334-a254cf47733d?w=100&q=80', name: 'SolarTech Rwanda', cat: 'Energy', rating: 4.8, reviews: 189, dist: '3.7 km', open: false },
-      { banner: 'https://images.unsplash.com/photo-1580983218765-f663ca850938?w=500&q=80', logo: 'https://images.unsplash.com/photo-1580983218765-f663ca850938?w=100&q=80', name: 'Swift Logistics Hub', cat: 'Logistics', rating: 4.6, reviews: 98, dist: '12.1 km', open: true },
-      { banner: 'https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=500&q=80', logo: 'https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=100&q=80', name: 'TechHub Manufacturing', cat: 'Technology', rating: 4.9, reviews: 73, dist: '5.9 km', open: true }
-    ];
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• EXPLORE SECTORS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="sec sec-white" id="categories">
+  <div class="con">
+    <div class="sec-hd fu">
+      <div class="sec-lbl">Sectors</div>
+      <h2 class="sec-ttl">Explore <span>Industrial Sectors</span></h2>
+      <p class="sec-sub">Find specific suppliers across key areas of manufacturing and production</p>
+    </div>
+    <div class="cat-gallery fu" id="catGallery"></div>
+  </div>
+</section>
 
-    const DEALS = [
-      { img: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=500&q=80', disc: '-15%', store: 'Kigali Cement Corp', name: 'Bulk Cement Discount: 50% Off Transport on Orders Over 500 Bags', newP: 'Contact', oldP: 'Regular', hours: 48 },
-      { img: 'https://images.unsplash.com/photo-1542621334-a254cf47733d?w=500&q=80', disc: '-20%', store: 'SolarTech Rwanda', name: 'Wholesale Solar Panels: Special Rate For Real Estate Developers', newP: '-20%', oldP: 'Retail', hours: 72 },
-      { img: 'https://images.unsplash.com/photo-1580983218765-f663ca850938?w=500&q=80', disc: 'Flat', store: 'Swift Logistics Hub', name: 'Citywide Freight Promo: Flat Delivery Fee for B2B Transport', newP: 'RWF 50K', oldP: 'RWF 80K', hours: 24 }
-    ];
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• FEATURED INDUSTRIAL PARTNERS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="sec sec-alt" id="featured">
+  <div class="con-wide">
+    <div class="sec-hd fu">
+      <div class="sec-lbl">Verified</div>
+      <h2 class="sec-ttl">Featured <span>Manufacturers</span></h2>
+      <p class="sec-sub">Top-rated industrial partners ensuring quality and scale in the city</p>
+    </div>
+    <div style="position:relative" class="fu">
+      <div class="carousel-outer"><div class="carousel-track" id="carTrack"></div></div>
+      <div class="car-nav">
+        <button class="car-arrow" id="carPrev"><i class="fas fa-chevron-left"></i></button>
+        <div class="car-dots" id="carDots"></div>
+        <button class="car-arrow" id="carNext"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
 
-    const NEW_PRODUCTS = [
-      { img: 'https://images.unsplash.com/photo-1416879598555-d1fcbc92383c?w=300&q=80', store: 'Kigali Transport', name: 'New Fleet Expansion Tender', price: 'Open' },
-      { img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=300&q=80', store: 'OfficeFurn', name: 'Ergonomic Corporate Package', price: 'Bulk Quote' },
-      { img: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=300&q=80', store: 'AgriPack', name: 'Eco-friendly Factory Supply', price: '-10%' },
-      { img: 'https://images.unsplash.com/photo-1615810220468-fa15f5a8b71d?w=300&q=80', store: 'SteelWorks Inc', name: 'High-Grade Rebar Distribution', price: 'Contract' },
-      { img: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=300&q=80', store: 'TechHub Mfg', name: 'Smart Factory Integration Project', price: 'RFP Open' },
-      { img: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=300&q=80', store: 'BuildRight', name: 'Residential Complex Supply Tender', price: 'Bid Now' },
-    ];
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• PROJECTS / TENDERS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="sec sec-white" id="new-arrivals">
+  <div class="con">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:12px" class="fu">
+      <div>
+        <div class="sec-lbl" style="justify-content:flex-start">Opportunities</div>
+        <h2 class="sec-ttl" style="text-align:left;margin-bottom:0">Latest <span>City Projects</span> & Tenders</h2>
+      </div>
+      <a href="#" class="view-all">View all <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="new-scroll fu"><div class="new-track" id="newTrack"></div></div>
+  </div>
+</section>
 
-    /* ── STATE ─────────────────────────────────────────────────── */
-    let carIdx = 0;
-    let autoScrollT;
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• SHOP LOCAL BANNER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<section class="local-banner">
+  <div class="lb-circles">
+    <div class="lb-c a"></div><div class="lb-c b"></div><div class="lb-c c"></div>
+  </div>
+  <div class="lb-content fu">
+    <div class="lb-counter">
+      <i class="fas fa-circle" style="font-size:8px"></i>
+      <span id="purchaseCount">850+</span> B2B Contracts this year
+    </div>
+    <h2 class="lb-h">Powering the City's Business Ecosystem</h2>
+    <p class="lb-p">Partner with local factories to reduce logistics costs, improve quality control, and support the community's economic growth.</p>
+    <div class="lb-actions">
+      <button class="btn-lb-p"><i class="fas fa-industry" style="margin-right:8px"></i>Explore B2B Deals</button>
+      <button class="btn-lb-s"><i class="fas fa-truck-loading" style="margin-right:8px"></i>Logistics Partners</button>
+    </div>
+    <div class="lb-trust">
+      <div class="lb-t"><i class="fas fa-check-circle"></i>Verified Factories</div>
+      <div class="lb-t"><i class="fas fa-check-circle"></i>Bulk Pricing</div>
+      <div class="lb-t"><i class="fas fa-check-circle"></i>Secure Contracts</div>
+      <div class="lb-t"><i class="fas fa-check-circle"></i>ISO Certified</div>
+    </div>
+  </div>
+</section>
 
-    /* ── UTILS ─────────────────────────────────────────────────── */
-    function stars(r) {
-      let s = '';
-      for (let i = 1; i <= 5; i++) {
-        s += i <= Math.floor(r) ? '<i class="fas fa-star"></i>'
-          : (i - r) < 1 ? '<i class="fas fa-star-half-alt"></i>'
-            : '<i class="far fa-star"></i>';
-      }
-      return s;
-    }
-    function dealTimerStr(h) {
-      const m = Math.floor(Math.random() * 60);
-      return `${h}h ${m}m left`;
-    }
-    function esc(s) { return s.replace(/'/g, "\\'"); }
-
-    /* ── RENDER CATEGORIES ──────────────────────────────────────── */
-    function renderCategories() {
-      const g = document.getElementById('catGallery');
-      g.innerHTML = CATEGORIES.map((c, i) => `
-        <div class="cat-card fu d${(i % 6) + 1} ${c.wide ? 'wide' : ''}" onclick="openSectorModal('${esc(c.name)}')" title="View Vendors in ${c.name}">
-          <img src="${c.img}" alt="${c.name}" loading="lazy">
-          <div class="cat-ov"></div>
-          <div class="cat-info">
-            <div class="cat-name">${c.name}</div>
-            <div class="cat-cnt">${c.count} suppliers</div>
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• FOOTER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<footer>
+  <div class="ft-inner">
+    <div class="ft-grid">
+      <div>
+        <div class="ft-logo">
+          <div class="logo-mark">D</div>
+          <div class="logo-text"><div class="main">Dili-Zone</div><div class="sub">Your City Guide</div></div>
+        </div>
+        <p class="ft-desc">Dili's premier business and shopping directory. Connecting locals with the best stores and services since 2025.</p>
+        <div class="soc-links">
+          <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="ft-col">
+        <h4>Industrial Sectors</h4>
+        <ul>
+          <li><a href="#">Manufacturing</a></li>
+          <li><a href="#">Construction & Real Estate</a></li>
+          <li><a href="#">Technology & IT</a></li>
+          <li><a href="#">Agriculture & Food</a></li>
+          <li><a href="#">Logistics & Transport</a></li>
+          <li><a href="#">Energy & Utilities</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="restaurants.html">Restaurants</a></li>
+          <li><a href="hotels.html">Hotels</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="list-your-store.html">List Your Factory</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Contact Us</h4>
+        <div class="ft-contact"><i class="fas fa-map-marker-alt"></i><span>Kigali-Gasabo-Rwanda</span></div>
+        <div class="ft-contact"><i class="fas fa-phone"></i><span>+250780491405</span></div>
+        <div class="ft-contact"><i class="fas fa-envelope"></i><span>info@dilizone.com</span></div>
+        <div class="ft-contact"><i class="fas fa-clock"></i><span>Monâ€“Fri: 8amâ€“6pm</span></div>
+        <div style="margin-top:16px">
+          <h4 style="margin-bottom:10px">Newsletter</h4>
+          <div style="display:flex;border:1px solid rgba(255,255,255,0.15);border-radius:8px;overflow:hidden">
+            <input type="email" placeholder="Your email" style="flex:1;background:transparent;border:none;outline:none;padding:10px 12px;font-family:var(--font-b);font-size:12px;color:white">
+            <button style="background:var(--red);border:none;padding:0 14px;color:white;font-size:12px;font-weight:700;cursor:pointer">Go</button>
           </div>
         </div>
-      `).join('');
-      observe();
-    }
+      </div>
+    </div>
+    <div class="ft-bot">
+      <p>Â© <span id="yr"></span> Dili-Zone. All rights reserved. Made with â¤ï¸ by Wilfix.</p>
+      <div style="display:flex;gap:18px">
+        <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
 
-    /* ── CAROUSEL ───────────────────────────────────────────────── */
-    function getVisible() {
-      if (window.innerWidth <= 600) return 1;
-      if (window.innerWidth <= 860) return 2;
-      if (window.innerWidth <= 1100) return 3;
-      return 4;
-    }
+<button id="btt" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
 
-    function renderCarousel() {
-      const track = document.getElementById('carTrack');
-      const dots = document.getElementById('carDots');
-      track.innerHTML = FEATURED_STORES.map(s => `
-        <div class="store-card">
-          <div class="store-img">
-            <img src="${s.banner}" alt="${s.name}" loading="lazy">
-            <div class="store-logo"><img src="${s.logo}" alt="${s.name}"></div>
-            <div class="open-dot">
-              <div class="dot ${s.open ? 'open' : 'closed'}"></div>
-              ${s.open ? 'Operating' : 'Closed'}
-            </div>
-          </div>
-          <div class="store-body">
-            <div class="store-cat">${s.cat}</div>
-            <div class="store-name">${s.name}</div>
-            <div class="store-stars"><div class="stars">${stars(s.rating)}</div><span class="cnt">${s.rating} (${s.reviews})</span></div>
-            <div class="store-foot">
-              <span class="store-dist"><i class="fas fa-location-dot"></i>${s.dist}</span>
-              <button class="btn-visit" onclick="openPartnerModal('${esc(s.name)}')">Partner Details</button>
-            </div>
-          </div>
+<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• JS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<script>
+/* â”€â”€ DATA â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+const CATEGORIES = [
+  { img:'https://images.unsplash.com/photo-1565514020179-026b92b84bb8?w=600&q=80', name:'Manufacturing', count:45, wide:false },
+  { img:'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80', name:'Construction', count:32, wide:true },
+  { img:'https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80', name:'Technology & IT', count:58, wide:false },
+  { img:'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&q=80', name:'Agriculture & Food', count:76, wide:false },
+  { img:'https://images.unsplash.com/photo-1586528116311-ad8ed745d140?w=600&q=80', name:'Logistics', count:24, wide:false },
+  { img:'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80', name:'Energy & Solar', count:19, wide:true },
+];
+
+const FEATURED_STORES = [
+  { banner:'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=500&q=80', logo:'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=100&q=80', name:'Kigali Cement Corp', cat:'Construction', rating:4.9, reviews:214, dist:'1.2 km', open:true },
+  { banner:'https://images.unsplash.com/photo-1521661642954-20a22cfaebaf?w=500&q=80', logo:'https://images.unsplash.com/photo-1521661642954-20a22cfaebaf?w=100&q=80', name:'AgriPro Processors', cat:'Agriculture', rating:4.7, reviews:167, dist:'8.5 km', open:true },
+  { banner:'https://images.unsplash.com/photo-1542621334-a254cf47733d?w=500&q=80', logo:'https://images.unsplash.com/photo-1542621334-a254cf47733d?w=100&q=80', name:'SolarTech Rwanda', cat:'Energy', rating:4.8, reviews:189, dist:'3.7 km', open:false },
+  { banner:'https://images.unsplash.com/photo-1580983218765-f663ca850938?w=500&q=80', logo:'https://images.unsplash.com/photo-1580983218765-f663ca850938?w=100&q=80', name:'Swift Logistics Hub', cat:'Logistics', rating:4.6, reviews:98, dist:'12.1 km', open:true },
+  { banner:'https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=500&q=80', logo:'https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=100&q=80', name:'TechHub Manufacturing', cat:'Technology', rating:4.9, reviews:73, dist:'5.9 km', open:true }
+];
+
+const DEALS = [
+  { img:'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=500&q=80', disc:'-15%', store:'Kigali Cement Corp', name:'Bulk Cement Discount: 50% Off Transport on Orders Over 500 Bags', newP:'Contact', oldP:'Regular', hours:48 },
+  { img:'https://images.unsplash.com/photo-1542621334-a254cf47733d?w=500&q=80', disc:'-20%', store:'SolarTech Rwanda', name:'Wholesale Solar Panels: Special Rate For Real Estate Developers', newP:'-20%', oldP:'Retail', hours:72 },
+  { img:'https://images.unsplash.com/photo-1580983218765-f663ca850938?w=500&q=80', disc:'Flat', store:'Swift Logistics Hub', name:'Citywide Freight Promo: Flat Delivery Fee for B2B Transport', newP:'RWF 50K', oldP:'RWF 80K', hours:24 }
+];
+
+const NEW_PRODUCTS = [
+  { img:'https://images.unsplash.com/photo-1416879598555-d1fcbc92383c?w=300&q=80', store:'Kigali Transport', name:'New Fleet Expansion Tender', price:'Open', id:'n1' },
+  { img:'https://images.unsplash.com/photo-1497366216548-37526070297c?w=300&q=80', store:'OfficeFurn', name:'Ergonomic Corporate Package', price:'Bulk Quote', id:'n2' },
+  { img:'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=300&q=80', store:'AgriPack', name:'Eco-friendly Factory Supply', price:'-10%', id:'n3' },
+  { img:'https://images.unsplash.com/photo-1615810220468-fa15f5a8b71d?w=300&q=80', store:'SteelWorks Inc', name:'High-Grade Rebar Distribution', price:'Contract', id:'n4' },
+];
+
+/* â”€â”€ STATE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+let carIdx = 0;
+let autoScrollT;
+
+/* â”€â”€ UTILS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+function stars(r) {
+  let s = '';
+  for (let i = 1; i <= 5; i++) {
+    s += i <= Math.floor(r) ? '<i class="fas fa-star"></i>'
+       : i - r < 1 ? '<i class="fas fa-star-half-alt"></i>'
+       : '<i class="far fa-star"></i>';
+  }
+  return s;
+}
+function dealTimerStr(h) {
+  const m = Math.floor(Math.random() * 60);
+  return `${h}h ${m}m left`;
+}
+
+/* â”€â”€ RENDER CATEGORIES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+function renderCategories() {
+  const g = document.getElementById('catGallery');
+  g.innerHTML = CATEGORIES.map((c, i) => `
+    <div class="cat-card fu d${(i%6)+1} ${c.wide?'wide':''}">
+      <img src="${c.img}" alt="${c.name}" loading="lazy">
+      <div class="cat-ov"></div>
+      <div class="cat-info">
+        <div class="cat-name">${c.name}</div>
+        <div class="cat-cnt">${c.count} suppliers</div>
+      </div>
+    </div>
+  `).join('');
+  observe();
+}
+
+/* â”€â”€ RENDER CAROUSEL â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+function getVisible() {
+  if (window.innerWidth <= 600) return 1;
+  if (window.innerWidth <= 860) return 2;
+  if (window.innerWidth <= 1100) return 3;
+  return 4;
+}
+
+function renderCarousel() {
+  const track = document.getElementById('carTrack');
+  const dots = document.getElementById('carDots');
+  track.innerHTML = FEATURED_STORES.map(s => `
+    <div class="store-card">
+      <div class="store-img">
+        <img src="${s.banner}" alt="${s.name}" loading="lazy">
+        <div class="store-logo"><img src="${s.logo}" alt="${s.name}"></div>
+        <div class="open-dot">
+          <div class="dot ${s.open?'open':'closed'}"></div>
+          ${s.open?'Operating':'Closed'}
         </div>
-      `).join('');
+      </div>
+      <div class="store-body">
+        <div class="store-cat">${s.cat}</div>
+        <div class="store-name">${s.name}</div>
+        <div class="store-stars"><div class="stars">${stars(s.rating)}</div><span class="cnt">${s.rating} (${s.reviews})</span></div>
+        <div class="store-foot">
+          <span class="store-dist"><i class="fas fa-location-dot"></i>${s.dist}</span>
+          <button class="btn-visit">Partner Details</button>
+        </div>
+      </div>
+    </div>
+  `).join('');
 
-      const pages = Math.ceil(FEATURED_STORES.length / getVisible());
-      dots.innerHTML = Array.from({ length: pages }, (_, i) =>
-        `<div class="cdot ${i === 0 ? 'on' : ''}" onclick="goSlide(${i})"></div>`
-      ).join('');
-      startAuto();
-    }
+  const pages = Math.ceil(FEATURED_STORES.length / getVisible());
+  dots.innerHTML = Array.from({length: pages}, (_, i) => `<div class="cdot ${i===0?'on':''}" onclick="goSlide(${i})"></div>`).join('');
+  startAuto();
+}
 
-    /* FIX: updateCar now uses requestAnimationFrame to ensure card widths are painted */
-    function updateCar() {
-      requestAnimationFrame(() => {
-        const track = document.getElementById('carTrack');
-        const v = getVisible();
-        const max = Math.max(0, FEATURED_STORES.length - v);
-        if (carIdx > max) carIdx = 0;
-        if (carIdx < 0) carIdx = max;
-        const card = track.querySelector('.store-card');
-        if (!card) return;
-        const w = card.offsetWidth + 20;
-        track.style.transform = `translateX(-${carIdx * w}px)`;
-        document.querySelectorAll('.cdot').forEach((d, i) =>
-          d.classList.toggle('on', i === Math.floor(carIdx / v))
-        );
-      });
-    }
+function updateCar() {
+  const track = document.getElementById('carTrack');
+  const v = getVisible();
+  const max = FEATURED_STORES.length - v;
+  if (carIdx > max) carIdx = 0;
+  if (carIdx < 0) carIdx = max;
+  const card = track.querySelector('.store-card');
+  if (!card) return;
+  const w = card.offsetWidth + 20;
+  track.style.transform = `translateX(-${carIdx * w}px)`;
+  document.querySelectorAll('.cdot').forEach((d, i) => d.classList.toggle('on', i === Math.floor(carIdx / v)));
+}
 
-    function goSlide(i) { carIdx = i * getVisible(); updateCar(); resetAuto(); }
-    function startAuto() {
-      clearInterval(autoScrollT);
-      autoScrollT = setInterval(() => { carIdx++; updateCar(); }, 4500);
-      const track = document.getElementById('carTrack');
-      track.addEventListener('mouseenter', () => clearInterval(autoScrollT), { once: false });
-      track.addEventListener('mouseleave', startAuto, { once: false });
-    }
-    function resetAuto() { clearInterval(autoScrollT); startAuto(); }
+function goSlide(i) { carIdx = i * getVisible(); updateCar(); resetAuto(); }
+function startAuto() {
+  clearInterval(autoScrollT);
+  autoScrollT = setInterval(() => { carIdx++; updateCar(); }, 4500);
+  document.getElementById('carTrack').addEventListener('mouseenter', () => clearInterval(autoScrollT));
+  document.getElementById('carTrack').addEventListener('mouseleave', startAuto);
+}
+function resetAuto() { clearInterval(autoScrollT); startAuto(); }
+document.getElementById('carPrev').addEventListener('click', () => { carIdx--; updateCar(); resetAuto(); });
+document.getElementById('carNext').addEventListener('click', () => { carIdx++; updateCar(); resetAuto(); });
+window.addEventListener('resize', () => { carIdx = 0; updateCar(); });
 
-    document.getElementById('carPrev').addEventListener('click', () => { carIdx--; updateCar(); resetAuto(); });
-    document.getElementById('carNext').addEventListener('click', () => { carIdx++; updateCar(); resetAuto(); });
+/* â”€â”€ RENDER DEALS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+function renderDeals() {
+  const g = document.getElementById('dealsGrid');
+  g.innerHTML = DEALS.slice(0, 3).map(d => `
+    <div class="deal-card fu">
+      <div class="deal-img" style="height:200px;">
+        <img src="${d.img}" alt="${d.name}" loading="lazy">
+        <div class="disc-badge" style="background:var(--navy); color:var(--gold); font-size:12px;">${d.disc}</div>
+        <div class="deal-timer" style="background:var(--navy-dk);"><i class="fas fa-clock" style="color:var(--gold)"></i> ${dealTimerStr(d.hours)}</div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-store" style="color:var(--red); font-size:11px;">${d.store}</div>
+        <div class="deal-name" style="font-size:1.1rem; line-height:1.4; margin-bottom:12px;">${d.name}</div>
+        <div class="deal-price"><span class="price-new" style="font-size:1.1rem;">${d.newP}</span> <span class="price-old" style="font-size:0.9rem;">${d.oldP}</span></div>
+        <button class="btn-deal" style="background:var(--red); font-size:13px;"><i class="fas fa-envelope"></i> Request Quote</button>
+      </div>
+    </div>
+  `).join('');
+  observe();
+}
 
-    /* FIX: debounced resize so carousel recalculates correctly */
-    let resizeTimer;
-    window.addEventListener('resize', () => {
-      clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(() => { carIdx = 0; updateCar(); }, 150);
+/* â”€â”€ NEW ARRIVALS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+function renderNew() {
+  const t = document.getElementById('newTrack');
+  t.innerHTML = NEW_PRODUCTS.map(p => `
+    <div class="new-card" style="flex:0 0 200px;">
+      <div class="new-img" style="height:160px;">
+        <img src="${p.img}" alt="${p.name}" loading="lazy">
+        <div class="new-badge" style="background:var(--navy); color:white;">OPEN</div>
+      </div>
+      <div class="new-body">
+        <div class="new-store">${p.store}</div>
+        <div class="new-name">${p.name}</div>
+        <div class="new-price">${p.price}</div>
+      </div>
+    </div>
+  `).join('');
+}
+
+/* â”€â”€ AUTOCOMPLETE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+const suggestions = ['Kigali Cement Corp','TechHub Manufacturing','AgriPro Processors','SolarTech Rwanda','Swift Logistics Hub','SteelWorks Inc'];
+const heroSrc = document.getElementById('heroSrc');
+const acDrop = document.getElementById('acDrop');
+heroSrc.addEventListener('input', function() {
+  const v = this.value.toLowerCase();
+  if (!v) { acDrop.classList.remove('open'); return; }
+  const f = suggestions.filter(s => s.toLowerCase().includes(v));
+  acDrop.innerHTML = f.map(s => `<div class="ac-item" onclick="setSrc('${s}')"><i class="fas fa-industry"></i>${s}</div>`).join('');
+  acDrop.classList.toggle('open', f.length > 0);
+});
+heroSrc.addEventListener('focus', function() {
+  if (!this.value) {
+    acDrop.innerHTML = suggestions.slice(0, 5).map(s => `<div class="ac-item" onclick="setSrc('${s}')"><i class="fas fa-industry"></i>${s}</div>`).join('');
+    acDrop.classList.add('open');
+  }
+});
+document.addEventListener('click', e => { if (!e.target.closest('.search-wrap')) acDrop.classList.remove('open'); });
+function setSrc(v) { heroSrc.value = v; acDrop.classList.remove('open'); }
+function doSearch() { acDrop.classList.remove('open'); document.getElementById('categories').scrollIntoView({ behavior:'smooth' }); }
+
+/* â”€â”€ SCROLL OBSERVE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+function observe() {
+  const ob = new IntersectionObserver(es => {
+    es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); ob.unobserve(e.target); } });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.fu:not(.on)').forEach(el => ob.observe(el));
+}
+
+/* â”€â”€ HAMBURGER â”€â”€ (guarded) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+(function setupHamburger() {
+  const hbg = document.getElementById('hbg');
+  const mm = document.getElementById('mobMenu');
+  const mo = document.getElementById('mobOv');
+  if (!hbg || !mm || !mo) return; // elements absent on this page — skip
+  hbg.addEventListener('click', () => { hbg.classList.toggle('open'); mm.classList.toggle('open'); mo.classList.toggle('open'); });
+  mo.addEventListener('click', () => { hbg.classList.remove('open'); mm.classList.remove('open'); mo.classList.remove('open'); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { hbg.classList.remove('open'); mm.classList.remove('open'); mo.classList.remove('open'); }));
+})();
+
+/* â”€â”€ HEADER SCROLL + MOBILE MENU (index-like) â”€â”€ */
+(function setupHeaderAndMenu(){
+  // header scrolled class
+  const mh = document.getElementById('mainHeader');
+  if (mh) {
+    window.addEventListener('scroll', () => { mh.classList.toggle('scrolled', window.scrollY > 40); }, { passive: true });
+  }
+
+  // mobile menu toggling using same IDs as index.html
+  const tog = document.getElementById('menuToggle');
+  const nav = document.getElementById('navWrapper');
+  const ov = document.getElementById('navOverlay');
+  if (tog && nav && ov) {
+    tog.addEventListener('click', () => {
+      const o = nav.classList.toggle('open');
+      tog.classList.toggle('open', o);
+      ov.classList.toggle('open', o);
+      document.body.style.overflow = o ? 'hidden' : '';
     });
-
-    /* ── RENDER DEALS ───────────────────────────────────────────── */
-    function renderDeals() {
-      const g = document.getElementById('dealsGrid');
-      g.innerHTML = DEALS.map(d => `
-        <div class="deal-card fu">
-          <div class="deal-img" style="height:200px;">
-            <img src="${d.img}" alt="${d.name}" loading="lazy">
-            <div class="disc-badge" style="background:var(--navy);color:var(--gold);font-size:12px;">${d.disc}</div>
-            <div class="deal-timer"><i class="fas fa-clock" style="color:var(--gold)"></i> ${dealTimerStr(d.hours)}</div>
-          </div>
-          <div class="deal-body">
-            <div class="deal-store" style="color:var(--red);font-size:11px;">${d.store}</div>
-            <div class="deal-name" style="font-size:1rem;line-height:1.4;margin-bottom:12px;">${d.name}</div>
-            <div class="deal-price"><span class="price-new" style="font-size:1.1rem;">${d.newP}</span> <span class="price-old">${d.oldP}</span></div>
-            <div style="display:flex;gap:8px;margin-top:12px">
-              <button class="btn-deal" style="flex:1;background:var(--navy);font-size:12px;padding:10px" onclick="openDealDetails('${esc(d.name)}')"><i class="fas fa-eye"></i> Details</button>
-              <button class="btn-deal" style="flex:1;background:var(--red);font-size:12px;padding:10px" onclick="openDealModal('${esc(d.name)}')"><i class="fas fa-tag"></i> Take Offer</button>
-            </div>
-          </div>
-        </div>
-      `).join('');
-      observe();
-    }
-
-    /* ── RENDER NEW / TENDERS ───────────────────────────────────── */
-    function renderNew() {
-      const t = document.getElementById('newTrack');
-      t.innerHTML = NEW_PRODUCTS.map(p => `
-        <div class="new-card">
-          <div class="new-img">
-            <img src="${p.img}" alt="${p.name}" loading="lazy">
-            <div class="new-badge" style="background:var(--navy);color:white;">OPEN</div>
-          </div>
-          <div class="new-body">
-            <div class="new-store">${p.store}</div>
-            <div class="new-name">${p.name}</div>
-            <div class="new-price">${p.price}</div>
-          </div>
-        </div>
-      `).join('');
-    }
-
-    /* ── AUTOCOMPLETE ───────────────────────────────────────────── */
-    const suggestions = ['Kigali Cement Corp', 'TechHub Manufacturing', 'AgriPro Processors', 'SolarTech Rwanda', 'Swift Logistics Hub', 'SteelWorks Inc'];
-    const heroSrc = document.getElementById('heroSrc');
-    const acDrop = document.getElementById('acDrop');
-
-    heroSrc.addEventListener('input', function () {
-      const v = this.value.toLowerCase();
-      if (!v) { acDrop.classList.remove('open'); return; }
-      const f = suggestions.filter(s => s.toLowerCase().includes(v));
-      acDrop.innerHTML = f.map(s => `<div class="ac-item" onclick="setSrc('${esc(s)}')"><i class="fas fa-industry"></i>${s}</div>`).join('');
-      acDrop.classList.toggle('open', f.length > 0);
-    });
-    heroSrc.addEventListener('focus', function () {
-      if (!this.value) {
-        acDrop.innerHTML = suggestions.slice(0, 5).map(s => `<div class="ac-item" onclick="setSrc('${esc(s)}')"><i class="fas fa-industry"></i>${s}</div>`).join('');
-        acDrop.classList.add('open');
-      }
-    });
-    document.addEventListener('click', e => {
-      if (!e.target.closest('.search-wrap')) acDrop.classList.remove('open');
-    });
-    function setSrc(v) { heroSrc.value = v; acDrop.classList.remove('open'); }
-    function doSearch() { acDrop.classList.remove('open'); document.getElementById('categories').scrollIntoView({ behavior: 'smooth' }); }
-
-    /* ── SCROLL OBSERVE ─────────────────────────────────────────── */
-    function observe() {
-      const ob = new IntersectionObserver(es => {
-        es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); ob.unobserve(e.target); } });
-      }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-      document.querySelectorAll('.fu:not(.on)').forEach(el => ob.observe(el));
-    }
-
-    /* ── HAMBURGER ──────────────────────────────────────────────── */
-    const hbg = document.getElementById('hbg');
-    const mm = document.getElementById('mobMenu');
-    const mo = document.getElementById('mobOv');
-    hbg.addEventListener('click', () => {
-      hbg.classList.toggle('open');
-      mm.classList.toggle('open');
-      mo.classList.toggle('open');
-    });
-    mo.addEventListener('click', () => {
-      hbg.classList.remove('open');
-      mm.classList.remove('open');
-      mo.classList.remove('open');
-    });
-    mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-      hbg.classList.remove('open');
-      mm.classList.remove('open');
-      mo.classList.remove('open');
-    }));
-
-    /* ── BACK TO TOP ────────────────────────────────────────────── */
-    const btt = document.getElementById('btt');
-    window.addEventListener('scroll', () => btt.classList.toggle('on', window.scrollY > 400), { passive: true });
-    btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-
-    /* ── PURCHASE COUNTER ───────────────────────────────────────── */
-    function animatePurchases() {
-      const el = document.getElementById('purchaseCount');
-      if (!el) return;
-      const target = 850;
-      const obs = new IntersectionObserver(([entry]) => {
-        if (entry.isIntersecting) {
-          const d = 2000, st = performance.now();
-          (function u(now) {
-            const p = Math.min((now - st) / d, 1);
-            el.textContent = Math.round(p * target).toLocaleString() + '+';
-            if (p < 1) requestAnimationFrame(u);
-          })(st);
-          obs.disconnect();
-        }
-      }, { threshold: 0.5 });
-      obs.observe(el);
-    }
-
-    /* ── STICKY HEADER SHADOW ───────────────────────────────────── */
-    window.addEventListener('scroll', () => {
-      document.getElementById('header').style.boxShadow = window.scrollY > 10 ? '0 4px 20px rgba(0,0,0,0.28)' : 'none';
-    }, { passive: true });
-
-    /* ── YEAR ───────────────────────────────────────────────────── */
-    document.getElementById('yr').textContent = new Date().getFullYear();
-
-    /* ── MODAL FUNCTIONS ─────────────────────────────────────────
-       FIX: closeModal no longer relies on e.target.id check which
-       was broken. Overlay click handled via separate listener.    */
-    const overlay = document.getElementById('commonModal');
-    overlay.addEventListener('click', function (e) {
-      if (e.target === overlay) closeModal();
-    });
-
-    function closeModal() {
-      document.getElementById('commonModal').classList.remove('open');
-    }
-
-    const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx8VuBmrkDKAvPieeqXtB3Sk9ctbDGVt8HSxoBp9-03ui_V9MXoVuMZ96rlm7ytTdrb/exec';
-
-    async function submitDealForm(e, dealName) {
-      e.preventDefault();
-      const form = e.target;
-      const btn = form.querySelector('button[type="submit"]');
-      const ogText = btn.innerHTML;
-      btn.innerHTML = '<i class="fas fa-spinner fa-spin" style="margin-right:8px"></i> Sending...';
-      btn.disabled = true;
-      const params = new URLSearchParams({
-        page: 'Industries', timestamp: new Date().toLocaleString(),
-        customerName: form.querySelector('[name="name"]').value,
-        companyName: form.querySelector('[name="company"]').value,
-        customerEmail: form.querySelector('[name="email"]').value,
-        customerPhone: "'" + form.querySelector('[name="phone"]').value,
-        dealName, requestDetails: form.querySelector('[name="details"]').value
-      });
-      try {
-        await fetch(GOOGLE_SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: params.toString() });
-        alert('Request sent successfully! Our team will contact you shortly.');
-        closeModal();
-      } catch (err) {
-        alert('There was an error submitting your request. Please try again.');
-      } finally {
-        btn.innerHTML = ogText;
-        btn.disabled = false;
-      }
-    }
-
-    function openSectorModal(sectorName) {
-      document.getElementById('modalTitle').innerText = sectorName + ' Partners';
-      document.getElementById('modalDesc').innerText = 'Explore top verified vendors and manufacturers in ' + sectorName + '.';
-      const vendors = FEATURED_STORES.filter(s => s.cat.includes(sectorName.split(' ')[0]) || sectorName.includes(s.cat));
-      const list = vendors.length > 0 ? vendors : FEATURED_STORES.slice(0, 3);
-      document.getElementById('modalBody').innerHTML = `<div class="vendor-list">${list.map(v => `
-        <div class="vendor-item">
-          <img src="${v.logo}" alt="${v.name}">
-          <div class="vendor-info">
-            <div class="vendor-cat">${v.cat}</div>
-            <div class="vendor-name">${v.name}</div>
-            <div style="font-size:12px;color:var(--gray-600);margin-top:2px;">
-              <i class="fas fa-star" style="color:var(--gold)"></i> ${v.rating} &bull; ${v.dist}
-            </div>
-          </div>
-          <button class="btn-visit" onclick="closeModal();setTimeout(()=>openPartnerModal('${esc(v.name)}'),300)">Details</button>
-        </div>
-      `).join('')}</div>`;
-      document.getElementById('commonModal').classList.add('open');
-    }
-
-    function openDealDetails(dealName) {
-      const deal = DEALS.find(d => d.name === dealName);
-      if (!deal) return;
-      document.getElementById('modalTitle').innerText = deal.store;
-      document.getElementById('modalDesc').innerText = 'Deal Details';
-      document.getElementById('modalBody').innerHTML = `
-        <img src="${deal.img}" style="width:100%;height:220px;object-fit:cover;border-radius:12px;margin-bottom:16px">
-        <h4 style="font-size:1.1rem;margin-bottom:8px">${deal.name}</h4>
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
-          <div><span style="font-weight:800;font-size:1.2rem;color:var(--red)">${deal.newP}</span> <span style="text-decoration:line-through;color:var(--gray-400)">${deal.oldP}</span></div>
-          <div style="background:var(--navy);color:var(--gold);padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700">${deal.disc} OFF</div>
-        </div>
-        <button class="btn-submit" onclick="closeModal();setTimeout(()=>openDealModal('${esc(dealName)}'),300)"><i class="fas fa-tag"></i> Take Offer</button>
-      `;
-      document.getElementById('commonModal').classList.add('open');
-    }
-
-    function openDealModal(dealName) {
-      document.getElementById('modalTitle').innerText = 'Request Quote / Secure Deal';
-      document.getElementById('modalDesc').innerText = `Requesting a quote for: ${dealName}`;
-      document.getElementById('modalBody').innerHTML = `
-        <form onsubmit="submitDealForm(event,'${esc(dealName)}')">
-          <div class="form-group"><label>Your Name</label><input type="text" name="name" class="form-control" placeholder="John Doe" required></div>
-          <div class="form-group"><label>Company Name</label><input type="text" name="company" class="form-control" placeholder="ABC Corp" required></div>
-          <div class="form-group" style="display:flex;gap:15px">
-            <div style="flex:1"><label>Email</label><input type="email" name="email" class="form-control" placeholder="john@example.com" required></div>
-            <div style="flex:1"><label>Phone</label><input type="tel" name="phone" class="form-control" placeholder="+250..." required></div>
-          </div>
-          <div class="form-group"><label>Quantity / Request Details</label><textarea name="details" class="form-control" rows="3" placeholder="I am looking to order..." required></textarea></div>
-          <button type="submit" class="btn-submit"><i class="fas fa-paper-plane" style="margin-right:8px"></i>Send Inquiry</button>
-        </form>
-      `;
-      document.getElementById('commonModal').classList.add('open');
-    }
-
-    function openPartnerModal(partnerName) {
-      document.getElementById('modalTitle').innerText = partnerName;
-      document.getElementById('modalDesc').innerText = 'Verified Industrial Partner Profile';
-      document.getElementById('modalBody').innerHTML = `
-        <div style="text-align:center;margin-bottom:24px;">
-          <div style="width:80px;height:80px;border-radius:14px;background:rgba(26,42,108,0.05);border:1px solid rgba(26,42,108,0.1);margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:32px;color:var(--navy);"><i class="fas fa-industry"></i></div>
-          <h4 style="font-size:1.3rem;font-weight:800;margin-bottom:6px;">${partnerName}</h4>
-          <span style="display:inline-block;padding:5px 12px;background:rgba(16,185,129,0.1);color:var(--green);border-radius:100px;font-size:11px;font-weight:800;"><i class="fas fa-check-circle" style="margin-right:3px"></i> VERIFIED &amp; CERTIFIED</span>
-        </div>
-        <p style="font-size:14px;color:var(--gray-600);line-height:1.7;margin-bottom:24px;text-align:center;">
-          ${partnerName} is one of the leading manufacturers in the region, providing scalable B2B solutions and wholesale distribution with integrated logistics support.
-        </p>
-        <div style="display:flex;gap:12px;flex-wrap:wrap;">
-          <button class="btn-submit" style="flex:1;min-width:140px" onclick="alert('Redirecting to full partner profile...')">View Full Profile</button>
-          <button class="btn-submit" style="flex:1;min-width:140px;background:transparent;border:1.5px solid var(--navy);color:var(--navy)" onclick="closeModal();setTimeout(()=>openDealModal('General Inquiry: ${esc(partnerName)}'),300)">Message Direct</button>
-        </div>
-      `;
-      document.getElementById('commonModal').classList.add('open');
-    }
-
-    /* ── VENDOR MODAL (single definition – FIX: was duplicated) ── */
-    function openVendorModal() {
-      document.getElementById('vSuccess').style.display = 'none';
-      document.getElementById('vendorForm').style.display = '';
-      document.getElementById('vendorForm').reset();
-      document.getElementById('vendorModal').style.display = 'flex';
-      document.body.style.overflow = 'hidden';
-    }
-    function closeVendorModal() {
-      document.getElementById('vendorModal').style.display = 'none';
+    ov.addEventListener('click', () => {
+      nav.classList.remove('open');
+      tog.classList.remove('open');
+      ov.classList.remove('open');
       document.body.style.overflow = '';
-    }
-    document.getElementById('vendorModal').addEventListener('click', e => {
-      if (e.target === document.getElementById('vendorModal')) closeVendorModal();
     });
+  }
 
-    async function submitVendor(e) {
-      e.preventDefault();
-      const btn = document.getElementById('vSubmitBtn');
-      btn.textContent = 'Submitting…'; btn.disabled = true;
-      const fd = new FormData(e.target);
-      const p = new URLSearchParams({
-        page: 'VendorApplication', timestamp: new Date().toLocaleString(),
-        firstName: fd.get('vFirstName'), lastName: fd.get('vLastName'),
-        sector: fd.get('vSector'), email: fd.get('vEmail'),
-        phone: "'" + fd.get('vPhone'), address: fd.get('vAddress'), reason: fd.get('vReason')
-      });
-      try {
-        await fetch(GOOGLE_SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: p.toString() });
-        document.getElementById('vSuccess').style.display = 'block';
-        e.target.style.display = 'none';
-      } catch {
-        alert('Error. Please try again.');
-      } finally {
-        btn.textContent = 'Submit Application'; btn.disabled = false;
-      }
+  // vendor modal helpers (guarded)
+  function openVendorModal() {
+    const vm = document.getElementById('vendorModal');
+    if (!vm) return;
+    vm.classList.add('open');
+    const vs = document.getElementById('vSuccess'); if (vs) vs.style.display = 'none';
+    const vf = document.getElementById('vendorForm'); if (vf) { try { vf.style.display = 'block'; vf.reset(); } catch(e) {} }
+    const st = document.getElementById('vStatus'); if (st) { st.style.display = 'none'; st.className = 'v-status'; }
+    document.body.style.overflow = 'hidden';
+  }
+  function closeVendorModal() {
+    const vm = document.getElementById('vendorModal'); if (!vm) return;
+    vm.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  // expose to global only if not already defined
+  if (!window.openVendorModal) window.openVendorModal = openVendorModal;
+  if (!window.closeVendorModal) window.closeVendorModal = closeVendorModal;
+
+  const vmEl = document.getElementById('vendorModal');
+  if (vmEl) vmEl.addEventListener('click', e => { if (e.target === vmEl) closeVendorModal(); });
+})();
+
+/* â”€â”€ BACK TO TOP â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+const btt = document.getElementById('btt');
+window.addEventListener('scroll', () => btt.classList.toggle('on', window.scrollY > 400), { passive: true });
+btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+/* â”€â”€ PURCHASE COUNTER ANIMATION â”€â”€â”€â”€â”€â”€â”€â”€ */
+function animatePurchases() {
+  const el = document.getElementById('purchaseCount');
+  if (!el) return;
+  let count = 0;
+  const target = 850;
+  const obs = new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting) {
+      const d = 2000, st = performance.now();
+      (function u(now) {
+        const p = Math.min((now - st) / d, 1);
+        count = Math.round(p * target);
+        el.textContent = count.toLocaleString() + '+';
+        if (p < 1) requestAnimationFrame(u);
+      })(st);
+      obs.disconnect();
     }
+  }, { threshold: 0.5 });
+  obs.observe(el);
+}
 
-    /* ── INIT ───────────────────────────────────────────────────── */
-    document.addEventListener('DOMContentLoaded', () => {
-      renderCategories();
-      renderCarousel();
-      renderDeals();
-      renderNew();
-      animatePurchases();
-      observe();
-    });
-  </script>
+/* â”€â”€ STICKY HEADER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+const stickyHeader = document.getElementById('mainHeader');
+if (stickyHeader) {
+  window.addEventListener('scroll', () => {
+    stickyHeader.style.boxShadow = window.scrollY > 10 ? '0 4px 20px rgba(0,0,0,0.28)' : 'none';
+  }, { passive: true });
+}
+
+/* â”€â”€ YEAR â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+/* â”€â”€ INIT â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+document.addEventListener('DOMContentLoaded', () => {
+  renderCategories();
+  renderCarousel();
+  renderDeals();
+  renderNew();
+  animatePurchases();
+  observe();
+});
+</script>
 </body>
-
 </html>
+
