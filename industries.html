@@ -1,19 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="shortcut icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Dili-Zone Industries â€“ Discover the best manufacturing, wholesale, and B2B deals in the city.">
-<title>Industries â€“ Dili-Zone | Citywide Deals & Partners</title>
+<meta name="description" content="Manufacturing, construction, logistics and wholesale deals from businesses in Kigali, Rwanda. Request a quote and deal with the supplier directly.">
+<title>Industries in Kigali – B2B &amp; Bulk Deals | Dili-Zone</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
     /* ======================================================
-   DESIGN TOKENS â€” Dili-Zone Brand System
+   DESIGN TOKENS — Dili-Zone Brand System
 ====================================================== */
     :root {
       --navy: #1a2a6c;
@@ -107,339 +107,13 @@
       border-radius: 3px
     }
 
-    /* ======================================================
-   HEADER
-====================================================== */
-    #header {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 900;
-      transition: all .35s var(--ease)
-    }
-
-    .header-top {
-      background: transparent;
-      padding: 9px 0;
-      border-bottom: none;
-    }
-
-    .ht-inner {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 0 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 12px;
-      color: rgba(255, 255, 255, 0.65)
-    }
-
-    .ht-inner .left {
-      display: flex;
-      align-items: center;
-      gap: 20px
-    }
-
-    .ht-inner .left span {
-      display: flex;
-      align-items: center;
-      gap: 6px
-    }
-
-    .ht-inner .left i {
-      color: var(--gold);
-      font-size: 11px
-    }
-
-    .ht-inner .right {
-      display: flex;
-      gap: 14px
-    }
-
-    .ht-inner .right a {
-      color: rgba(255, 255, 255, 0.55);
-      transition: color .2s
-    }
-
-    .ht-inner .right a:hover,
-    .ht-inner .right a.active {
-      color: var(--gold)
-    }
-
-    .header-main {
-      background: transparent;
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border-bottom: none;
-    }
-
-    .hm-inner {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 0 20px;
-      height: 68px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px
-    }
-
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-shrink: 0
-    }
-
-    .logo-mark {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, var(--red), #e83030);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 18px;
-      font-weight: 900;
-      color: white;
-      font-family: var(--font-d);
-      box-shadow: 0 4px 14px rgba(178, 31, 31, 0.4);
-      letter-spacing: -1px
-    }
-
-    .logo-text .main {
-      font-size: 1.2rem;
-      font-weight: 800;
-      color: white;
-      letter-spacing: -.3px
-    }
-
-    .logo-text .sub {
-      font-size: 9px;
-      font-weight: 500;
-      color: var(--gold);
-      letter-spacing: 3px;
-      text-transform: uppercase
-    }
-
-    nav.main-nav {
-      display: flex;
-      align-items: center;
-      gap: 2px
-    }
-
-    nav.main-nav a {
-      padding: 8px 13px;
-      border-radius: 7px;
-      font-size: 13px;
-      font-weight: 500;
-      color: rgba(255, 255, 255, 0.7);
-      transition: all .25s var(--ease);
-      white-space: nowrap
-    }
-
-    nav.main-nav a:hover {
-      color: white;
-      background: rgba(255, 255, 255, 0.08)
-    }
-
-    nav.main-nav a.active {
-      color: white;
-      font-weight: 700;
-      background: linear-gradient(135deg, var(--red), var(--red-lt));
-      box-shadow: 0 4px 14px rgba(178, 31, 31, 0.4)
-    }
-
-    .header-right {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-shrink: 0
-    }
-
-    .btn-cart {
-      position: relative;
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      color: rgba(255, 255, 255, 0.8);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: all .3s var(--ease)
-    }
-
-    .btn-cart:hover {
-      background: var(--gold);
-      color: var(--navy-dk)
-    }
-
-    .cart-badge {
-      position: absolute;
-      top: -5px;
-      right: -5px;
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      background: var(--red);
-      color: white;
-      font-size: 9px;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 2px solid var(--navy-dk)
-    }
-
-    .btn-hdr-cta {
-      background: var(--gold);
-      color: var(--navy-dk);
-      padding: 9px 18px;
-      border-radius: 8px;
-      font-size: 12px;
-      font-weight: 700;
-      border: none;
-      transition: all .3s var(--ease);
-      white-space: nowrap
-    }
-
-    .btn-hdr-cta:hover {
-      background: var(--gold-dk);
-      transform: translateY(-1px);
-      box-shadow: 0 6px 16px rgba(255, 204, 0, 0.4)
-    }
-
-    .hamburger {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      background: none;
-      border: none;
-      padding: 5px
-    }
-
-    .hamburger span {
-      width: 22px;
-      height: 2px;
-      background: white;
-      border-radius: 1px;
-      transition: all .3s;
-      display: block
-    }
-
-    .hamburger.open span:nth-child(1) {
-      transform: rotate(45deg) translate(5px, 5px)
-    }
-
-    .hamburger.open span:nth-child(2) {
-      opacity: 0
-    }
-
-    .hamburger.open span:nth-child(3) {
-      transform: rotate(-45deg) translate(5px, -5px)
-    }
-
-    .mob-menu {
-      position: fixed;
-      top: 0;
-      right: -100%;
-      width: min(320px, 85vw);
-      height: 100vh;
-      background: var(--navy-dk);
-      z-index: 800;
-      padding: 90px 24px 40px;
-      transition: right .4s var(--ease);
-      overflow-y: auto;
-      border-left: 1px solid rgba(255, 255, 255, 0.07)
-    }
-
-    .mob-menu.open {
-      right: 0
-    }
-
-    .mob-menu a {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 13px 14px;
-      border-radius: 10px;
-      font-size: 14px;
-      font-weight: 500;
-      color: rgba(255, 255, 255, 0.75);
-      transition: all .2s;
-      margin-bottom: 3px
-    }
-
-    .mob-menu a:hover,
-    .mob-menu a.active {
-      background: rgba(255, 255, 255, 0.08);
-      color: white
-    }
-
-    .mob-menu a.active {
-      background: var(--red)
-    }
-
-    .mob-ov {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.5);
-      z-index: 799;
-      backdrop-filter: blur(2px)
-    }
-
-    .mob-ov.open {
-      display: block
-    }
-
-    /* Breadcrumb */
-    .breadcrumb-bar {
-      background: var(--gray-100);
-      padding: 11px 20px;
-      border-bottom: 1px solid var(--gray-200);
-      margin-top: 108px
-    }
-
-    .breadcrumb {
-      max-width: 1200px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 13px;
-      color: var(--gray-400)
-    }
-
-    .breadcrumb a {
-      color: var(--gray-600);
-      transition: color .2s
-    }
-
-    .breadcrumb a:hover {
-      color: var(--navy)
-    }
-
-    .breadcrumb i {
-      font-size: 10px
-    }
-
-    .breadcrumb .current {
-      color: var(--navy);
-      font-weight: 600
-    }
 
     /* ======================================================
    HERO
 ====================================================== */
     .hero {
       min-height: 560px;
-      padding: calc(80px + 108px) 20px 80px; /* preserve hero spacing while allowing it to extend behind the fixed header */
-      margin-top: -108px; /* lift hero so its background extends behind the fixed header */
+      padding: calc(var(--dz-header-h, 68px) + 56px) 20px 80px; /* hero starts at the top of the page, behind the fixed 68px header */
       position: relative;
       display: flex;
       align-items: center;
@@ -2037,124 +1711,6 @@
       line-height: 1.65
     }
 
-    /* ======================================================
-   FOOTER
-====================================================== */
-    footer {
-      background: var(--navy-dk);
-      padding: 60px 20px 0;
-      color: rgba(255, 255, 255, 0.65)
-    }
-
-    .ft-inner {
-      max-width: 1200px;
-      margin: 0 auto
-    }
-
-    .ft-grid {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr 1fr;
-      gap: 44px;
-      margin-bottom: 48px
-    }
-
-    .ft-logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 14px
-    }
-
-    .ft-desc {
-      font-size: 14px;
-      line-height: 1.72;
-      margin-bottom: 20px;
-      max-width: 255px
-    }
-
-    .soc-links {
-      display: flex;
-      gap: 8px
-    }
-
-    .soc-btn {
-      width: 36px;
-      height: 36px;
-      border-radius: 9px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: rgba(255, 255, 255, 0.55);
-      font-size: 13px;
-      transition: all .3s var(--ease)
-    }
-
-    .soc-btn:hover {
-      background: var(--red);
-      border-color: var(--red);
-      color: white;
-      transform: translateY(-2px)
-    }
-
-    .ft-col h4 {
-      font-size: 13px;
-      font-weight: 800;
-      color: white;
-      letter-spacing: .8px;
-      text-transform: uppercase;
-      margin-bottom: 16px
-    }
-
-    .ft-col ul li {
-      margin-bottom: 10px
-    }
-
-    .ft-col a {
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.5);
-      transition: color .2s
-    }
-
-    .ft-col a:hover {
-      color: var(--gold)
-    }
-
-    .ft-contact {
-      display: flex;
-      align-items: flex-start;
-      gap: 9px;
-      margin-bottom: 12px;
-      font-size: 13px
-    }
-
-    .ft-contact i {
-      color: var(--gold);
-      font-size: 12px;
-      margin-top: 2px;
-      flex-shrink: 0
-    }
-
-    .ft-bot {
-      border-top: 1px solid rgba(255, 255, 255, 0.07);
-      padding: 20px 0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-size: 13px
-    }
-
-    .ft-bot a {
-      color: rgba(255, 255, 255, 0.35);
-      transition: color .2s
-    }
-
-    .ft-bot a:hover {
-      color: var(--gold)
-    }
 
     /* ======================================================
    FLOATING
@@ -2238,13 +1794,6 @@
    RESPONSIVE
 ====================================================== */
     @media(max-width:1100px) {
-      nav.main-nav {
-        display: none
-      }
-
-      .hamburger {
-        display: flex
-      }
 
       .cat-gallery {
         grid-template-columns: repeat(3, 1fr)
@@ -2276,9 +1825,6 @@
         grid-template-columns: 1fr
       }
 
-      .ft-grid {
-        grid-template-columns: 1fr 1fr
-      }
 
       .cat-gallery {
         grid-template-columns: repeat(2, 1fr)
@@ -2318,10 +1864,6 @@
         grid-template-columns: 1fr 1fr
       }
 
-      .ft-grid {
-        grid-template-columns: 1fr;
-        gap: 28px
-      }
 
       .hero-stats {
         gap: 16px;
@@ -2342,9 +1884,6 @@
         padding: 14px
       }
 
-      .header-top {
-        display: none
-      }
 
       .price-results {
         grid-template-columns: repeat(2, 1fr)
@@ -2361,6 +1900,173 @@
       }
 
       .price-results {
+        grid-template-columns: 1fr
+      }
+    }
+
+    /* ======================================================
+   PAGE FIXES (search results, guide grid, a11y, small screens)
+====================================================== */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0
+    }
+
+    .hero-content {
+      width: 100%;
+      min-width: 0
+    }
+
+    .hs-input {
+      min-width: 0
+    }
+
+    .hs-input input {
+      min-width: 0;
+      width: 100%
+    }
+
+    .hs-cat select {
+      flex: 1;
+      min-width: 0
+    }
+
+    .hs-cat select:focus-visible,
+    .hs-input input:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: -3px
+    }
+
+    .ac-item {
+      width: 100%;
+      border: 0;
+      background: none;
+      text-align: left;
+      font-family: inherit
+    }
+
+    .guide-grid {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px
+    }
+
+    .guide-card {
+      padding: 20px 15px
+    }
+
+    .guide-p {
+      font-size: 13px
+    }
+
+    button.cdot {
+      border: 0;
+      padding: 0
+    }
+
+    .src-status {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: var(--gray-100);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      margin-bottom: 24px;
+      font-size: 14px;
+      color: var(--text);
+      overflow-wrap: anywhere
+    }
+
+    .src-status[hidden],
+    .no-res[hidden] {
+      display: none
+    }
+
+    .src-clear {
+      background: var(--navy);
+      color: #fff;
+      border: 0;
+      border-radius: 100px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 700
+    }
+
+    .no-res {
+      text-align: center;
+      color: var(--gray-600);
+      font-size: 14px;
+      padding: 28px 12px;
+      background: var(--gray-100);
+      border: 1px dashed var(--gray-300);
+      border-radius: var(--radius-lg)
+    }
+
+    .no-res button {
+      display: inline-block;
+      margin-top: 12px;
+      background: var(--red);
+      color: #fff;
+      border: 0;
+      border-radius: 100px;
+      padding: 10px 20px;
+      font-size: 13px;
+      font-weight: 700
+    }
+
+    @media(max-width:1100px) {
+      .guide-grid {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    @media(max-width:600px) {
+      .hero {
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-bottom: 56px
+      }
+
+      .hero-stats .hdiv {
+        display: none
+      }
+
+      .hero-stats .hs {
+        flex: 1 1 40%
+      }
+
+      .hs-cat select {
+        padding: 14px 6px 14px 0
+      }
+
+      .hs-input input {
+        padding: 14px 0
+      }
+
+      .local-banner {
+        padding: 56px 16px
+      }
+
+      .lb-actions button {
+        width: 100%
+      }
+
+      .lb-trust {
+        gap: 10px 16px
+      }
+    }
+
+    @media(max-width:520px) {
+      .guide-grid {
         grid-template-columns: 1fr
       }
     }
@@ -2590,534 +2296,139 @@
       border-radius: 10px;
     }
 
-    /* ======================================================
-   NEW HEADER CSS (Standardized)
-====================================================== */
-    header {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 1000;
-      padding: 0 clamp(1.2rem, 4vw, 3rem);
-      height: 72px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      transition: background .4s var(--ease), box-shadow .4s, height .3s;
-      background: transparent
-    }
-
-    header.scrolled {
-      background: rgba(11, 22, 64, .97);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      box-shadow: 0 2px 24px rgba(0, 0, 0, .18);
-      height: 62px
-    }
-
-    .logo-container {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none
-    }
-
-    .logo-icon {
-      width: 38px;
-      height: 38px;
-      background: var(--gold);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Syne', sans-serif;
-      font-weight: 800;
-      font-size: 1.1rem;
-      color: var(--navy);
-      flex-shrink: 0;
-      transition: transform .3s var(--bounce)
-    }
-
-    .logo-container:hover .logo-icon {
-      transform: rotate(-8deg) scale(1.08)
-    }
-
-    .site-title {
-      font-family: 'Syne', sans-serif;
-      font-size: clamp(1.3rem, 2.5vw, 1.7rem);
-      font-weight: 800;
-      color: white;
-      letter-spacing: -.5px
-    }
-
-    .site-title span {
-      color: var(--gold)
-    }
-
-    .nav-wrapper {
-      display: flex;
-      align-items: center;
-      gap: 1.5rem
-    }
-
-    .navbar {
-      display: flex;
-      gap: .2rem;
-      list-style: none
-    }
-
-    .navbar a {
-      color: rgba(255, 255, 255, .82);
-      text-decoration: none;
-      font-size: .88rem;
-      font-weight: 500;
-      padding: .45rem .85rem;
-      border-radius: 6px;
-      letter-spacing: .2px;
-      transition: color .2s, background .2s;
-      white-space: nowrap
-    }
-
-    .navbar a:hover {
-      color: white;
-      background: rgba(255, 255, 255, .1)
-    }
-
-    .nav-cta {
-      background: var(--crimson) !important;
-      color: white !important;
-      padding: .5rem 1.1rem !important;
-      border-radius: 24px !important;
-      font-weight: 600 !important;
-      font-size: .85rem !important;
-      box-shadow: 0 2px 12px rgba(192, 32, 42, .3);
-      transition: background .2s, transform .2s var(--bounce), box-shadow .2s !important
-    }
-
-    .nav-cta:hover {
-      background: var(--crimson-light) !important;
-      transform: translateY(-2px) !important;
-      box-shadow: 0 4px 20px rgba(192, 32, 42, .45) !important
-    }
-
-    .menu-toggle {
-      z-index: 1000;
-      display: none;
-      background: none;
-      border: none;
-      cursor: pointer;
-      flex-direction: column;
-      gap: 5px;
-      padding: 4px
-    }
-
-    .menu-toggle span {
-      display: block;
-      width: 24px;
-      height: 2px;
-      background: white;
-      border-radius: 2px;
-      transition: all .3s var(--ease)
-    }
-
-    .menu-toggle.open span:nth-child(1) {
-      transform: translateY(7px) rotate(45deg)
-    }
-
-    .menu-toggle.open span:nth-child(2) {
-      opacity: 0;
-      transform: translateX(-8px)
-    }
-
-    .menu-toggle.open span:nth-child(3) {
-      transform: translateY(-7px) rotate(-45deg)
-    }
-
-    @media(max-width:860px) {
-      .menu-toggle {
-      z-index: 1000;
-        display: flex
-      }
-
-      .nav-wrapper {
-        position: fixed;
-        top: 0;
-        right: 0;
-        bottom: 0;
-        width: min(320px, 85vw);
-        background: var(--navy);
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 5rem 2rem 2rem;
-        transform: translateX(100%);
-        transition: transform .4s var(--ease);
-        box-shadow: -8px 0 40px rgba(0, 0, 0, .3);
-        z-index: 999
-      }
-
-      .nav-wrapper.open {
-        transform: translateX(0)
-      }
-
-      .navbar {
-        flex-direction: column;
-        width: 100%;
-        gap: 0
-      }
-
-      .navbar a {
-        width: 100%;
-        font-size: 1rem;
-        padding: .75rem .5rem;
-        border-radius: 0;
-        border-bottom: 1px solid rgba(255, 255, 255, .06)
-      }
-
-      .nav-cta {
-        margin-top: 1rem;
-        text-align: center
-      }
-
-      .nav-overlay {
-        position: fixed;
-        inset: 0;
-        background: rgba(0, 0, 0, .5);
-        z-index: 998;
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity .3s
-      }
-
-      .nav-overlay.open {
-        opacity: 1;
-        pointer-events: all
-      }
-    }
-
-    /* â”€â”€ VENDOR MODAL â”€â”€ */
-    .v-modal-ov {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, .88);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      z-index: 5000;
-      align-items: center;
-      justify-content: center;
-      padding: 20px
-    }
-
-    .v-modal-ov.open {
-      display: flex
-    }
-
-    .v-modal-box {
-      background: white;
-      border-radius: 24px;
-      max-width: 600px;
-      width: 100%;
-      overflow: hidden;
-      box-shadow: 0 30px 80px rgba(0, 0, 0, .45);
-      position: relative;
-      animation: modal-pop .45s var(--bounce);
-      max-height: 90vh;
-      overflow-y: auto
-    }
-
-    @keyframes modal-pop {
-      from {
-        opacity: 0;
-        transform: scale(.92) translateY(20px)
-      }
-
-      to {
-        opacity: 1;
-        transform: scale(1) translateY(0)
-      }
-    }
-
-    .v-modal-head {
-      background: linear-gradient(135deg, var(--navy) 0%, var(--red) 100%);
-      padding: 32px 36px 28px;
-      color: white
-    }
-
-    .v-modal-head h3 {
-      font-family: var(--font-d);
-      font-size: 1.7rem;
-      font-weight: 800;
-      margin-bottom: 6px
-    }
-
-    .v-modal-head p {
-      font-size: .9rem;
-      opacity: .75
-    }
-
-    .v-modal-body {
-      padding: 28px 36px 32px
-    }
-
-    .v-close {
-      position: absolute;
-      top: 16px;
-      right: 16px;
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, .2);
-      border: none;
-      cursor: pointer;
-      color: white;
-      font-size: 16px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: background .2s
-    }
-
-    .v-close:hover {
-      background: rgba(255, 255, 255, .35)
-    }
-
-    .v-fg {
-      margin-bottom: 14px
-    }
-
-    .v-fg label {
-      display: block;
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      color: var(--gray-600);
-      letter-spacing: 1px;
-      margin-bottom: 6px
-    }
-
-    .v-fg input,
-    .v-fg select,
-    .v-fg textarea {
-      width: 100%;
-      padding: 12px 14px;
-      border: 1.5px solid var(--gray-300);
-      border-radius: 10px;
-      font-family: var(--font-b);
-      font-size: 14px;
-      outline: none;
-      transition: border .25s, box-shadow .25s;
-      background: #fff;
-      color: var(--text)
-    }
-
-    .v-fg input:focus,
-    .v-fg select:focus,
-    .v-fg textarea:focus {
-      border-color: var(--red);
-      box-shadow: 0 0 0 3px rgba(178, 31, 31, .1)
-    }
-
-    .v-fg textarea {
-      min-height: 80px;
-      resize: vertical
-    }
-
-    .v-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px
-    }
-
-    .v-btn-submit {
-      width: 100%;
-      padding: 15px;
-      background: var(--red);
-      color: white;
-      border-radius: 50px;
-      font-family: var(--font-d);
-      font-weight: 700;
-      font-size: 1rem;
-      border: none;
-      cursor: pointer;
-      margin-top: 8px;
-      transition: background .2s, transform .2s var(--bounce), box-shadow .2s;
-      box-shadow: 0 6px 20px rgba(178, 31, 31, .35)
-    }
-
-    .v-btn-submit:hover {
-      background: var(--red-lt);
-      transform: translateY(-3px);
-      box-shadow: 0 10px 28px rgba(178, 31, 31, .4)
-    }
-
-    .v-success {
-      display: none;
-      text-align: center;
-      padding: 20px 0 10px
-    }
-
-    .v-success .vs-icon {
-      font-size: 52px;
-      margin-bottom: 12px
-    }
-
-    .v-success h4 {
-      font-family: var(--font-d);
-      font-size: 1.3rem;
-      color: var(--navy);
-      margin-bottom: 8px
-    }
-
-    .v-success p {
-      font-size: .88rem;
-      color: var(--gray-600)
-    }
-
-    .v-status {
-      font-size: 12px;
-      padding: 8px 14px;
-      border-radius: 20px;
-      font-weight: 600;
-      margin-top: 8px;
-      display: none
-    }
-
-    .v-status.error {
-      background: #fef2f2;
-      color: var(--red);
-      border: 1px solid #fca5a5;
-      display: block
-    }
-
-    .v-status.loading {
-      background: #eff6ff;
-      color: #2563eb;
-      border: 1px solid #93c5fd;
-      display: block
-    }
   </style>
+  <noscript><style>.fu { opacity: 1; transform: none }</style></noscript>
+  <meta name="theme-color" content="#0b1640">
+  <link rel="stylesheet" href="css/dz-core.css">
 </head>
 <body>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• HEADER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-  <div class="nav-overlay" id="navOverlay"></div>
-
-  <!-- HEADER -->
-  <header id="mainHeader">
-    <a href="index.html" class="logo-container">
-      <div class="logo-icon">DZ</div>
-      <span class="site-title">Dili<span>-Zone</span></span>
+<!-- ===== HEADER ===== -->
+  <!-- dz:header -->
+  <a class="dz-skip" href="#dz-main">Skip to content</a>
+  <div class="dz-nav-overlay" id="dzOverlay"></div>
+  <header class="dz-header" id="dzHeader">
+    <a href="index.html" class="dz-logo" aria-label="Dili-Zone home">
+      <span class="dz-logo-mark" aria-hidden="true">DZ</span>
+      <span class="dz-logo-text">Dili<span>-Zone</span></span>
     </a>
-    <div class="nav-wrapper" id="navWrapper">
-      <nav class="navbar">
+    <div class="dz-nav-wrap" id="dzNav">
+      <nav class="dz-nav" aria-label="Main">
         <a href="index.html">Home</a>
         <a href="Restaurants.html">Restaurants</a>
         <a href="Accomodation.html">Hotels</a>
         <a href="supermarkets.html">Supermarkets</a>
         <a href="Services.html">Services</a>
-        <a href="industries.html" class="active">Industries</a>
+        <a href="industries.html">Industries</a>
         <a href="Shops.html">Shops</a>
-        <a href="#" class="nav-cta" onclick="openVendorModal();return false;">Become a Vendor</a>
+        <a href="#vendor" class="dz-cta" data-dz-vendor>Become a Vendor</a>
       </nav>
     </div>
-    <button class="menu-toggle" id="menuToggle"
-      aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <button type="button" class="dz-burger" id="dzBurger" aria-label="Menu" aria-expanded="false" aria-controls="dzNav"><span></span><span></span><span></span></button>
   </header>
+  <span id="dz-main"></span>
+  <!-- /dz:header -->
 
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• HERO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ===== HERO ===== -->
 <section class="hero" style="min-height:600px;">
   <!-- Industrial aesthetic bg -->
   <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1800&q=85');"></div>
   <div class="hero-content">
     <div class="hero-badge">
-      <i class="fas fa-cogs"></i> The City's Industrial Hub
+      <i class="fas fa-cogs" aria-hidden="true"></i> Kigali's Industrial Hub
     </div>
     <h1>Connect with <span>Local Industries</span></h1>
-    <p>Discover citywide deals on manufacturing, wholesale, and bulk B2B operations.</p>
+    <p>Discover deals across Kigali on manufacturing, wholesale and bulk B2B supplies.</p>
     <div class="search-wrap">
-      <div class="hero-search">
+      <div class="hero-search" role="search">
         <div class="hs-cat">
-          <i class="fas fa-industry"></i>
+          <i class="fas fa-industry" aria-hidden="true"></i>
+          <label class="sr-only" for="catSel">Sector</label>
           <select id="catSel">
-            <option>All Sectors</option>
-            <option>Manufacturing</option>
-            <option>Construction</option>
-            <option>Technology</option>
-            <option>Agriculture</option>
-            <option>Logistics</option>
+            <option value="">All Sectors</option>
+            <option value="Manufacturing">Manufacturing</option>
+            <option value="Construction">Construction</option>
+            <option value="Technology">Technology</option>
+            <option value="Agriculture">Agriculture</option>
+            <option value="Logistics">Logistics</option>
+            <option value="Energy">Energy</option>
           </select>
         </div>
         <div class="hs-input">
-          <i class="fas fa-search"></i>
-          <input type="text" placeholder="Search for suppliers, manufacturers, or bulk deals..." id="heroSrc" autocomplete="off">
+          <i class="fas fa-search" aria-hidden="true"></i>
+          <label class="sr-only" for="heroSrc">Search suppliers and deals</label>
+          <input type="search" placeholder="Search suppliers or bulk deals..." id="heroSrc" autocomplete="off">
         </div>
-        <button class="hs-btn" onclick="doSearch()">Search</button>
+        <button type="button" class="hs-btn" onclick="doSearch()">Search</button>
       </div>
       <div class="autocomplete" id="acDrop"></div>
     </div>
     <div class="hero-stats">
-      <div class="hs"><strong>120+</strong><span>Manufacturers</span></div>
+      <div class="hs"><strong id="statPartners">5</strong><span>Featured Partners</span></div>
       <div class="hdiv"></div>
-      <div class="hs"><strong>500+</strong><span>B2B Deals</span></div>
+      <div class="hs"><strong id="statDeals">3</strong><span>B2B Deals</span></div>
+      <div class="hdiv"></div>
+      <div class="hs"><strong id="statSectors">6</strong><span>Sectors</span></div>
       <div class="hdiv"></div>
       <div class="hs"><strong>Bulk</strong><span>Discounts</span></div>
-      <div class="hdiv"></div>
-      <div class="hs"><strong>4.8â˜…</strong><span>Avg Rating</span></div>
     </div>
   </div>
 </section>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• HOW IT WORKS (NEW SECTION) â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ===== HOW IT WORKS (NEW SECTION) ===== -->
 <section class="sec sec-white">
   <div class="con">
     <div class="sec-hd fu">
       <div class="sec-lbl">The System</div>
       <h2 class="sec-ttl">How <span>Dili-Zone Industries</span> Works</h2>
-      <p class="sec-sub">We make it simple to understand the city's industrial landscape and secure the best B2B partnerships.</p>
+      <p class="sec-sub">We make it simple to find Kigali's industrial suppliers and request the best B2B offers.</p>
     </div>
-    <div class="guide-grid" style="grid-template-columns:repeat(4,1fr); gap:15px;">
-      <div class="guide-card fu d1" style="padding:20px 15px;">
-        <div class="guide-ico a" style="background:rgba(26,42,108,0.1);color:var(--navy);"><i class="fas fa-search"></i></div>
+    <div class="guide-grid">
+      <div class="guide-card fu d1">
+        <div class="guide-ico a" style="background:rgba(26,42,108,0.1);color:var(--navy);"><i class="fas fa-search" aria-hidden="true"></i></div>
         <div class="guide-h">1. Discover Suppliers</div>
-        <p class="guide-p" style="font-size:12px;">Browse verified local manufacturers and wholesale distributors operating in the city.</p>
+        <p class="guide-p">Browse local manufacturers and wholesale distributors operating in Kigali.</p>
       </div>
-      <div class="guide-card fu d2" style="padding:20px 15px;">
-        <div class="guide-ico b" style="background:rgba(245,158,11,0.1);color:var(--orange)"><i class="fas fa-handshake"></i></div>
-        <div class="guide-h">2. Negotiate Deals</div>
-        <p class="guide-p" style="font-size:12px;">Unlock direct contact with factory managers to secure bulk pricing and exclusive B2B deals.</p>
+      <div class="guide-card fu d2">
+        <div class="guide-ico b" style="background:rgba(245,158,11,0.1);color:var(--orange)"><i class="fas fa-handshake" aria-hidden="true"></i></div>
+        <div class="guide-h">2. Request a Quote</div>
+        <p class="guide-p">Send a quote request and the business contacts you by phone or WhatsApp to agree bulk pricing.</p>
       </div>
-      <div class="guide-card fu d3" style="padding:20px 15px;">
-        <div class="guide-ico c" style="background:rgba(16,185,129,0.1);color:var(--green)"><i class="fas fa-truck-loading"></i></div>
+      <div class="guide-card fu d3">
+        <div class="guide-ico c" style="background:rgba(16,185,129,0.1);color:var(--green)"><i class="fas fa-truck-loading" aria-hidden="true"></i></div>
         <div class="guide-h">3. Arrange Logistics</div>
-        <p class="guide-p" style="font-size:12px;">Easily integrate with our citywide freight partners for seamless transport to your location.</p>
+        <p class="guide-p">Agree transport and payment directly with the supplier or a listed logistics company.</p>
       </div>
-      <div class="guide-card fu d4" style="padding:20px 15px;">
-        <div class="guide-ico a" style="background:rgba(178,31,31,0.1);color:var(--red);"><i class="fas fa-chart-line"></i></div>
+      <div class="guide-card fu d4">
+        <div class="guide-ico a" style="background:rgba(178,31,31,0.1);color:var(--red);"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
         <div class="guide-h">4. Scale Growth</div>
-        <p class="guide-p" style="font-size:12px;">Build lasting supply chains that allow your local business or project to scale effectively.</p>
+        <p class="guide-p">Build lasting supply chains that allow your local business or project to scale effectively.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• CITYWIDE INDUSTRY DEALS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ===== CITYWIDE INDUSTRY DEALS ===== -->
 <section class="sec sec-alt" id="deals">
   <div class="con">
+    <div class="src-status" id="srcStatus" role="status" aria-live="polite" hidden>
+      <span id="srcStatusText"></span>
+      <button type="button" class="src-clear" id="srcClear">Clear search</button>
+    </div>
     <div class="deals-hdr fu">
       <div style="display:flex; flex-direction:column;">
-         <div class="sec-lbl" style="justify-content:flex-start">Wholesale & Bulk</div>
-         <h2 style="font-family:var(--font-d);font-size:1.8rem;font-weight:800;color:var(--text); margin-bottom:5px;">Citywide <span>Industry Deals</span></h2>
-         <p style="color:var(--gray-600); font-size:14px;">Special bulk rates available round the city right now.</p>
+         <div class="sec-lbl" style="justify-content:flex-start">Wholesale &amp; Bulk</div>
+         <h2 style="font-family:var(--font-d);font-size:1.8rem;font-weight:800;color:var(--text); margin-bottom:5px;">Kigali <span>Industry Deals</span></h2>
+         <p style="color:var(--gray-600); font-size:14px;">Special bulk rates available around Kigali right now.</p>
       </div>
-      <a href="#" class="view-all">View all deals <i class="fas fa-arrow-right"></i></a>
     </div>
     <div class="deals-grid" id="dealsGrid"></div>
+    <p class="no-res" id="dealsEmpty" hidden></p>
   </div>
 </section>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• EXPLORE SECTORS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ===== EXPLORE SECTORS ===== -->
 <section class="sec sec-white" id="categories">
   <div class="con">
     <div class="sec-hd fu">
@@ -3126,201 +2437,221 @@
       <p class="sec-sub">Find specific suppliers across key areas of manufacturing and production</p>
     </div>
     <div class="cat-gallery fu" id="catGallery"></div>
+    <p class="no-res" id="catEmpty" hidden></p>
   </div>
 </section>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• FEATURED INDUSTRIAL PARTNERS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ===== FEATURED INDUSTRIAL PARTNERS ===== -->
 <section class="sec sec-alt" id="featured">
   <div class="con-wide">
     <div class="sec-hd fu">
-      <div class="sec-lbl">Verified</div>
-      <h2 class="sec-ttl">Featured <span>Manufacturers</span></h2>
-      <p class="sec-sub">Top-rated industrial partners ensuring quality and scale in the city</p>
+      <div class="sec-lbl">Featured</div>
+      <h2 class="sec-ttl">Featured <span>Industrial Partners</span></h2>
+      <p class="sec-sub">Industrial businesses in Kigali you can contact for bulk orders and partnerships</p>
     </div>
     <div style="position:relative" class="fu">
       <div class="carousel-outer"><div class="carousel-track" id="carTrack"></div></div>
-      <div class="car-nav">
-        <button class="car-arrow" id="carPrev"><i class="fas fa-chevron-left"></i></button>
+      <p class="no-res" id="carEmpty" hidden></p>
+      <div class="car-nav" id="carNav">
+        <button type="button" class="car-arrow" id="carPrev" aria-label="Previous partners"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
         <div class="car-dots" id="carDots"></div>
-        <button class="car-arrow" id="carNext"><i class="fas fa-chevron-right"></i></button>
+        <button type="button" class="car-arrow" id="carNext" aria-label="Next partners"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
       </div>
     </div>
   </div>
 </section>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• PROJECTS / TENDERS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ===== PROJECTS / TENDERS ===== -->
 <section class="sec sec-white" id="new-arrivals">
   <div class="con">
     <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:12px" class="fu">
       <div>
         <div class="sec-lbl" style="justify-content:flex-start">Opportunities</div>
-        <h2 class="sec-ttl" style="text-align:left;margin-bottom:0">Latest <span>City Projects</span> & Tenders</h2>
+        <h2 class="sec-ttl" style="text-align:left;margin-bottom:0">Latest <span>Kigali Projects</span> &amp; Tenders</h2>
       </div>
-      <a href="#" class="view-all">View all <i class="fas fa-arrow-right"></i></a>
     </div>
     <div class="new-scroll fu"><div class="new-track" id="newTrack"></div></div>
+    <p class="no-res" id="newEmpty" hidden></p>
   </div>
 </section>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• SHOP LOCAL BANNER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ===== SHOP LOCAL BANNER ===== -->
 <section class="local-banner">
   <div class="lb-circles">
     <div class="lb-c a"></div><div class="lb-c b"></div><div class="lb-c c"></div>
   </div>
   <div class="lb-content fu">
     <div class="lb-counter">
-      <i class="fas fa-circle" style="font-size:8px"></i>
-      <span id="purchaseCount">850+</span> B2B Contracts this year
+      <i class="fas fa-circle" style="font-size:8px" aria-hidden="true"></i>
+      B2B deals from businesses across Kigali
     </div>
-    <h2 class="lb-h">Powering the City's Business Ecosystem</h2>
+    <h2 class="lb-h">Powering Kigali's Business Ecosystem</h2>
     <p class="lb-p">Partner with local factories to reduce logistics costs, improve quality control, and support the community's economic growth.</p>
     <div class="lb-actions">
-      <button class="btn-lb-p"><i class="fas fa-industry" style="margin-right:8px"></i>Explore B2B Deals</button>
-      <button class="btn-lb-s"><i class="fas fa-truck-loading" style="margin-right:8px"></i>Logistics Partners</button>
+      <button type="button" class="btn-lb-p" data-quote="General B2B deal enquiry"><i class="fas fa-industry" style="margin-right:8px" aria-hidden="true"></i>Request a B2B Quote</button>
+      <button type="button" class="btn-lb-s" data-quote="Logistics partner enquiry"><i class="fas fa-truck-loading" style="margin-right:8px" aria-hidden="true"></i>Find a Logistics Partner</button>
     </div>
     <div class="lb-trust">
-      <div class="lb-t"><i class="fas fa-check-circle"></i>Verified Factories</div>
-      <div class="lb-t"><i class="fas fa-check-circle"></i>Bulk Pricing</div>
-      <div class="lb-t"><i class="fas fa-check-circle"></i>Secure Contracts</div>
-      <div class="lb-t"><i class="fas fa-check-circle"></i>ISO Certified</div>
+      <div class="lb-t"><i class="fas fa-check-circle" aria-hidden="true"></i>Local Factories</div>
+      <div class="lb-t"><i class="fas fa-check-circle" aria-hidden="true"></i>Bulk Pricing</div>
+      <div class="lb-t"><i class="fas fa-check-circle" aria-hidden="true"></i>Direct Contact</div>
+      <div class="lb-t"><i class="fas fa-check-circle" aria-hidden="true"></i>Pay the Business Directly</div>
     </div>
   </div>
 </section>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• FOOTER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
-<footer>
-  <div class="ft-inner">
-    <div class="ft-grid">
-      <div>
-        <div class="ft-logo">
-          <div class="logo-mark">D</div>
-          <div class="logo-text"><div class="main">Dili-Zone</div><div class="sub">Your City Guide</div></div>
-        </div>
-        <p class="ft-desc">Dili's premier business and shopping directory. Connecting locals with the best stores and services since 2025.</p>
-        <div class="soc-links">
-          <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
-          <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
-          <a href="#" class="soc-btn"><i class="fab fa-twitter"></i></a>
-          <a href="#" class="soc-btn"><i class="fab fa-whatsapp"></i></a>
-        </div>
+<!-- ===== FOOTER ===== -->
+<!-- dz:footer -->
+  <footer class="dz-footer">
+    <div class="dz-footer-grid">
+      <div class="dz-footer-brand">
+        <a href="index.html" class="dz-logo" aria-label="Dili-Zone home">
+          <span class="dz-logo-mark" aria-hidden="true">DZ</span>
+          <span class="dz-logo-text">Dili<span>-Zone</span></span>
+        </a>
+        <p class="dz-footer-about">One place to find the best deals and promotions from businesses across Kigali, Rwanda.</p>
+        <a class="dz-wa" href="https://wa.me/250787011730" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp</a>
       </div>
-      <div class="ft-col">
-        <h4>Industrial Sectors</h4>
+      <nav aria-label="Explore">
+        <h2>Explore</h2>
         <ul>
-          <li><a href="#">Manufacturing</a></li>
-          <li><a href="#">Construction & Real Estate</a></li>
-          <li><a href="#">Technology & IT</a></li>
-          <li><a href="#">Agriculture & Food</a></li>
-          <li><a href="#">Logistics & Transport</a></li>
-          <li><a href="#">Energy & Utilities</a></li>
-        </ul>
-      </div>
-      <div class="ft-col">
-        <h4>Quick Links</h4>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="restaurants.html">Restaurants</a></li>
-          <li><a href="hotels.html">Hotels</a></li>
-          <li><a href="services.html">Services</a></li>
+          <li><a href="Restaurants.html">Restaurants &amp; Bars</a></li>
+          <li><a href="Accomodation.html">Hotels &amp; Stays</a></li>
+          <li><a href="supermarkets.html">Supermarkets</a></li>
+          <li><a href="Services.html">Services</a></li>
           <li><a href="industries.html">Industries</a></li>
-          <li><a href="list-your-store.html">List Your Factory</a></li>
+          <li><a href="Shops.html">Shops</a></li>
         </ul>
-      </div>
-      <div class="ft-col">
-        <h4>Contact Us</h4>
-        <div class="ft-contact"><i class="fas fa-map-marker-alt"></i><span>Kigali-Gasabo-Rwanda</span></div>
-        <div class="ft-contact"><i class="fas fa-phone"></i><span>+250780491405</span></div>
-        <div class="ft-contact"><i class="fas fa-envelope"></i><span>info@dilizone.com</span></div>
-        <div class="ft-contact"><i class="fas fa-clock"></i><span>Monâ€“Fri: 8amâ€“6pm</span></div>
-        <div style="margin-top:16px">
-          <h4 style="margin-bottom:10px">Newsletter</h4>
-          <div style="display:flex;border:1px solid rgba(255,255,255,0.15);border-radius:8px;overflow:hidden">
-            <input type="email" placeholder="Your email" style="flex:1;background:transparent;border:none;outline:none;padding:10px 12px;font-family:var(--font-b);font-size:12px;color:white">
-            <button style="background:var(--red);border:none;padding:0 14px;color:white;font-size:12px;font-weight:700;cursor:pointer">Go</button>
-          </div>
+      </nav>
+      <nav aria-label="Company">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="index.html#why">About Dili-Zone</a></li>
+          <li><a href="index.html#how">How it works</a></li>
+          <li><a href="#vendor" data-dz-vendor>Become a Vendor</a></li>
+          <li><a href="https://wa.me/250787011730" target="_blank" rel="noopener">Advertise with us</a></li>
+        </ul>
+      </nav>
+      <div class="dz-footer-contact">
+        <h2>Contact</h2>
+        <div class="dz-contact">
+          <a href="tel:+250787011730"><i class="fas fa-phone" aria-hidden="true"></i><span>+250 787 011 730</span></a>
+          <a href="mailto:dilizone@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i><span>dilizone@gmail.com</span></a>
+          <div><i class="fas fa-location-dot" aria-hidden="true"></i><span>Kigali, Rwanda</span></div>
+          <div><i class="fas fa-clock" aria-hidden="true"></i><span>Mon–Sat, 8am – 6pm</span></div>
         </div>
       </div>
     </div>
-    <div class="ft-bot">
-      <p>Â© <span id="yr"></span> Dili-Zone. All rights reserved. Made with â¤ï¸ by Wilfix.</p>
-      <div style="display:flex;gap:18px">
-        <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Sitemap</a>
-      </div>
+    <div class="dz-footer-bottom">
+      <p>© <span data-dz-year>2026</span> Dili-Zone. All rights reserved.</p>
+      <p>Made in Kigali, Rwanda</p>
     </div>
-  </div>
-</footer>
+  </footer>
+  <!-- /dz:footer -->
 
-<button id="btt" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+<button type="button" id="btt" aria-label="Back to top"><i class="fas fa-chevron-up" aria-hidden="true"></i></button>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• JS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ===== JS ===== -->
 <script>
-/* â”€â”€ DATA â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+/* ── DATA (demo listings — replace with real Kigali partners) ── */
+const IMG = 'https://images.unsplash.com/photo-';
 const CATEGORIES = [
-  { img:'https://images.unsplash.com/photo-1565514020179-026b92b84bb8?w=600&q=80', name:'Manufacturing', count:45, wide:false },
-  { img:'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80', name:'Construction', count:32, wide:true },
-  { img:'https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80', name:'Technology & IT', count:58, wide:false },
-  { img:'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&q=80', name:'Agriculture & Food', count:76, wide:false },
-  { img:'https://images.unsplash.com/photo-1586528116311-ad8ed745d140?w=600&q=80', name:'Logistics', count:24, wide:false },
-  { img:'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80', name:'Energy & Solar', count:19, wide:true },
+  { img: IMG + '1513828583688-c52646db42da?w=600&q=80', name: 'Manufacturing', key: 'Manufacturing', wide: false },
+  { img: IMG + '1503387762-592deb58ef4e?w=800&q=80', name: 'Construction', key: 'Construction', wide: true },
+  { img: IMG + '1518770660439-4636190af475?w=600&q=80', name: 'Technology & IT', key: 'Technology', wide: false },
+  { img: IMG + '1625246333195-78d9c38ad449?w=600&q=80', name: 'Agriculture & Food', key: 'Agriculture', wide: false },
+  { img: IMG + '1586528116493-a029325540fa?w=600&q=80', name: 'Logistics', key: 'Logistics', wide: false },
+  { img: IMG + '1473341304170-971dccb5ac1e?w=800&q=80', name: 'Energy & Solar', key: 'Energy', wide: true }
 ];
 
 const FEATURED_STORES = [
-  { banner:'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=500&q=80', logo:'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=100&q=80', name:'Kigali Cement Corp', cat:'Construction', rating:4.9, reviews:214, dist:'1.2 km', open:true },
-  { banner:'https://images.unsplash.com/photo-1521661642954-20a22cfaebaf?w=500&q=80', logo:'https://images.unsplash.com/photo-1521661642954-20a22cfaebaf?w=100&q=80', name:'AgriPro Processors', cat:'Agriculture', rating:4.7, reviews:167, dist:'8.5 km', open:true },
-  { banner:'https://images.unsplash.com/photo-1542621334-a254cf47733d?w=500&q=80', logo:'https://images.unsplash.com/photo-1542621334-a254cf47733d?w=100&q=80', name:'SolarTech Rwanda', cat:'Energy', rating:4.8, reviews:189, dist:'3.7 km', open:false },
-  { banner:'https://images.unsplash.com/photo-1580983218765-f663ca850938?w=500&q=80', logo:'https://images.unsplash.com/photo-1580983218765-f663ca850938?w=100&q=80', name:'Swift Logistics Hub', cat:'Logistics', rating:4.6, reviews:98, dist:'12.1 km', open:true },
-  { banner:'https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=500&q=80', logo:'https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=100&q=80', name:'TechHub Manufacturing', cat:'Technology', rating:4.9, reviews:73, dist:'5.9 km', open:true }
+  { img: IMG + '1504917595217-d4dc5ebe6122', name: 'Kigali Cement Corp', cat: 'Construction', area: 'Kigali' },
+  { img: IMG + '1625246333195-78d9c38ad449', name: 'AgriPro Processors', cat: 'Agriculture', area: 'Kigali' },
+  { img: IMG + '1542621334-a254cf47733d', name: 'SolarTech Rwanda', cat: 'Energy', area: 'Kigali' },
+  { img: IMG + '1601584115197-04ecc0da31d7', name: 'Swift Logistics Hub', cat: 'Logistics', area: 'Kigali' },
+  { img: IMG + '1533090161767-e6ffed986c88', name: 'TechHub Manufacturing', cat: 'Technology, Manufacturing', area: 'Kigali' }
 ];
 
 const DEALS = [
-  { img:'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=500&q=80', disc:'-15%', store:'Kigali Cement Corp', name:'Bulk Cement Discount: 50% Off Transport on Orders Over 500 Bags', newP:'Contact', oldP:'Regular', hours:48 },
-  { img:'https://images.unsplash.com/photo-1542621334-a254cf47733d?w=500&q=80', disc:'-20%', store:'SolarTech Rwanda', name:'Wholesale Solar Panels: Special Rate For Real Estate Developers', newP:'-20%', oldP:'Retail', hours:72 },
-  { img:'https://images.unsplash.com/photo-1580983218765-f663ca850938?w=500&q=80', disc:'Flat', store:'Swift Logistics Hub', name:'Citywide Freight Promo: Flat Delivery Fee for B2B Transport', newP:'RWF 50K', oldP:'RWF 80K', hours:24 }
+  { img: IMG + '1504917595217-d4dc5ebe6122?w=500&q=80', disc: '-50% transport', store: 'Kigali Cement Corp', cat: 'Construction', name: 'Bulk Cement: 50% Off Transport on Orders Over 500 Bags', newP: 'Price on request', oldP: '' },
+  { img: IMG + '1542621334-a254cf47733d?w=500&q=80', disc: '-20%', store: 'SolarTech Rwanda', cat: 'Energy', name: 'Wholesale Solar Panels: 20% Off for Real Estate Developers', newP: '20% below retail', oldP: '' },
+  { img: IMG + '1601584115197-04ecc0da31d7?w=500&q=80', disc: 'Flat fee', store: 'Swift Logistics Hub', cat: 'Logistics', name: 'Kigali Freight Promo: Flat Delivery Fee for B2B Transport', newP: 'RWF 50,000', oldP: 'RWF 80,000' }
 ];
 
-const NEW_PRODUCTS = [
-  { img:'https://images.unsplash.com/photo-1416879598555-d1fcbc92383c?w=300&q=80', store:'Kigali Transport', name:'New Fleet Expansion Tender', price:'Open', id:'n1' },
-  { img:'https://images.unsplash.com/photo-1497366216548-37526070297c?w=300&q=80', store:'OfficeFurn', name:'Ergonomic Corporate Package', price:'Bulk Quote', id:'n2' },
-  { img:'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=300&q=80', store:'AgriPack', name:'Eco-friendly Factory Supply', price:'-10%', id:'n3' },
-  { img:'https://images.unsplash.com/photo-1615810220468-fa15f5a8b71d?w=300&q=80', store:'SteelWorks Inc', name:'High-Grade Rebar Distribution', price:'Contract', id:'n4' },
+const TENDERS = [
+  { img: IMG + '1519003722824-194d4455a60c?w=300&q=80', store: 'Kigali Transport', cat: 'Logistics', name: 'New Fleet Expansion Tender', price: 'Open tender' },
+  { img: IMG + '1497366216548-37526070297c?w=300&q=80', store: 'OfficeFurn', cat: 'Manufacturing', name: 'Ergonomic Corporate Package', price: 'Bulk quote' },
+  { img: IMG + '1587293852726-70cdb56c2866?w=300&q=80', store: 'AgriPack', cat: 'Agriculture, Manufacturing', name: 'Eco-friendly Factory Supply', price: '10% off' },
+  { img: IMG + '1503387762-592deb58ef4e?w=300&q=80', store: 'SteelWorks Inc', cat: 'Construction, Manufacturing', name: 'High-Grade Rebar Distribution', price: 'Contract' }
 ];
 
-/* â”€â”€ STATE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+/* ── STATE ── */
 let carIdx = 0;
 let autoScrollT;
+let carList = FEATURED_STORES;
+let firstRender = true;
+const filter = { q: '', cat: '' };
 
-/* â”€â”€ UTILS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
-function stars(r) {
-  let s = '';
-  for (let i = 1; i <= 5; i++) {
-    s += i <= Math.floor(r) ? '<i class="fas fa-star"></i>'
-       : i - r < 1 ? '<i class="fas fa-star-half-alt"></i>'
-       : '<i class="far fa-star"></i>';
+/* ── UTILS ── */
+function esc(s) {
+  if (window.DZ && typeof DZ.esc === 'function') return DZ.esc(s);
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function byId(id) { return document.getElementById(id); }
+function matches(item, fields) {
+  if (filter.cat && String(item.cat || item.key || '').toLowerCase().indexOf(filter.cat.toLowerCase()) === -1) return false;
+  if (!filter.q) return true;
+  return fields.some(f => String(item[f] || '').toLowerCase().indexOf(filter.q) !== -1);
+}
+function setEmpty(id, isEmpty, html) {
+  const el = byId(id);
+  if (!el) return;
+  el.hidden = !isEmpty;
+  el.innerHTML = isEmpty ? html : '';
+}
+function fuClass() { return firstRender ? 'fu' : 'fu on'; }
+
+/* ── QUOTE / REQUEST FORM (shared form from dz-core.js) ── */
+function requestQuote(subject, vendor) {
+  if (!window.DZ || typeof DZ.openRequest !== 'function') {
+    /* shared script failed to load: fall back to WhatsApp so the button is never dead */
+    window.open('https://wa.me/250787011730', '_blank', 'noopener');
+    return;
   }
-  return s;
-}
-function dealTimerStr(h) {
-  const m = Math.floor(Math.random() * 60);
-  return `${h}h ${m}m left`;
+  DZ.openRequest({
+    page: 'Industries',
+    title: 'Request a quote',
+    subtitle: 'Leave your details and the business will contact you by phone or WhatsApp.',
+    subject: vendor ? subject + ' — ' + vendor : subject,
+    vendor: vendor || '',
+    company: true,
+    emailRequired: true,
+    detailsLabel: 'Request details',
+    successTitle: 'Request received',
+    successText: 'We received your request — the business will contact you by phone or WhatsApp.'
+  });
 }
 
-/* â”€â”€ RENDER CATEGORIES â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+/* ── RENDER CATEGORIES ── */
 function renderCategories() {
-  const g = document.getElementById('catGallery');
-  g.innerHTML = CATEGORIES.map((c, i) => `
-    <div class="cat-card fu d${(i%6)+1} ${c.wide?'wide':''}">
-      <img src="${c.img}" alt="${c.name}" loading="lazy">
+  const g = byId('catGallery');
+  if (!g) return 0;
+  const list = CATEGORIES.filter(c => matches(c, ['name', 'key']));
+  g.innerHTML = list.map((c, i) => `
+    <div class="cat-card ${fuClass()} d${(i % 6) + 1} ${c.wide ? 'wide' : ''}" role="button" tabindex="0" data-sector="${esc(c.key)}" aria-label="Show ${esc(c.name)} listings">
+      <img src="${esc(c.img)}" alt="" loading="lazy">
       <div class="cat-ov"></div>
       <div class="cat-info">
-        <div class="cat-name">${c.name}</div>
-        <div class="cat-cnt">${c.count} suppliers</div>
+        <div class="cat-name">${esc(c.name)}</div>
+        <div class="cat-cnt">View listings</div>
       </div>
     </div>
   `).join('');
-  observe();
+  setEmpty('catEmpty', list.length === 0, 'No sector matches your search.');
+  return list.length;
 }
 
-/* â”€â”€ RENDER CAROUSEL â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+/* ── RENDER CAROUSEL ── */
 function getVisible() {
   if (window.innerWidth <= 600) return 1;
   if (window.innerWidth <= 860) return 2;
@@ -3328,237 +2659,266 @@ function getVisible() {
   return 4;
 }
 
+function buildDots() {
+  const dots = byId('carDots');
+  if (!dots) return;
+  const pages = Math.ceil(carList.length / getVisible());
+  dots.innerHTML = pages > 1
+    ? Array.from({ length: pages }, (_, i) => `<button type="button" class="cdot ${i === 0 ? 'on' : ''}" data-slide="${i}" aria-label="Go to partners page ${i + 1}"></button>`).join('')
+    : '';
+}
+
 function renderCarousel() {
-  const track = document.getElementById('carTrack');
-  const dots = document.getElementById('carDots');
-  track.innerHTML = FEATURED_STORES.map(s => `
+  const track = byId('carTrack');
+  if (!track) return 0;
+  carList = FEATURED_STORES.filter(s => matches(s, ['name', 'cat']));
+  track.innerHTML = carList.map(s => `
     <div class="store-card">
       <div class="store-img">
-        <img src="${s.banner}" alt="${s.name}" loading="lazy">
-        <div class="store-logo"><img src="${s.logo}" alt="${s.name}"></div>
-        <div class="open-dot">
-          <div class="dot ${s.open?'open':'closed'}"></div>
-          ${s.open?'Operating':'Closed'}
-        </div>
+        <img src="${esc(s.img)}?w=500&q=80" alt="${esc(s.name)}" loading="lazy">
+        <div class="store-logo"><img src="${esc(s.img)}?w=100&q=80" alt=""></div>
       </div>
       <div class="store-body">
-        <div class="store-cat">${s.cat}</div>
-        <div class="store-name">${s.name}</div>
-        <div class="store-stars"><div class="stars">${stars(s.rating)}</div><span class="cnt">${s.rating} (${s.reviews})</span></div>
+        <div class="store-cat">${esc(s.cat)}</div>
+        <div class="store-name">${esc(s.name)}</div>
         <div class="store-foot">
-          <span class="store-dist"><i class="fas fa-location-dot"></i>${s.dist}</span>
-          <button class="btn-visit">Partner Details</button>
+          <span class="store-dist"><i class="fas fa-location-dot" aria-hidden="true"></i>${esc(s.area)}</span>
+          <button type="button" class="btn-visit" data-quote="Partnership enquiry" data-vendor="${esc(s.name)}">Contact Partner</button>
         </div>
       </div>
     </div>
   `).join('');
-
-  const pages = Math.ceil(FEATURED_STORES.length / getVisible());
-  dots.innerHTML = Array.from({length: pages}, (_, i) => `<div class="cdot ${i===0?'on':''}" onclick="goSlide(${i})"></div>`).join('');
+  carIdx = 0;
+  track.style.transform = 'translateX(0)';
+  const nav = byId('carNav');
+  if (nav) nav.style.display = carList.length ? '' : 'none';
+  setEmpty('carEmpty', carList.length === 0, 'No partner matches your search.');
+  buildDots();
   startAuto();
+  return carList.length;
 }
 
 function updateCar() {
-  const track = document.getElementById('carTrack');
+  const track = byId('carTrack');
+  if (!track) return;
   const v = getVisible();
-  const max = FEATURED_STORES.length - v;
+  const max = Math.max(0, carList.length - v);
   if (carIdx > max) carIdx = 0;
   if (carIdx < 0) carIdx = max;
   const card = track.querySelector('.store-card');
   if (!card) return;
   const w = card.offsetWidth + 20;
   track.style.transform = `translateX(-${carIdx * w}px)`;
-  document.querySelectorAll('.cdot').forEach((d, i) => d.classList.toggle('on', i === Math.floor(carIdx / v)));
+  const dots = document.querySelectorAll('#carDots .cdot');
+  const active = Math.min(dots.length - 1, Math.ceil(carIdx / v));
+  dots.forEach((d, i) => d.classList.toggle('on', i === active));
 }
 
-function goSlide(i) { carIdx = i * getVisible(); updateCar(); resetAuto(); }
+function goSlide(i) {
+  const v = getVisible();
+  carIdx = Math.min(i * v, Math.max(0, carList.length - v));
+  updateCar();
+  startAuto();
+}
+function stopAuto() { clearInterval(autoScrollT); }
 function startAuto() {
-  clearInterval(autoScrollT);
+  stopAuto();
+  if (carList.length <= getVisible()) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   autoScrollT = setInterval(() => { carIdx++; updateCar(); }, 4500);
-  document.getElementById('carTrack').addEventListener('mouseenter', () => clearInterval(autoScrollT));
-  document.getElementById('carTrack').addEventListener('mouseleave', startAuto);
 }
-function resetAuto() { clearInterval(autoScrollT); startAuto(); }
-document.getElementById('carPrev').addEventListener('click', () => { carIdx--; updateCar(); resetAuto(); });
-document.getElementById('carNext').addEventListener('click', () => { carIdx++; updateCar(); resetAuto(); });
-window.addEventListener('resize', () => { carIdx = 0; updateCar(); });
 
-/* â”€â”€ RENDER DEALS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+/* ── RENDER DEALS ── */
 function renderDeals() {
-  const g = document.getElementById('dealsGrid');
-  g.innerHTML = DEALS.slice(0, 3).map(d => `
-    <div class="deal-card fu">
+  const g = byId('dealsGrid');
+  if (!g) return 0;
+  const list = DEALS.filter(d => matches(d, ['name', 'store', 'cat']));
+  g.innerHTML = list.map(d => `
+    <div class="deal-card ${fuClass()}">
       <div class="deal-img" style="height:200px;">
-        <img src="${d.img}" alt="${d.name}" loading="lazy">
-        <div class="disc-badge" style="background:var(--navy); color:var(--gold); font-size:12px;">${d.disc}</div>
-        <div class="deal-timer" style="background:var(--navy-dk);"><i class="fas fa-clock" style="color:var(--gold)"></i> ${dealTimerStr(d.hours)}</div>
+        <img src="${esc(d.img)}" alt="${esc(d.name)}" loading="lazy">
+        <div class="disc-badge" style="background:var(--navy); color:var(--gold); font-size:12px;">${esc(d.disc)}</div>
       </div>
       <div class="deal-body">
-        <div class="deal-store" style="color:var(--red); font-size:11px;">${d.store}</div>
-        <div class="deal-name" style="font-size:1.1rem; line-height:1.4; margin-bottom:12px;">${d.name}</div>
-        <div class="deal-price"><span class="price-new" style="font-size:1.1rem;">${d.newP}</span> <span class="price-old" style="font-size:0.9rem;">${d.oldP}</span></div>
-        <button class="btn-deal" style="background:var(--red); font-size:13px;"><i class="fas fa-envelope"></i> Request Quote</button>
+        <div class="deal-store" style="color:var(--red); font-size:11px;">${esc(d.store)}</div>
+        <div class="deal-name" style="font-size:1.1rem; line-height:1.4; margin-bottom:12px;">${esc(d.name)}</div>
+        <div class="deal-price"><span class="price-new" style="font-size:1.1rem;">${esc(d.newP)}</span>${d.oldP ? ` <span class="price-old" style="font-size:0.9rem;">${esc(d.oldP)}</span>` : ''}</div>
+        <button type="button" class="btn-deal" style="background:var(--red); font-size:13px;" data-quote="${esc(d.name)}" data-vendor="${esc(d.store)}"><i class="fas fa-envelope" aria-hidden="true"></i> Request Quote</button>
       </div>
     </div>
   `).join('');
-  observe();
+  const what = filter.q ? 'Supplier search: ' + filter.q : 'Supplier search' + (filter.cat ? ': ' + filter.cat : '');
+  setEmpty('dealsEmpty', list.length === 0,
+    'No deals match your search yet.<br><button type="button" data-quote="' + esc(what) + '">Ask us to find a supplier</button>');
+  return list.length;
 }
 
-/* â”€â”€ NEW ARRIVALS â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+/* ── PROJECTS & TENDERS ── */
 function renderNew() {
-  const t = document.getElementById('newTrack');
-  t.innerHTML = NEW_PRODUCTS.map(p => `
-    <div class="new-card" style="flex:0 0 200px;">
+  const t = byId('newTrack');
+  if (!t) return 0;
+  const list = TENDERS.filter(p => matches(p, ['name', 'store', 'cat']));
+  t.innerHTML = list.map(p => `
+    <div class="new-card" style="flex:0 0 200px;" role="button" tabindex="0" data-quote="${esc(p.name)}" data-vendor="${esc(p.store)}" aria-label="Enquire about ${esc(p.name)} from ${esc(p.store)}">
       <div class="new-img" style="height:160px;">
-        <img src="${p.img}" alt="${p.name}" loading="lazy">
+        <img src="${esc(p.img)}" alt="" loading="lazy">
         <div class="new-badge" style="background:var(--navy); color:white;">OPEN</div>
       </div>
       <div class="new-body">
-        <div class="new-store">${p.store}</div>
-        <div class="new-name">${p.name}</div>
-        <div class="new-price">${p.price}</div>
+        <div class="new-store">${esc(p.store)}</div>
+        <div class="new-name">${esc(p.name)}</div>
+        <div class="new-price">${esc(p.price)}</div>
       </div>
     </div>
   `).join('');
+  setEmpty('newEmpty', list.length === 0, 'No project or tender matches your search.');
+  return list.length;
 }
 
-/* â”€â”€ AUTOCOMPLETE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
-const suggestions = ['Kigali Cement Corp','TechHub Manufacturing','AgriPro Processors','SolarTech Rwanda','Swift Logistics Hub','SteelWorks Inc'];
-const heroSrc = document.getElementById('heroSrc');
-const acDrop = document.getElementById('acDrop');
-heroSrc.addEventListener('input', function() {
-  const v = this.value.toLowerCase();
-  if (!v) { acDrop.classList.remove('open'); return; }
-  const f = suggestions.filter(s => s.toLowerCase().includes(v));
-  acDrop.innerHTML = f.map(s => `<div class="ac-item" onclick="setSrc('${s}')"><i class="fas fa-industry"></i>${s}</div>`).join('');
-  acDrop.classList.toggle('open', f.length > 0);
-});
-heroSrc.addEventListener('focus', function() {
-  if (!this.value) {
-    acDrop.innerHTML = suggestions.slice(0, 5).map(s => `<div class="ac-item" onclick="setSrc('${s}')"><i class="fas fa-industry"></i>${s}</div>`).join('');
-    acDrop.classList.add('open');
-  }
-});
-document.addEventListener('click', e => { if (!e.target.closest('.search-wrap')) acDrop.classList.remove('open'); });
-function setSrc(v) { heroSrc.value = v; acDrop.classList.remove('open'); }
-function doSearch() { acDrop.classList.remove('open'); document.getElementById('categories').scrollIntoView({ behavior:'smooth' }); }
+function renderAll() {
+  const total = renderDeals() + renderCarousel() + renderNew();
+  renderCategories();
+  observe();
+  return total;
+}
 
-/* â”€â”€ SCROLL OBSERVE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+/* ── SEARCH ── */
+const heroSrc = byId('heroSrc');
+const catSel = byId('catSel');
+const acDrop = byId('acDrop');
+const suggestions = Array.from(new Set(
+  FEATURED_STORES.map(s => s.name)
+    .concat(DEALS.map(d => d.store), TENDERS.map(t => t.store), CATEGORIES.map(c => c.name))
+));
+
+function closeAc() { if (acDrop) acDrop.classList.remove('open'); }
+function showAc(list) {
+  if (!acDrop) return;
+  acDrop.innerHTML = list.map(s => `<button type="button" class="ac-item" data-val="${esc(s)}"><i class="fas fa-industry" aria-hidden="true"></i>${esc(s)}</button>`).join('');
+  acDrop.classList.toggle('open', list.length > 0);
+}
+
+function doSearch(scroll) {
+  closeAc();
+  filter.q = heroSrc ? heroSrc.value.trim().toLowerCase() : '';
+  filter.cat = catSel ? catSel.value : '';
+  const active = !!(filter.q || filter.cat);
+  const total = renderAll();
+  const status = byId('srcStatus');
+  const text = byId('srcStatusText');
+  if (status && text) {
+    status.hidden = !active;
+    if (active) {
+      const typed = heroSrc ? heroSrc.value.trim() : '';
+      text.innerHTML = (total ? total + (total === 1 ? ' result' : ' results') : 'No results') +
+        (typed ? ' for “' + esc(typed) + '”' : '') +
+        (filter.cat ? ' in ' + esc(filter.cat) : '');
+    }
+  }
+  if (scroll !== false) {
+    const target = byId('deals');
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  }
+}
+
+function clearSearch() {
+  if (heroSrc) heroSrc.value = '';
+  if (catSel) catSel.value = '';
+  doSearch(false);
+}
+
+if (heroSrc) {
+  heroSrc.addEventListener('input', function () {
+    const v = this.value.trim().toLowerCase();
+    if (!v) { closeAc(); return; }
+    showAc(suggestions.filter(s => s.toLowerCase().indexOf(v) !== -1));
+  });
+  heroSrc.addEventListener('focus', function () {
+    if (!this.value) showAc(suggestions.slice(0, 5));
+  });
+  heroSrc.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); doSearch(); }
+    if (e.key === 'Escape') closeAc();
+  });
+}
+if (acDrop) {
+  acDrop.addEventListener('click', e => {
+    const item = e.target.closest('.ac-item');
+    if (!item || !heroSrc) return;
+    heroSrc.value = item.dataset.val;
+    doSearch();
+  });
+}
+
+/* ── CLICK / KEYBOARD DELEGATION ── */
+function handleAction(el) {
+  if (el.dataset.quote !== undefined) {
+    requestQuote(el.dataset.quote, el.dataset.vendor);
+  } else if (el.dataset.sector !== undefined) {
+    if (heroSrc) heroSrc.value = '';
+    if (catSel) catSel.value = el.dataset.sector;
+    doSearch();
+  } else if (el.dataset.slide !== undefined) {
+    goSlide(Number(el.dataset.slide));
+  }
+}
+document.addEventListener('click', e => {
+  if (!e.target.closest('.search-wrap')) closeAc();
+  const el = e.target.closest('[data-quote],[data-sector],[data-slide]');
+  if (el) handleAction(el);
+});
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Enter' && e.key !== ' ') return;
+  const el = e.target;
+  if (!el || !el.matches || !el.matches('[role="button"][data-quote],[role="button"][data-sector]')) return;
+  e.preventDefault();
+  handleAction(el);
+});
+
+/* ── SCROLL OBSERVE ── */
 function observe() {
+  const els = document.querySelectorAll('.fu:not(.on)');
+  if (!('IntersectionObserver' in window)) { els.forEach(el => el.classList.add('on')); return; }
   const ob = new IntersectionObserver(es => {
     es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); ob.unobserve(e.target); } });
   }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-  document.querySelectorAll('.fu:not(.on)').forEach(el => ob.observe(el));
+  els.forEach(el => ob.observe(el));
 }
 
-/* â”€â”€ HAMBURGER â”€â”€ (guarded) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
-(function setupHamburger() {
-  const hbg = document.getElementById('hbg');
-  const mm = document.getElementById('mobMenu');
-  const mo = document.getElementById('mobOv');
-  if (!hbg || !mm || !mo) return; // elements absent on this page — skip
-  hbg.addEventListener('click', () => { hbg.classList.toggle('open'); mm.classList.toggle('open'); mo.classList.toggle('open'); });
-  mo.addEventListener('click', () => { hbg.classList.remove('open'); mm.classList.remove('open'); mo.classList.remove('open'); });
-  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { hbg.classList.remove('open'); mm.classList.remove('open'); mo.classList.remove('open'); }));
-})();
-
-/* â”€â”€ HEADER SCROLL + MOBILE MENU (index-like) â”€â”€ */
-(function setupHeaderAndMenu(){
-  // header scrolled class
-  const mh = document.getElementById('mainHeader');
-  if (mh) {
-    window.addEventListener('scroll', () => { mh.classList.toggle('scrolled', window.scrollY > 40); }, { passive: true });
-  }
-
-  // mobile menu toggling using same IDs as index.html
-  const tog = document.getElementById('menuToggle');
-  const nav = document.getElementById('navWrapper');
-  const ov = document.getElementById('navOverlay');
-  if (tog && nav && ov) {
-    tog.addEventListener('click', () => {
-      const o = nav.classList.toggle('open');
-      tog.classList.toggle('open', o);
-      ov.classList.toggle('open', o);
-      document.body.style.overflow = o ? 'hidden' : '';
-    });
-    ov.addEventListener('click', () => {
-      nav.classList.remove('open');
-      tog.classList.remove('open');
-      ov.classList.remove('open');
-      document.body.style.overflow = '';
-    });
-  }
-
-  // vendor modal helpers (guarded)
-  function openVendorModal() {
-    const vm = document.getElementById('vendorModal');
-    if (!vm) return;
-    vm.classList.add('open');
-    const vs = document.getElementById('vSuccess'); if (vs) vs.style.display = 'none';
-    const vf = document.getElementById('vendorForm'); if (vf) { try { vf.style.display = 'block'; vf.reset(); } catch(e) {} }
-    const st = document.getElementById('vStatus'); if (st) { st.style.display = 'none'; st.className = 'v-status'; }
-    document.body.style.overflow = 'hidden';
-  }
-  function closeVendorModal() {
-    const vm = document.getElementById('vendorModal'); if (!vm) return;
-    vm.classList.remove('open');
-    document.body.style.overflow = '';
-  }
-  // expose to global only if not already defined
-  if (!window.openVendorModal) window.openVendorModal = openVendorModal;
-  if (!window.closeVendorModal) window.closeVendorModal = closeVendorModal;
-
-  const vmEl = document.getElementById('vendorModal');
-  if (vmEl) vmEl.addEventListener('click', e => { if (e.target === vmEl) closeVendorModal(); });
-})();
-
-/* â”€â”€ BACK TO TOP â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
-const btt = document.getElementById('btt');
-window.addEventListener('scroll', () => btt.classList.toggle('on', window.scrollY > 400), { passive: true });
-btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-
-/* â”€â”€ PURCHASE COUNTER ANIMATION â”€â”€â”€â”€â”€â”€â”€â”€ */
-function animatePurchases() {
-  const el = document.getElementById('purchaseCount');
-  if (!el) return;
-  let count = 0;
-  const target = 850;
-  const obs = new IntersectionObserver(([entry]) => {
-    if (entry.isIntersecting) {
-      const d = 2000, st = performance.now();
-      (function u(now) {
-        const p = Math.min((now - st) / d, 1);
-        count = Math.round(p * target);
-        el.textContent = count.toLocaleString() + '+';
-        if (p < 1) requestAnimationFrame(u);
-      })(st);
-      obs.disconnect();
-    }
-  }, { threshold: 0.5 });
-  obs.observe(el);
+/* ── BACK TO TOP ── */
+const btt = byId('btt');
+if (btt) {
+  window.addEventListener('scroll', () => btt.classList.toggle('on', window.scrollY > 400), { passive: true });
+  btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 }
 
-/* â”€â”€ STICKY HEADER â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
-const stickyHeader = document.getElementById('mainHeader');
-if (stickyHeader) {
-  window.addEventListener('scroll', () => {
-    stickyHeader.style.boxShadow = window.scrollY > 10 ? '0 4px 20px rgba(0,0,0,0.28)' : 'none';
-  }, { passive: true });
-}
-
-/* â”€â”€ YEAR â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
-document.getElementById('yr').textContent = new Date().getFullYear();
-
-/* â”€â”€ INIT â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+/* ── INIT ── */
 document.addEventListener('DOMContentLoaded', () => {
-  renderCategories();
-  renderCarousel();
-  renderDeals();
-  renderNew();
-  animatePurchases();
-  observe();
+  const setText = (id, n) => { const el = byId(id); if (el) el.textContent = n; };
+  setText('statPartners', FEATURED_STORES.length);
+  setText('statDeals', DEALS.length);
+  setText('statSectors', CATEGORIES.length);
+
+  renderAll();
+  firstRender = false;
+
+  const prev = byId('carPrev'), next = byId('carNext'), track = byId('carTrack'), clear = byId('srcClear');
+  if (prev) prev.addEventListener('click', () => { carIdx--; updateCar(); startAuto(); });
+  if (next) next.addEventListener('click', () => { carIdx++; updateCar(); startAuto(); });
+  if (track) {
+    track.addEventListener('mouseenter', stopAuto);
+    track.addEventListener('mouseleave', startAuto);
+  }
+  if (clear) clear.addEventListener('click', clearSearch);
+
+  let resizeT;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeT);
+    resizeT = setTimeout(() => { carIdx = 0; buildDots(); updateCar(); startAuto(); }, 150);
+  });
 });
 </script>
+  <script src="js/dz-core.js" defer></script>
 </body>
 </html>
 

@@ -6,12 +6,17 @@
   <link rel="shortcut icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dili-Zone | Discover Citywide Deals</title>
+  <title>Dili-Zone | Deals & Promotions in Kigali, Rwanda</title>
+  <meta name="description" content="Dili-Zone brings together the best deals and promotions from restaurants, hotels, supermarkets, shops and services across Kigali, Rwanda.">
+  <link rel="canonical" href="https://www.dilizone.rw/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dili-Zone">
+  <meta property="og:title" content="Dili-Zone | Deals & Promotions in Kigali">
+  <meta property="og:description" content="One platform, every promotion. Find deals from restaurants, hotels, supermarkets, shops and services across Kigali.">
+  <meta property="og:url" content="https://www.dilizone.rw/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
     :root {
@@ -50,7 +55,7 @@
     }
 
     body {
-      font-family: 'DM Sans', sans-serif;
+      font-family: var(--font-b);
       background: var(--off-white);
       color: var(--text-dark);
       overflow-x: hidden
@@ -116,9 +121,6 @@
 
     /* ── SECTION CROSS-FADE (each section fades in as it enters viewport) ── */
     section {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 1s var(--ease), transform 1s var(--ease);
       overflow: hidden;
       position: relative
     }
@@ -186,7 +188,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-weight: 800;
       font-size: 1.1rem;
       color: var(--navy);
@@ -199,7 +201,7 @@
     }
 
     .site-title {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: clamp(1.3rem, 2.5vw, 1.7rem);
       font-weight: 800;
       color: white;
@@ -257,6 +259,7 @@
     }
 
     .menu-toggle {
+      z-index: 1000;
       display: none;
       background: none;
       border: none;
@@ -407,7 +410,7 @@
     }
 
     .hero h1 {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: clamp(2.4rem, 6.5vw, 5rem);
       font-weight: 800;
       color: white;
@@ -507,7 +510,7 @@
       gap: 8px;
       background: var(--crimson);
       color: white;
-      font-family: 'DM Sans', sans-serif;
+      font-family: var(--font-b);
       font-size: .95rem;
       font-weight: 600;
       padding: .85rem 2rem;
@@ -531,7 +534,7 @@
       gap: 8px;
       background: transparent;
       color: white;
-      font-family: 'DM Sans', sans-serif;
+      font-family: var(--font-b);
       font-size: .95rem;
       font-weight: 500;
       padding: .85rem 2rem;
@@ -575,7 +578,7 @@
     }
 
     .stat-num {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: clamp(1.6rem, 3.5vw, 2.4rem);
       font-weight: 800;
       color: white;
@@ -668,7 +671,7 @@
     }
 
     .section-heading {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: clamp(1.9rem, 4vw, 3rem);
       font-weight: 800;
       color: var(--navy);
@@ -776,7 +779,7 @@
     }
 
     .sector-card span {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-weight: 700;
       font-size: .88rem;
       text-align: center;
@@ -902,7 +905,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: 1.4rem;
       font-weight: 800;
       color: white;
@@ -916,7 +919,7 @@
     }
 
     .hiw-step h3 {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: 1.05rem;
       font-weight: 700;
       color: white
@@ -1164,7 +1167,7 @@
     }
 
     .carousel-content h3 {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: clamp(1rem, 1.8vw, 1.15rem);
       font-weight: 700;
       color: var(--navy);
@@ -1186,7 +1189,7 @@
     }
 
     .price {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: 1.05rem;
       font-weight: 800;
       color: var(--crimson)
@@ -1342,7 +1345,7 @@
     }
 
     .vendor-name {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: 1rem;
       font-weight: 700;
       color: white
@@ -1424,7 +1427,7 @@
     }
 
     .newsletter-card h2 {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: clamp(1.5rem, 3vw, 2rem);
       font-weight: 800;
       color: var(--navy);
@@ -1450,7 +1453,7 @@
       border: 1.5px solid var(--soft-gray);
       border-radius: 50px;
       padding: .8rem 1.4rem;
-      font-family: 'DM Sans', sans-serif;
+      font-family: var(--font-b);
       font-size: .9rem;
       outline: none;
       transition: border-color .3s, box-shadow .3s;
@@ -1472,7 +1475,7 @@
       border: none;
       border-radius: 50px;
       padding: .8rem 1.8rem;
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: .88rem;
       font-weight: 700;
       cursor: pointer;
@@ -1559,7 +1562,7 @@
     }
 
     .wvc-num {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: clamp(1.2rem, 2.5vw, 1.8rem);
       font-weight: 800;
       color: var(--navy)
@@ -1610,7 +1613,7 @@
     }
 
     .why-item-text h4 {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: .95rem;
       font-weight: 700;
       color: var(--navy);
@@ -1703,7 +1706,7 @@
       font-size: 1.1rem;
       font-weight: 700;
       color: white;
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       flex-shrink: 0
     }
 
@@ -1743,7 +1746,7 @@
     }
 
     .cta-banner h2 {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: clamp(1.8rem, 4vw, 3rem);
       font-weight: 800;
       color: white;
@@ -1770,7 +1773,7 @@
       gap: 8px;
       background: white;
       color: var(--crimson);
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: .9rem;
       font-weight: 700;
       padding: .85rem 2rem;
@@ -1793,7 +1796,7 @@
       gap: 8px;
       background: transparent;
       color: white;
-      font-family: 'DM Sans', sans-serif;
+      font-family: var(--font-b);
       font-size: .9rem;
       font-weight: 500;
       padding: .85rem 2rem;
@@ -1866,14 +1869,14 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-weight: 800;
       font-size: 1rem;
       color: var(--navy)
     }
 
     .footer-logo span {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: 1.3rem;
       font-weight: 800;
       color: white
@@ -1918,7 +1921,7 @@
     }
 
     .footer-col h5 {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: .88rem;
       font-weight: 700;
       letter-spacing: .5px;
@@ -1994,6 +1997,7 @@
     /* ── MOBILE NAV ── */
     @media(max-width:860px) {
       .menu-toggle {
+      z-index: 1000;
         display: flex
       }
 
@@ -2126,7 +2130,7 @@
     }
 
     .v-modal-head h3 {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: 1.7rem;
       font-weight: 800;
       margin-bottom: 6px
@@ -2184,7 +2188,7 @@
       padding: 12px 14px;
       border: 1.5px solid var(--soft-gray);
       border-radius: 10px;
-      font-family: 'DM Sans', sans-serif;
+      font-family: var(--font-b);
       font-size: 14px;
       outline: none;
       transition: border .25s, box-shadow .25s;
@@ -2216,7 +2220,7 @@
       background: var(--crimson);
       color: white;
       border-radius: 50px;
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-weight: 700;
       font-size: 1rem;
       border: none;
@@ -2244,7 +2248,7 @@
     }
 
     .v-success h4 {
-      font-family: 'Syne', sans-serif;
+      font-family: var(--font-d);
       font-size: 1.3rem;
       color: var(--navy);
       margin-bottom: 8px
@@ -2277,34 +2281,56 @@
       border: 1px solid #93c5fd;
       display: block
     }
+  
+    .sector-icon-wrap i { font-size: 1.7rem; color: var(--crimson); transition: transform .3s var(--bounce), color .3s; }
+    .sector-card:hover .sector-icon-wrap i { transform: scale(1.12); color: var(--gold); }
+
+    /* ── small-screen fixes ── */
+    .why-inner > *, .why-visual > * { min-width: 0; }
+    .why-visual-card { aspect-ratio: auto; min-height: 150px; }
+    .wvc-num { font-size: clamp(1.15rem, 4.6vw, 1.8rem); text-align: center; overflow-wrap: anywhere; }
+    .hero h1 { font-size: clamp(2.1rem, 8.4vw, 5rem); letter-spacing: -.035em; }
+    .hero-content, .hero-stats { width: 100%; }
+    .hero-stats { flex-wrap: wrap; gap: clamp(1rem, 4vw, 5rem); }
+    @media (max-width: 520px) {
+      .hero h1 br { display: none; }
+      .hero-actions { flex-direction: column; align-items: stretch; width: min(100%, 320px); margin-inline: auto; }
+      .hero-actions a { justify-content: center; }
+      .hero-stats .stat-divider { display: none; }
+      .hero-stats .stat-item { flex: 1 1 30%; min-width: 0; }
+      .stat-label { font-size: .68rem; letter-spacing: .5px; }
+    }
   </style>
+  <meta name="theme-color" content="#0b1640">
+  <link rel="stylesheet" href="css/dz-core.css">
 </head>
 
 <body>
 
-  <div class="nav-overlay" id="navOverlay"></div>
-
-  <!-- HEADER -->
-  <header id="mainHeader">
-    <a href="index.html" class="logo-container">
-      <div class="logo-icon">DZ</div>
-      <span class="site-title">Dili<span>-Zone</span></span>
+  <!-- dz:header -->
+  <a class="dz-skip" href="#dz-main">Skip to content</a>
+  <div class="dz-nav-overlay" id="dzOverlay"></div>
+  <header class="dz-header" id="dzHeader">
+    <a href="index.html" class="dz-logo" aria-label="Dili-Zone home">
+      <span class="dz-logo-mark" aria-hidden="true">DZ</span>
+      <span class="dz-logo-text">Dili<span>-Zone</span></span>
     </a>
-    <div class="nav-wrapper" id="navWrapper">
-      <nav class="navbar">
+    <div class="dz-nav-wrap" id="dzNav">
+      <nav class="dz-nav" aria-label="Main">
         <a href="index.html">Home</a>
         <a href="Restaurants.html">Restaurants</a>
         <a href="Accomodation.html">Hotels</a>
-        <a href="Supermarket.html">Supermarkets</a>
+        <a href="supermarkets.html">Supermarkets</a>
         <a href="Services.html">Services</a>
         <a href="industries.html">Industries</a>
         <a href="Shops.html">Shops</a>
-        <a href="#" class="nav-cta" onclick="openVendorModal();return false;">Become a Vendor</a>
+        <a href="#vendor" class="dz-cta" data-dz-vendor>Become a Vendor</a>
       </nav>
     </div>
-    <button class="menu-toggle" id="menuToggle"
-      aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <button type="button" class="dz-burger" id="dzBurger" aria-label="Menu" aria-expanded="false" aria-controls="dzNav"><span></span><span></span><span></span></button>
   </header>
+  <span id="dz-main"></span>
+  <!-- /dz:header -->
 
   <!-- HERO -->
   <section class="hero">
@@ -2313,14 +2339,14 @@
     <div class="hero-particles" id="heroParticles"></div>
     <div class="hero-content">
       <div class="hero-badge">
-        <div class="badge-dot"></div>Now Live in Dili City
+        <div class="badge-dot"></div>Now live in Kigali
       </div>
-      <h1>Discover the Best<br><em>Deals</em> in the City</h1>
+      <h1>Discover the Best <em>Deals</em> in the City</h1>
       <p>One platform, every promotion. Explore top deals from restaurants, hotels, supermarkets, and services across
-        Dili — all updated in real time.</p>
+        Kigali — updated as vendors post them.</p>
       <div class="hero-actions">
         <a href="#sectors" class="btn-primary"><i class="fas fa-compass"></i> Explore Deals</a>
-        <a href="#" class="btn-ghost" onclick="openVendorModal();return false;"><i class="fas fa-store"></i> Become a
+        <a href="#vendor" class="btn-ghost" data-dz-vendor><i class="fas fa-store"></i> Become a
           Vendor</a>
       </div>
     </div>
@@ -2348,32 +2374,29 @@
     </div>
     <div class="sector-grid">
       <a href="Restaurants.html" class="sector-card reveal-scale delay-1">
-        <div class="sector-icon-wrap"><img src="https://cdn-icons-png.flaticon.com/512/3448/3448632.png"
-            alt="Restaurants"></div><span>Restaurants & Bars</span>
+        <div class="sector-icon-wrap"><i class="fas fa-utensils" aria-hidden="true"></i></div><span>Restaurants & Bars</span>
         <div class="sector-arrow"><i class="fas fa-arrow-right"></i></div>
       </a>
       <a href="Accomodation.html" class="sector-card reveal-scale delay-2">
-        <div class="sector-icon-wrap"><img src="https://cdn-icons-png.flaticon.com/512/2580/2580765.png" alt="Hotels">
+        <div class="sector-icon-wrap"><i class="fas fa-hotel" aria-hidden="true"></i>
         </div><span>Hotels</span>
         <div class="sector-arrow"><i class="fas fa-arrow-right"></i></div>
       </a>
-      <a href="Supermarket.html" class="sector-card reveal-scale delay-3">
-        <div class="sector-icon-wrap"><img src="https://cdn-icons-png.flaticon.com/512/751/751463.png"
-            alt="Supermarket"></div><span>Supermarkets</span>
+      <a href="supermarkets.html" class="sector-card reveal-scale delay-3">
+        <div class="sector-icon-wrap"><i class="fas fa-cart-shopping" aria-hidden="true"></i></div><span>Supermarkets</span>
         <div class="sector-arrow"><i class="fas fa-arrow-right"></i></div>
       </a>
       <a href="Services.html" class="sector-card reveal-scale delay-4">
-        <div class="sector-icon-wrap"><img src="https://cdn-icons-png.flaticon.com/512/3062/3062512.png" alt="Services">
+        <div class="sector-icon-wrap"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i>
         </div><span>Service Companies</span>
         <div class="sector-arrow"><i class="fas fa-arrow-right"></i></div>
       </a>
       <a href="industries.html" class="sector-card reveal-scale delay-5">
-        <div class="sector-icon-wrap"><img src="https://cdn-icons-png.flaticon.com/512/3276/3276873.png"
-            alt="Industries"></div><span>Industries</span>
+        <div class="sector-icon-wrap"><i class="fas fa-industry" aria-hidden="true"></i></div><span>Industries</span>
         <div class="sector-arrow"><i class="fas fa-arrow-right"></i></div>
       </a>
       <a href="Shops.html" class="sector-card reveal-scale delay-6">
-        <div class="sector-icon-wrap"><img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" alt="Shops">
+        <div class="sector-icon-wrap"><i class="fas fa-bag-shopping" aria-hidden="true"></i>
         </div><span>Shops</span>
         <div class="sector-arrow"><i class="fas fa-arrow-right"></i></div>
       </a>
@@ -2389,7 +2412,7 @@
     </svg></div>
 
   <!-- HOW IT WORKS -->
-  <section class="how-it-works">
+  <section class="how-it-works" id="how">
     <div class="hiw-inner">
       <div class="hiw-header reveal">
         <div class="section-label">Simple & Fast</div>
@@ -2416,7 +2439,7 @@
         <div class="hiw-step reveal delay-4">
           <div class="hiw-num">4</div>
           <h3>Enjoy & Save</h3>
-          <p>Redeem your deal and enjoy the best Dili has to offer at unbeatable prices.</p>
+          <p>Redeem your deal and enjoy the best Kigali has to offer at unbeatable prices.</p>
         </div>
       </div>
     </div>
@@ -2449,15 +2472,15 @@
           <div class="section-label">Fresh Listings</div>
           <h2 class="section-heading">Recently Uploaded</h2>
         </div>
-        <a href="#" class="view-all reveal-right">View All <i class="fas fa-arrow-right"></i></a>
+        <a href="#sectors" class="view-all reveal-right">Browse all sectors <i class="fas fa-arrow-right"></i></a>
       </div>
       <div class="carousel-frame">
         <div class="carousel-track" id="carouselTrack"></div>
       </div>
       <div class="carousel-controls">
-        <button class="carousel-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-btn" id="prevBtn" aria-label="Previous deals"><i class="fas fa-chevron-left"></i></button>
         <div class="carousel-dots" id="carouselDots"></div>
-        <button class="carousel-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        <button class="carousel-btn" id="nextBtn" aria-label="Next deals"><i class="fas fa-chevron-right"></i></button>
       </div>
     </div>
   </section>
@@ -2484,7 +2507,7 @@
     </svg></div>
 
   <!-- WHY US -->
-  <section class="why-us">
+  <section class="why-us" id="why">
     <div class="why-inner">
       <div class="why-visual reveal-left">
         <div class="why-visual-card">
@@ -2504,7 +2527,7 @@
         </div>
         <div class="why-visual-card">
           <div class="wvc-icon" style="background:rgba(26,138,74,.1)">📍</div>
-          <div class="wvc-num">Dili City</div>
+          <div class="wvc-num">Kigali</div>
           <div class="wvc-label">Locally Focused</div>
         </div>
       </div>
@@ -2566,8 +2589,8 @@
         <h2>Stay Ahead of Every Deal</h2>
         <p>Get the hottest promos and exclusive offers delivered straight to your inbox. No spam, just savings.</p>
         <div class="newsletter-form">
-          <input type="email" placeholder="Enter your email address" id="nlEmail">
-          <button onclick="handleNewsletter()">Subscribe <i class="fas fa-arrow-right"></i></button>
+          <input type="email" placeholder="Enter your email address" id="nlEmail" aria-label="Email address" autocomplete="email" required>
+          <button type="button" onclick="handleNewsletter()">Subscribe <i class="fas fa-arrow-right"></i></button>
         </div>
         <p class="nl-note">🔒 Your privacy is protected. Unsubscribe anytime.</p>
       </div>
@@ -2582,146 +2605,65 @@
       <div class="cta-actions">
         <!-- FIX: opens same vendor modal as navbar -->
         <button class="btn-white" onclick="openVendorModal()"><i class="fas fa-store"></i> Become a Vendor</button>
-        <a href="https://wa.me/250780491405" target="_blank" class="btn-white-ghost"><i class="fab fa-whatsapp"></i>
+        <a href="https://wa.me/250787011730" target="_blank" class="btn-white-ghost"><i class="fab fa-whatsapp"></i>
           Chat on WhatsApp</a>
       </div>
     </div>
   </section>
 
   <!-- FOOTER — dark navy to maroon gradient -->
-  <footer>
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="index.html" class="footer-logo">
-          <div class="footer-logo-icon">DZ</div><span>Dili<em>-Zone</em></span>
+  <!-- dz:footer -->
+  <footer class="dz-footer">
+    <div class="dz-footer-grid">
+      <div class="dz-footer-brand">
+        <a href="index.html" class="dz-logo" aria-label="Dili-Zone home">
+          <span class="dz-logo-mark" aria-hidden="true">DZ</span>
+          <span class="dz-logo-text">Dili<span>-Zone</span></span>
         </a>
-        <p>Your one-stop platform for discovering the best deals and promotions from businesses across Dili City.</p>
-        <div class="footer-socials">
-          <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
-          <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
-          <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
-          <a href="https://wa.me/250780491405" target="_blank" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+        <p class="dz-footer-about">One place to find the best deals and promotions from businesses across Kigali, Rwanda.</p>
+        <a class="dz-wa" href="https://wa.me/250787011730" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp</a>
+      </div>
+      <nav aria-label="Explore">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="Restaurants.html">Restaurants &amp; Bars</a></li>
+          <li><a href="Accomodation.html">Hotels &amp; Stays</a></li>
+          <li><a href="supermarkets.html">Supermarkets</a></li>
+          <li><a href="Services.html">Services</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="Shops.html">Shops</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Company">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="index.html#why">About Dili-Zone</a></li>
+          <li><a href="index.html#how">How it works</a></li>
+          <li><a href="#vendor" data-dz-vendor>Become a Vendor</a></li>
+          <li><a href="https://wa.me/250787011730" target="_blank" rel="noopener">Advertise with us</a></li>
+        </ul>
+      </nav>
+      <div class="dz-footer-contact">
+        <h2>Contact</h2>
+        <div class="dz-contact">
+          <a href="tel:+250787011730"><i class="fas fa-phone" aria-hidden="true"></i><span>+250 787 011 730</span></a>
+          <a href="mailto:dilizone@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i><span>dilizone@gmail.com</span></a>
+          <div><i class="fas fa-location-dot" aria-hidden="true"></i><span>Kigali, Rwanda</span></div>
+          <div><i class="fas fa-clock" aria-hidden="true"></i><span>Mon–Sat, 8am – 6pm</span></div>
         </div>
       </div>
-      <div class="footer-col">
-        <h5>Explore</h5>
-        <ul>
-          <li><a href="restaurants.html">Restaurants & Bars</a></li>
-          <li><a href="hotels.html">Hotels & Stays</a></li>
-          <li><a href="supermarket.html">Supermarkets</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="industries.html">Industries</a></li>
-          <li><a href="shops.html">Shops</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h5>Company</h5>
-        <ul>
-          <li><a href="#">About Us</a></li>
-          <li><a href="#" onclick="openVendorModal();return false;">Become a Vendor</a></li>
-          <li><a href="#">Advertise with Us</a></li>
-          <li><a href="#">Blog</a></li>
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Terms of Use</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h5>Contact</h5>
-        <div class="footer-contact-item"><i class="fab fa-whatsapp"></i><a href="https://wa.me/250780491405"
-            target="_blank">+250 780 491 405</a></div>
-        <div class="footer-contact-item"><i class="fas fa-envelope"></i><a
-            href="mailto:info@dili-zone.com">info@dili-zone.com</a></div>
-        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Dili City, Timor-Leste</span></div>
-        <div class="footer-contact-item" style="margin-top:1rem"><i class="fas fa-clock"></i><span>Mon–Sat, 8am –
-            6pm</span></div>
-      </div>
     </div>
-    <div class="footer-bottom">
-      <p>© 2025 Dili-Zone. All rights reserved.</p>
-      <p>Built with ❤️ for Dili City</p>
+    <div class="dz-footer-bottom">
+      <p>© <span data-dz-year>2026</span> Dili-Zone. All rights reserved.</p>
+      <p>Made in Kigali, Rwanda</p>
     </div>
   </footer>
-
-  <!-- ══════════════════════════════════════
-     VENDOR MODAL
-     Google Sheets column mapping:
-     Timestamp | First Name | Last Name | Business Name |
-     Sector | Email | Phone | Address | Reason
-════════════════════════════════════════ -->
-  <div id="vendorModal" class="v-modal-ov">
-    <div class="v-modal-box">
-      <div class="v-modal-head">
-        <button class="v-close" onclick="closeVendorModal()"><i class="fas fa-times"></i></button>
-        <h3>🏪 Become a Vendor</h3>
-        <p>Join Dili-Zone and start reaching thousands of customers today.</p>
-      </div>
-      <div class="v-modal-body">
-        <div id="vSuccess" class="v-success" style="display:none">
-          <div class="vs-icon">✅</div>
-          <h4>Application Received!</h4>
-          <p>Thank you! Our team will review your application and contact you within 24–48 hours.</p>
-          <button class="v-btn-submit" style="max-width:200px;margin:20px auto 0"
-            onclick="closeVendorModal()">Done</button>
-        </div>
-        <form id="vendorForm" onsubmit="submitVendor(event)">
-          <div class="v-row">
-            <div class="v-fg">
-              <label>First Name *</label>
-              <input type="text" name="firstName" required placeholder="e.g. João">
-            </div>
-            <div class="v-fg">
-              <label>Last Name *</label>
-              <input type="text" name="lastName" required placeholder="e.g. Silva">
-            </div>
-          </div>
-          <div class="v-fg">
-            <label>Business / Company Name *</label>
-            <input type="text" name="businessName" required placeholder="e.g. Grill Hub Dili">
-          </div>
-          <div class="v-fg">
-            <label>Business Sector *</label>
-            <select name="sector" required>
-              <option value="">Select your sector</option>
-              <option>Restaurants & Bars</option>
-              <option>Hotels & Accommodation</option>
-              <option>Supermarkets & Grocery</option>
-              <option>Shops & Retail</option>
-              <option>Services</option>
-              <option>Industries & Manufacturing</option>
-              <option>Other</option>
-            </select>
-          </div>
-          <div class="v-row">
-            <div class="v-fg">
-              <label>Email Address *</label>
-              <input type="email" name="email" required placeholder="you@business.com">
-            </div>
-            <div class="v-fg">
-              <label>Phone / WhatsApp *</label>
-              <input type="tel" name="phone" required placeholder="+670 7...">
-            </div>
-          </div>
-          <div class="v-fg">
-            <label>Business Address / Location</label>
-            <input type="text" name="address" placeholder="e.g. Av. Marginal, Dili">
-          </div>
-          <div class="v-fg">
-            <label>Why do you want to join Dili-Zone?</label>
-            <textarea name="reason"
-              placeholder="Tell us about your business and what you'd like to promote..."></textarea>
-          </div>
-          <div id="vStatus" class="v-status"></div>
-          <button type="submit" class="v-btn-submit" id="vSubmitBtn">Submit Application <i
-              class="fas fa-arrow-right"></i></button>
-        </form>
-      </div>
-    </div>
-  </div>
+  <!-- /dz:footer -->
 
   <div id="dealFormModal" class="v-modal-ov">
     <div class="v-modal-box">
       <div class="v-modal-head" style="background:linear-gradient(135deg,var(--crimson),var(--gold));">
-        <button type="button" class="v-close" onclick="closeDealFormModal()"><i class="fas fa-times"></i></button>
+        <button type="button" class="v-close" onclick="closeDealFormModal()" aria-label="Close"><i class="fas fa-times"></i></button>
         <h3>🎉 Claim Your Deal!</h3>
         <p>Fill out the form below to secure this deal from the vendor.</p>
       </div>
@@ -2729,7 +2671,7 @@
         <div id="dealSuccess" class="v-success" style="display:none">
           <div class="vs-icon">✅</div>
           <h4>Deal Claimed!</h4>
-          <p>Your request has been submitted. The vendor will contact you shortly.</p>
+          <p>We received your request. We will pass it to the business, who will contact you by phone or WhatsApp.</p>
           <button type="button" class="v-btn-submit" style="max-width:200px;margin:20px auto 0"
             onclick="closeDealFormModal()">Done</button>
         </div>
@@ -2737,11 +2679,11 @@
           <div class="v-row">
             <div class="v-fg">
               <label>Full Name *</label>
-              <input type="text" name="customerName" required placeholder="e.g. Maria S.">
+              <input type="text" name="customerName" required placeholder="e.g. Aline Uwase">
             </div>
             <div class="v-fg">
               <label>Phone / WhatsApp *</label>
-              <input type="tel" name="customerPhone" required placeholder="+670 7...">
+              <input type="tel" name="customerPhone" required inputmode="tel" pattern="[+0-9 ]{9,16}" placeholder="078 000 0000">
             </div>
           </div>
           <div class="v-fg">
@@ -2772,10 +2714,10 @@
 
   <script>
     /* ── DATA ── */
-    const deals = [{ icon: "🍔", text: "30% off Burgers – Grill Hub", badge: "30% OFF" }, { icon: "💳", text: "MasterCard 10% off – Tech World", badge: "10% OFF" }, { icon: "🏨", text: "30% off Deluxe Rooms – Royal Hotel", badge: "30% OFF" }, { icon: "🛒", text: "Buy 1 Get 1 Free – City Supermarket", badge: "BOGO" }, { icon: "🛠️", text: "Free Installation – SmartFix", badge: "FREE" }, { icon: "🧼", text: "15% off Services – CleanPro", badge: "15% OFF" }, { icon: "👗", text: "Flash Sale – Fashion Street", badge: "FLASH" }, { icon: "📱", text: "20% off Phones – Mobile City", badge: "20% OFF" }, { icon: "🥘", text: "Family Meal Combo – Tasty Dishes", badge: "COMBO" }, { icon: "🎁", text: "Free Gift with Purchase – Beauty Shop", badge: "GIFT" }, { icon: "☕", text: "Happy Hour 3–5PM – Café Central", badge: "HAPPY HR" }, { icon: "🚗", text: "Premium Car Wash $8 – AutoShine", badge: "DEAL" }];
-    const carouselItems = [{ title: "Gourmet Pizza Night", category: "Restaurants", description: "Artisan pizza with fresh local ingredients and imported cheeses.", price: "RWF 15,000", badge: "20% OFF", badgeColor: "", image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500&q=80" }, { title: "Luxury Hotel Suite", category: "Hotels", description: "Spacious deluxe suite with panoramic ocean views and breakfast.", price: "$89/night", badge: "30% OFF", badgeColor: "", image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=500&q=80" }, { title: "Organic Groceries", category: "Supermarkets", description: "Fresh organic fruits and vegetables delivered to your door.", price: "From RWF 2,990", badge: "BOGO", badgeColor: "green", image: "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=500&q=80" }, { title: "Premium Car Wash", category: "Services", description: "Full-detail cleaning package — inside, outside, and engine bay.", price: "RWF 8,000", badge: "NEW", badgeColor: "green", image: "https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=500&q=80" }, { title: "Summer Fashion Sale", category: "Shops", description: "Trending summer collections up to 50% off for a limited time.", price: "From RWF 15,000", badge: "50% OFF", badgeColor: "", image: "https://images.unsplash.com/photo-1520006403909-838d6b92c22e?auto=format&fit=crop&w=500&q=80" }, { title: "Fast Tech Repair", category: "Services", description: "Same-day phone and laptop repairs by certified technicians.", price: "From $49.99", badge: "FAST", badgeColor: "green", image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=500&q=80" }];
-    const vendors = [{ emoji: "🍕", name: "Grill Hub Dili", cat: "Restaurant", reviews: "128", deals: 5 }, { emoji: "🏨", name: "Royal Hotel", cat: "Accommodation", reviews: "94", deals: 3 }, { emoji: "🛒", name: "City Supermarket", cat: "Grocery", reviews: "212", deals: 8 }, { emoji: "📱", name: "Mobile City", cat: "Electronics", reviews: "76", deals: 4 }, { emoji: "💇", name: "Beauty Studio", cat: "Services", reviews: "158", deals: 6 }, { emoji: "🚗", name: "AutoShine Pro", cat: "Auto Service", reviews: "89", deals: 3 }];
-    const testimonials = [{ stars: 5, text: "Found an amazing restaurant deal in under a minute. Saved nearly 30% on our dinner — this platform is brilliant.", name: "Maria S.", role: "Regular Customer", initial: "M", color: "#c0202a" }, { stars: 5, text: "As a vendor, Dili-Zone has been a game changer. Our foot traffic went up significantly within the first month.", name: "João A.", role: "Restaurant Owner", initial: "J", color: "#0b1640" }, { stars: 5, text: "Finally a platform made for Dili. Every deal feels local and genuine. I check it every morning before heading out.", name: "Sofia L.", role: "Student", initial: "S", color: "#1a8a4a" }, { stars: 5, text: "Clean interface, easy to navigate, and the deals are always fresh. Highly recommend to anyone in the city.", name: "Carlos M.", role: "Business Professional", initial: "C", color: "#7b3fbe" }, { stars: 5, text: "My hotel fills up faster when we post on Dili-Zone. The reach is incredible for a local platform.", name: "Ana P.", role: "Hotel Manager", initial: "A", color: "#c0202a" }, { stars: 5, text: "Unbeatable way to find what's happening in the city. The hot deals ticker alone saves me money every week!", name: "Tomás R.", role: "Freelancer", initial: "T", color: "#0b6b8a" }];
+    const deals = [{ icon: "🍔", text: "30% off Burgers – Grill Hub", badge: "30% OFF" }, { icon: "💳", text: "MasterCard 10% off – Tech World", badge: "10% OFF" }, { icon: "🏨", text: "30% off Deluxe Rooms – Royal Hotel", badge: "30% OFF" }, { icon: "🛒", text: "Buy 1 Get 1 Free – City Supermarket", badge: "BOGO" }, { icon: "🛠️", text: "Free Installation – SmartFix", badge: "FREE" }, { icon: "🧼", text: "15% off Services – CleanPro", badge: "15% OFF" }, { icon: "👗", text: "Flash Sale – Fashion Street", badge: "FLASH" }, { icon: "📱", text: "20% off Phones – Mobile City", badge: "20% OFF" }, { icon: "🥘", text: "Family Meal Combo – Tasty Dishes", badge: "COMBO" }, { icon: "🎁", text: "Free Gift with Purchase – Beauty Shop", badge: "GIFT" }, { icon: "☕", text: "Happy Hour 3–5PM – Café Central", badge: "HAPPY HR" }, { icon: "🚗", text: "Premium Car Wash RWF 8,000 – AutoShine", badge: "DEAL" }];
+    const carouselItems = [{ title: "Gourmet Pizza Night", category: "Restaurants", description: "Artisan pizza with fresh local ingredients and imported cheeses.", price: "RWF 15,000", badge: "20% OFF", badgeColor: "", image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500&q=80" }, { title: "Luxury Hotel Suite", category: "Hotels", description: "Spacious deluxe suite with panoramic city views and breakfast.", price: "RWF 120,000/night", badge: "30% OFF", badgeColor: "", image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=500&q=80" }, { title: "Organic Groceries", category: "Supermarkets", description: "Fresh organic fruits and vegetables delivered to your door.", price: "From RWF 2,990", badge: "BOGO", badgeColor: "green", image: "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=500&q=80" }, { title: "Premium Car Wash", category: "Services", description: "Full-detail cleaning package — inside, outside, and engine bay.", price: "RWF 8,000", badge: "NEW", badgeColor: "green", image: "https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=500&q=80" }, { title: "Summer Fashion Sale", category: "Shops", description: "Trending summer collections up to 50% off for a limited time.", price: "From RWF 15,000", badge: "50% OFF", badgeColor: "", image: "https://images.unsplash.com/photo-1520006403909-838d6b92c22e?auto=format&fit=crop&w=500&q=80" }, { title: "Fast Tech Repair", category: "Services", description: "Same-day phone and laptop repairs by certified technicians.", price: "From RWF 10,000", badge: "FAST", badgeColor: "green", image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=500&q=80" }];
+    const vendors = [{ emoji: "🍕", name: "Grill Hub Kigali", cat: "Restaurant", reviews: "128", deals: 5 }, { emoji: "🏨", name: "Royal Hotel", cat: "Accommodation", reviews: "94", deals: 3 }, { emoji: "🛒", name: "City Supermarket", cat: "Grocery", reviews: "212", deals: 8 }, { emoji: "📱", name: "Mobile City", cat: "Electronics", reviews: "76", deals: 4 }, { emoji: "💇", name: "Beauty Studio", cat: "Services", reviews: "158", deals: 6 }, { emoji: "🚗", name: "AutoShine Pro", cat: "Auto Service", reviews: "89", deals: 3 }];
+    const testimonials = [{ stars: 5, text: "Found an amazing restaurant deal in under a minute. Saved nearly 30% on our dinner — this platform is brilliant.", name: "Aline U.", role: "Regular Customer", initial: "A", color: "#c0202a" }, { stars: 5, text: "As a vendor, Dili-Zone has been a game changer. Our foot traffic went up significantly within the first month.", name: "Eric N.", role: "Restaurant Owner", initial: "E", color: "#0b1640" }, { stars: 5, text: "Finally a platform made for Kigali. Every deal feels local and genuine. I check it every morning before heading out.", name: "Diane M.", role: "Student", initial: "D", color: "#1a8a4a" }, { stars: 5, text: "Clean interface, easy to navigate, and the deals are always fresh. Highly recommend to anyone in the city.", name: "Patrick K.", role: "Business Professional", initial: "P", color: "#7b3fbe" }, { stars: 5, text: "My hotel fills up faster when we post on Dili-Zone. The reach is incredible for a local platform.", name: "Grace I.", role: "Hotel Manager", initial: "G", color: "#c0202a" }, { stars: 5, text: "Unbeatable way to find what's happening in the city. The hot deals ticker alone saves me money every week!", name: "Jean Paul H.", role: "Freelancer", initial: "J", color: "#0b6b8a" }];
 
     /* ── PARTICLES ── */
     const pc = document.getElementById('heroParticles');
@@ -2837,7 +2779,6 @@
     startAutoplay();
 
     function openDealFormDirect(vendorStr, dealStr) {
-      closeVendorModal();
       let formModal = document.getElementById('dealFormModal');
       if (!formModal) return;
       document.getElementById('dealForm').style.display = 'block';
@@ -2884,90 +2825,20 @@
     const stO = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) { document.querySelectorAll('[data-count]').forEach(el => animateCount(el, parseInt(el.dataset.count))); stO.disconnect(); } }); }, { threshold: .5 });
     const hs = document.querySelector('.hero-stats'); if (hs) stO.observe(hs);
 
-    /* ── HEADER SCROLL ── */
-    window.addEventListener('scroll', () => { document.getElementById('mainHeader').classList.toggle('scrolled', scrollY > 40); }, { passive: true });
-
-    /* ── MOBILE MENU ── */
-    const tog = document.getElementById('menuToggle'), nav = document.getElementById('navWrapper'), ov = document.getElementById('navOverlay');
-    tog.addEventListener('click', () => { const o = nav.classList.toggle('open'); tog.classList.toggle('open', o); ov.classList.toggle('open', o); document.body.style.overflow = o ? 'hidden' : ''; });
-    ov.addEventListener('click', () => { nav.classList.remove('open'); tog.classList.remove('open'); ov.classList.remove('open'); document.body.style.overflow = ''; });
 
     /* ── SMOOTH SCROLL ── */
-    document.querySelectorAll('a[href^="#"]').forEach(a => { a.addEventListener('click', e => { const t = document.querySelector(a.getAttribute('href')); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }); });
+    document.querySelectorAll('a[href^="#"]').forEach(a => { a.addEventListener('click', e => { const h = a.getAttribute('href'); if (h.length < 2 || h === '#vendor') return; const t = document.querySelector(h); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }); });
 
     /* ── NEWSLETTER ── */
-    function handleNewsletter() { const i = document.getElementById('nlEmail'); if (!i.value || !i.value.includes('@')) { i.style.borderColor = 'var(--crimson)'; i.focus(); return; } alert('🎉 You\'re subscribed! Welcome to Dili-Zone deals.'); i.value = ''; i.style.borderColor = ''; }
-
-    /* ── MODAL OPEN / CLOSE ── */
-    function openVendorModal() {
-      document.getElementById('vendorModal').classList.add('open');
-      document.getElementById('vSuccess').style.display = 'none';
-      document.getElementById('vendorForm').style.display = 'block';
-      document.getElementById('vendorForm').reset();
-      const st = document.getElementById('vStatus'); st.style.display = 'none'; st.className = 'v-status';
-      document.body.style.overflow = 'hidden';
+    function handleNewsletter() {
+      const i = document.getElementById('nlEmail');
+      if (!i.checkValidity() || !i.value) { i.style.borderColor = 'var(--crimson)'; i.focus(); return; }
+      i.style.borderColor = '';
+      DZ.send({ page: 'Newsletter', Sector: 'Newsletter', Email: i.value, Reason: 'Newsletter signup (homepage)' })
+        .then(() => { DZ.toast('You are subscribed. Welcome to Dili-Zone deals!'); i.value = ''; })
+        .catch(() => DZ.toast('Could not subscribe — please check your connection and try again.', true));
     }
-    function closeVendorModal() {
-      document.getElementById('vendorModal').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-    document.getElementById('vendorModal').addEventListener('click', e => { if (e.target === document.getElementById('vendorModal')) closeVendorModal(); });
 
-    /*
-     * ── SUBMIT TO GOOGLE SHEETS ──
-     * Each URLSearchParams key corresponds to a column header in the spreadsheet.
-     * Google Apps Script reads e.parameter['First Name'] etc. and writes to the
-     * correct column. Make sure your doPost(e) function in Apps Script maps:
-     *
-     *   sheet.appendRow([
-     *     e.parameter['Timestamp'],
-     *     e.parameter['First Name'],
-     *     e.parameter['Last Name'],
-     *     e.parameter['Business Name'],
-     *     e.parameter['Sector'],
-     *     e.parameter['Email'],
-     *     e.parameter['Phone'],
-     *     e.parameter['Address'],
-     *     e.parameter['Reason']
-     *   ]);
-     */
-    async function submitVendor(e) {
-      e.preventDefault();
-      const fd = new FormData(e.target);
-      const btn = document.getElementById('vSubmitBtn');
-      const st = document.getElementById('vStatus');
-
-      btn.textContent = 'Submitting…'; btn.disabled = true;
-      st.className = 'v-status loading'; st.textContent = 'Sending your application…';
-
-      const payload = new URLSearchParams({
-        'Timestamp': new Date().toLocaleString('en-GB', { timeZone: 'Asia/Dili' }),
-        'First Name': fd.get('firstName') || '',
-        'Last Name': fd.get('lastName') || '',
-        'Business Name': fd.get('businessName') || '',
-        'Sector': fd.get('sector') || '',
-        'Email': fd.get('email') || '',
-        'Phone': fd.get('phone') || '',
-        'Address': fd.get('address') || '',
-        'Reason': fd.get('reason') || ''
-      });
-
-      try {
-        await fetch(
-          'https://script.google.com/macros/s/AKfycbx8VuBmrkDKAvPieeqXtB3Sk9ctbDGVt8HSxoBp9-03ui_V9MXoVuMZ96rlm7ytTdrb/exec',
-          { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: payload.toString() }
-        );
-        st.style.display = 'none';
-        document.getElementById('vendorForm').style.display = 'none';
-        document.getElementById('vSuccess').style.display = 'block';
-      } catch (err) {
-        st.className = 'v-status error';
-        st.textContent = '⚠️ Connection error. Please check your internet and try again.';
-      } finally {
-        btn.innerHTML = 'Submit Application <i class="fas fa-arrow-right"></i>';
-        btn.disabled = false;
-      }
-    }
 
     function closeDealFormModal() {
       const m = document.getElementById('dealFormModal');
@@ -2983,32 +2854,31 @@
       btn.innerHTML = 'Submitting... <i class="fas fa-spinner fa-spin"></i>'; btn.disabled = true;
       st.className = 'v-status loading'; st.textContent = 'Sending your request...';
 
-      const payload = new URLSearchParams({
-        'Timestamp': new Date().toLocaleString('en-GB', { timeZone: 'Asia/Dili' }),
-        'First Name': fd.get('customerName') || '',
-        'Last Name': '',
-        'Business Name': fd.get('vendor') || '',
-        'Sector': 'Deal Claim',
-        'Email': fd.get('customerEmail') || '',
-        'Phone': "'" + (fd.get('customerPhone') || ''),
-        'Address': fd.get('location') || '',
-        'Reason': fd.get('dealName') || ''
-      });
-
       try {
-        await fetch('https://script.google.com/macros/s/AKfycbx8VuBmrkDKAvPieeqXtB3Sk9ctbDGVt8HSxoBp9-03ui_V9MXoVuMZ96rlm7ytTdrb/exec', {
-          method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: payload.toString()
+        await DZ.send({
+          page: 'DealClaim',
+          'First Name': fd.get('customerName') || '',
+          'Business Name': fd.get('vendor') || '',
+          'Sector': 'Deal Claim',
+          'Email': fd.get('customerEmail') || '',
+          'Phone': "'" + (fd.get('customerPhone') || ''),
+          'Address': fd.get('location') || '',
+          'Reason': fd.get('dealName') || ''
         });
         st.style.display = 'none';
         document.getElementById('dealForm').style.display = 'none';
         document.getElementById('dealSuccess').style.display = 'block';
       } catch (err) {
-        st.className = 'v-status error'; st.textContent = '⚠️ Connection error. Please try again.';
+        st.className = 'v-status error'; st.textContent = 'We could not send this — please check your connection and try again.';
       } finally {
         btn.innerHTML = 'Submit Deal Request <i class="fas fa-tag"></i>'; btn.disabled = false;
       }
     }
   </script>
+  <script src="js/dz-core.js" defer></script>
 </body>
 
 </html>
+
+
+
