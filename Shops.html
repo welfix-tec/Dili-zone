@@ -7,13 +7,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Shop Local in Dili – discover the best local stores, boutiques, and markets on Dili-Zone.">
-  <title>Shops – Dili-Zone | Shop Local in Dili</title>
+    content="Find local shops in Kigali on Dili-Zone: fashion, electronics, beauty, home and more. Browse current deals and order directly from the shop.">
+  <title>Shops in Kigali – Local Stores &amp; Deals | Dili-Zone</title>
+  <link rel="canonical" href="https://www.dilizone.rw/Shops.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.dilizone.rw/Shops.html">
+  <meta property="og:title" content="Shops in Kigali – Local Stores &amp; Deals | Dili-Zone">
+  <meta property="og:description"
+    content="Find local shops in Kigali on Dili-Zone. Browse current deals and order directly from the shop.">
+  <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <style>
     /* ======================================================
@@ -112,338 +117,12 @@
     }
 
     /* ======================================================
-   HEADER
-====================================================== */
-    #header {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 900;
-      transition: all .35s var(--ease)
-    }
-
-    .header-top {
-      background: transparent;
-      padding: 9px 0;
-      border-bottom: none;
-    }
-
-    .ht-inner {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 0 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 12px;
-      color: rgba(255, 255, 255, 0.65)
-    }
-
-    .ht-inner .left {
-      display: flex;
-      align-items: center;
-      gap: 20px
-    }
-
-    .ht-inner .left span {
-      display: flex;
-      align-items: center;
-      gap: 6px
-    }
-
-    .ht-inner .left i {
-      color: var(--gold);
-      font-size: 11px
-    }
-
-    .ht-inner .right {
-      display: flex;
-      gap: 14px
-    }
-
-    .ht-inner .right a {
-      color: rgba(255, 255, 255, 0.55);
-      transition: color .2s
-    }
-
-    .ht-inner .right a:hover,
-    .ht-inner .right a.active {
-      color: var(--gold)
-    }
-
-    .header-main {
-      background: transparent;
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border-bottom: none;
-    }
-
-    .hm-inner {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 0 20px;
-      height: 68px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px
-    }
-
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-shrink: 0
-    }
-
-    .logo-mark {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, var(--red), #e83030);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 18px;
-      font-weight: 900;
-      color: white;
-      font-family: var(--font-d);
-      box-shadow: 0 4px 14px rgba(178, 31, 31, 0.4);
-      letter-spacing: -1px
-    }
-
-    .logo-text .main {
-      font-size: 1.2rem;
-      font-weight: 800;
-      color: white;
-      letter-spacing: -.3px
-    }
-
-    .logo-text .sub {
-      font-size: 9px;
-      font-weight: 500;
-      color: var(--gold);
-      letter-spacing: 3px;
-      text-transform: uppercase
-    }
-
-    nav.main-nav {
-      display: flex;
-      align-items: center;
-      gap: 2px
-    }
-
-    nav.main-nav a {
-      padding: 8px 13px;
-      border-radius: 7px;
-      font-size: 13px;
-      font-weight: 500;
-      color: rgba(255, 255, 255, 0.7);
-      transition: all .25s var(--ease);
-      white-space: nowrap
-    }
-
-    nav.main-nav a:hover {
-      color: white;
-      background: rgba(255, 255, 255, 0.08)
-    }
-
-    nav.main-nav a.active {
-      color: white;
-      font-weight: 700;
-      background: linear-gradient(135deg, var(--red), var(--red-lt));
-      box-shadow: 0 4px 14px rgba(178, 31, 31, 0.4)
-    }
-
-    .header-right {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-shrink: 0
-    }
-
-    .btn-cart {
-      position: relative;
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      color: rgba(255, 255, 255, 0.8);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: all .3s var(--ease)
-    }
-
-    .btn-cart:hover {
-      background: var(--gold);
-      color: var(--navy-dk)
-    }
-
-    .cart-badge {
-      position: absolute;
-      top: -5px;
-      right: -5px;
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      background: var(--red);
-      color: white;
-      font-size: 9px;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 2px solid var(--navy-dk)
-    }
-
-    .btn-hdr-cta {
-      background: var(--gold);
-      color: var(--navy-dk);
-      padding: 9px 18px;
-      border-radius: 8px;
-      font-size: 12px;
-      font-weight: 700;
-      border: none;
-      transition: all .3s var(--ease);
-      white-space: nowrap
-    }
-
-    .btn-hdr-cta:hover {
-      background: var(--gold-dk);
-      transform: translateY(-1px);
-      box-shadow: 0 6px 16px rgba(255, 204, 0, 0.4)
-    }
-
-    .hamburger {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      background: none;
-      border: none;
-      padding: 5px
-    }
-
-    .hamburger span {
-      width: 22px;
-      height: 2px;
-      background: white;
-      border-radius: 1px;
-      transition: all .3s;
-      display: block
-    }
-
-    .hamburger.open span:nth-child(1) {
-      transform: rotate(45deg) translate(5px, 5px)
-    }
-
-    .hamburger.open span:nth-child(2) {
-      opacity: 0
-    }
-
-    .hamburger.open span:nth-child(3) {
-      transform: rotate(-45deg) translate(5px, -5px)
-    }
-
-    .mob-menu {
-      position: fixed;
-      top: 0;
-      right: -100%;
-      width: min(320px, 85vw);
-      height: 100vh;
-      background: var(--navy-dk);
-      z-index: 800;
-      padding: 90px 24px 40px;
-      transition: right .4s var(--ease);
-      overflow-y: auto;
-      border-left: 1px solid rgba(255, 255, 255, 0.07)
-    }
-
-    .mob-menu.open {
-      right: 0
-    }
-
-    .mob-menu a {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 13px 14px;
-      border-radius: 10px;
-      font-size: 14px;
-      font-weight: 500;
-      color: rgba(255, 255, 255, 0.75);
-      transition: all .2s;
-      margin-bottom: 3px
-    }
-
-    .mob-menu a:hover,
-    .mob-menu a.active {
-      background: rgba(255, 255, 255, 0.08);
-      color: white
-    }
-
-    .mob-menu a.active {
-      background: var(--red)
-    }
-
-    .mob-ov {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.5);
-      z-index: 799;
-      backdrop-filter: blur(2px)
-    }
-
-    .mob-ov.open {
-      display: block
-    }
-
-    /* Breadcrumb */
-    .breadcrumb-bar {
-      background: var(--gray-100);
-      padding: 11px 20px;
-      border-bottom: 1px solid var(--gray-200);
-      margin-top: 108px
-    }
-
-    .breadcrumb {
-      max-width: 1200px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 13px;
-      color: var(--gray-400)
-    }
-
-    .breadcrumb a {
-      color: var(--gray-600);
-      transition: color .2s
-    }
-
-    .breadcrumb a:hover {
-      color: var(--navy)
-    }
-
-    .breadcrumb i {
-      font-size: 10px
-    }
-
-    .breadcrumb .current {
-      color: var(--navy);
-      font-weight: 600
-    }
-
-    /* ======================================================
    HERO
 ====================================================== */
     .hero {
       min-height: 560px;
-      padding: calc(80px + 108px) 20px 80px; /* preserve hero spacing while allowing it to extend behind the fixed header */
-      margin-top: -108px; /* lift hero so its background extends behind the fixed header */
+      /* the hero starts at the top of the page, under the fixed 68px header */
+      padding: calc(var(--dz-header-h, 68px) + 64px) 20px 80px;
       position: relative;
       display: flex;
       align-items: center;
@@ -1701,30 +1380,6 @@
       margin-bottom: 10px
     }
 
-    .btn-cart-add {
-      width: 100%;
-      background: var(--navy);
-      color: white;
-      border: none;
-      padding: 10px;
-      border-radius: 8px;
-      font-size: 12px;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 7px;
-      transition: all .3s var(--ease)
-    }
-
-    .btn-cart-add:hover {
-      background: var(--red)
-    }
-
-    .btn-cart-add i {
-      font-size: 11px
-    }
-
     /* ======================================================
    SHOP LOCAL BANNER
 ====================================================== */
@@ -2029,6 +1684,8 @@
     }
 
     .guide-h {
+      font-family: var(--font-b);
+      letter-spacing: 0;
       font-size: 1.05rem;
       font-weight: 800;
       color: var(--text);
@@ -2039,125 +1696,6 @@
       font-size: .85rem;
       color: var(--gray-600);
       line-height: 1.65
-    }
-
-    /* ======================================================
-   FOOTER
-====================================================== */
-    footer {
-      background: var(--navy-dk);
-      padding: 60px 20px 0;
-      color: rgba(255, 255, 255, 0.65)
-    }
-
-    .ft-inner {
-      max-width: 1200px;
-      margin: 0 auto
-    }
-
-    .ft-grid {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr 1fr;
-      gap: 44px;
-      margin-bottom: 48px
-    }
-
-    .ft-logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 14px
-    }
-
-    .ft-desc {
-      font-size: 14px;
-      line-height: 1.72;
-      margin-bottom: 20px;
-      max-width: 255px
-    }
-
-    .soc-links {
-      display: flex;
-      gap: 8px
-    }
-
-    .soc-btn {
-      width: 36px;
-      height: 36px;
-      border-radius: 9px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: rgba(255, 255, 255, 0.55);
-      font-size: 13px;
-      transition: all .3s var(--ease)
-    }
-
-    .soc-btn:hover {
-      background: var(--red);
-      border-color: var(--red);
-      color: white;
-      transform: translateY(-2px)
-    }
-
-    .ft-col h4 {
-      font-size: 13px;
-      font-weight: 800;
-      color: white;
-      letter-spacing: .8px;
-      text-transform: uppercase;
-      margin-bottom: 16px
-    }
-
-    .ft-col ul li {
-      margin-bottom: 10px
-    }
-
-    .ft-col a {
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.5);
-      transition: color .2s
-    }
-
-    .ft-col a:hover {
-      color: var(--gold)
-    }
-
-    .ft-contact {
-      display: flex;
-      align-items: flex-start;
-      gap: 9px;
-      margin-bottom: 12px;
-      font-size: 13px
-    }
-
-    .ft-contact i {
-      color: var(--gold);
-      font-size: 12px;
-      margin-top: 2px;
-      flex-shrink: 0
-    }
-
-    .ft-bot {
-      border-top: 1px solid rgba(255, 255, 255, 0.07);
-      padding: 20px 0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-size: 13px
-    }
-
-    .ft-bot a {
-      color: rgba(255, 255, 255, 0.35);
-      transition: color .2s
-    }
-
-    .ft-bot a:hover {
-      color: var(--gold)
     }
 
     /* ======================================================
@@ -2197,59 +1735,10 @@
       transform: translateY(-3px)
     }
 
-    .floating-cart {
-      position: fixed;
-      bottom: 78px;
-      right: 22px;
-      z-index: 600;
-      width: 48px;
-      height: 48px;
-      border-radius: 13px;
-      background: linear-gradient(135deg, var(--red), var(--red-lt));
-      color: white;
-      border: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 17px;
-      box-shadow: 0 8px 24px rgba(178, 31, 31, 0.45);
-      cursor: pointer;
-      transition: all .3s var(--spring)
-    }
-
-    .floating-cart:hover {
-      transform: scale(1.1) translateY(-3px)
-    }
-
-    .floating-cart .badge {
-      position: absolute;
-      top: -5px;
-      right: -5px;
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      background: var(--gold);
-      color: var(--navy-dk);
-      font-size: 9px;
-      font-weight: 900;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border: 2px solid white
-    }
-
     /* ======================================================
    RESPONSIVE
 ====================================================== */
     @media(max-width:1100px) {
-      nav.main-nav {
-        display: none
-      }
-
-      .hamburger {
-        display: flex
-      }
-
       .cat-gallery {
         grid-template-columns: repeat(3, 1fr)
       }
@@ -2278,10 +1767,6 @@
 
       .guide-grid {
         grid-template-columns: 1fr
-      }
-
-      .ft-grid {
-        grid-template-columns: 1fr 1fr
       }
 
       .cat-gallery {
@@ -2322,11 +1807,6 @@
         grid-template-columns: 1fr 1fr
       }
 
-      .ft-grid {
-        grid-template-columns: 1fr;
-        gap: 28px
-      }
-
       .hero-stats {
         gap: 16px;
         flex-wrap: wrap
@@ -2344,10 +1824,6 @@
 
       .hs-btn {
         padding: 14px
-      }
-
-      .header-top {
-        display: none
       }
 
       .price-results {
@@ -2508,526 +1984,805 @@
       box-shadow: 0 5px 15px rgba(178, 31, 31, 0.3);
     }
 
-    /* Modal Carousel for Shops deals */
-    .m-carousel {
-      position: relative;
-      width: 100%;
-      height: 250px;
-      border-radius: 12px;
-      overflow: hidden;
-      margin-bottom: 16px;
-      background: #000;
-    }
-
-    .mc-track {
-      display: flex;
-      height: 100%;
-      transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
-    }
-
-    .mc-slide {
-      flex: 0 0 100%;
-      height: 100%;
-    }
-
-    .mc-slide img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .mc-btn {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.8);
-      border: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--navy);
-      cursor: pointer;
-      transition: all 0.2s;
-      z-index: 2;
-    }
-
-    .mc-btn:hover {
-      background: white;
-      color: var(--red);
-      transform: translateY(-50%) scale(1.1);
-    }
-
-    .mc-prev {
-      left: 10px;
-    }
-
-    .mc-next {
-      right: 10px;
-    }
-
-    .mc-dots {
-      position: absolute;
-      bottom: 12px;
-      left: 0;
-      width: 100%;
-      display: flex;
-      justify-content: center;
-      gap: 6px;
-      z-index: 2;
-    }
-
-    .mc-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.4);
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-
-    .mc-dot.active {
-      background: white;
-      width: 18px;
-      border-radius: 10px;
-    }
-
     /* ======================================================
-   NEW HEADER CSS (Standardized)
+   PAGE FIXES — buttons used as cards, chips, lists, modal parts
 ====================================================== */
-    header {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 1000;
-      padding: 0 clamp(1.2rem, 4vw, 3rem);
-      height: 72px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      transition: background .4s var(--ease), box-shadow .4s, height .3s;
-      background: transparent
-    }
-
-    header.scrolled {
-      background: rgba(11, 22, 64, .97);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      box-shadow: 0 2px 24px rgba(0, 0, 0, .18);
-      height: 62px
-    }
-
-    .logo-container {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none
-    }
-
-    .logo-icon {
-      width: 38px;
-      height: 38px;
-      background: var(--gold);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Syne', sans-serif;
-      font-weight: 800;
-      font-size: 1.1rem;
-      color: var(--navy);
-      flex-shrink: 0;
-      transition: transform .3s var(--bounce)
-    }
-
-    .logo-container:hover .logo-icon {
-      transform: rotate(-8deg) scale(1.08)
-    }
-
-    .site-title {
-      font-family: 'Syne', sans-serif;
-      font-size: clamp(1.3rem, 2.5vw, 1.7rem);
-      font-weight: 800;
-      color: white;
-      letter-spacing: -.5px
-    }
-
-    .site-title span {
-      color: var(--gold)
-    }
-
-    .nav-wrapper {
-      display: flex;
-      align-items: center;
-      gap: 1.5rem
-    }
-
-    .navbar {
-      display: flex;
-      gap: .2rem;
-      list-style: none
-    }
-
-    .navbar a {
-      color: rgba(255, 255, 255, .82);
-      text-decoration: none;
-      font-size: .88rem;
-      font-weight: 500;
-      padding: .45rem .85rem;
-      border-radius: 6px;
-      letter-spacing: .2px;
-      transition: color .2s, background .2s;
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
       white-space: nowrap
     }
 
-    .navbar a:hover {
-      color: white;
-      background: rgba(255, 255, 255, .1)
+    /* category cards, price cards and suggestions are real buttons */
+    button.cat-card,
+    button.price-store-card,
+    button.ac-item {
+      font: inherit;
+      color: inherit;
+      text-align: left;
+      width: 100%
     }
 
-    .nav-cta {
-      background: var(--crimson) !important;
-      color: white !important;
-      padding: .5rem 1.1rem !important;
-      border-radius: 24px !important;
-      font-weight: 600 !important;
-      font-size: .85rem !important;
-      box-shadow: 0 2px 12px rgba(192, 32, 42, .3);
-      transition: background .2s, transform .2s var(--bounce), box-shadow .2s !important
-    }
-
-    .nav-cta:hover {
-      background: var(--crimson-light) !important;
-      transform: translateY(-2px) !important;
-      box-shadow: 0 4px 20px rgba(192, 32, 42, .45) !important
-    }
-
-    .menu-toggle {
-      z-index: 1000;
-      display: none;
-      background: none;
-      border: none;
-      cursor: pointer;
-      flex-direction: column;
-      gap: 5px;
-      padding: 4px
-    }
-
-    .menu-toggle span {
+    button.cat-card {
       display: block;
-      width: 24px;
-      height: 2px;
-      background: white;
-      border-radius: 2px;
-      transition: all .3s var(--ease)
+      border: 0;
+      padding: 0;
+      background: var(--navy-dk)
     }
 
-    .menu-toggle.open span:nth-child(1) {
-      transform: translateY(7px) rotate(45deg)
+    button.price-store-card {
+      text-align: center;
+      cursor: pointer
     }
 
-    .menu-toggle.open span:nth-child(2) {
-      opacity: 0;
-      transform: translateX(-8px)
+    button.ac-item {
+      border: 0;
+      background: transparent
     }
 
-    .menu-toggle.open span:nth-child(3) {
-      transform: translateY(-7px) rotate(-45deg)
+    button.cdot {
+      border: 0;
+      padding: 0
     }
 
-    @media(max-width:860px) {
-      .menu-toggle {
-      z-index: 1000;
-        display: flex
-      }
-
-      .nav-wrapper {
-        position: fixed;
-        top: 0;
-        right: 0;
-        bottom: 0;
-        width: min(320px, 85vw);
-        background: var(--navy);
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 5rem 2rem 2rem;
-        transform: translateX(100%);
-        transition: transform .4s var(--ease);
-        box-shadow: -8px 0 40px rgba(0, 0, 0, .3);
-        z-index: 999
-      }
-
-      .nav-wrapper.open {
-        transform: translateX(0)
-      }
-
-      .navbar {
-        flex-direction: column;
-        width: 100%;
-        gap: 0
-      }
-
-      .navbar a {
-        width: 100%;
-        font-size: 1rem;
-        padding: .75rem .5rem;
-        border-radius: 0;
-        border-bottom: 1px solid rgba(255, 255, 255, .06)
-      }
-
-      .nav-cta {
-        margin-top: 1rem;
-        text-align: center
-      }
-
-      .nav-overlay {
-        position: fixed;
-        inset: 0;
-        background: rgba(0, 0, 0, .5);
-        z-index: 998;
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity .3s
-      }
-
-      .nav-overlay.open {
-        opacity: 1;
-        pointer-events: all
-      }
-    }
-
-    /* ── VENDOR MODAL ── */
-    .v-modal-ov {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, .88);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      z-index: 5000;
-      align-items: center;
-      justify-content: center;
-      padding: 20px
-    }
-
-    .v-modal-ov.open {
-      display: flex
-    }
-
-    .v-modal-box {
-      background: white;
-      border-radius: 24px;
-      max-width: 600px;
-      width: 100%;
-      overflow: hidden;
-      box-shadow: 0 30px 80px rgba(0, 0, 0, .45);
-      position: relative;
-      animation: modal-pop .45s var(--bounce);
-      max-height: 90vh;
-      overflow-y: auto
-    }
-
-    @keyframes modal-pop {
-      from {
-        opacity: 0;
-        transform: scale(.92) translateY(20px)
-      }
-
-      to {
-        opacity: 1;
-        transform: scale(1) translateY(0)
-      }
-    }
-
-    .v-modal-head {
-      background: linear-gradient(135deg, var(--navy) 0%, var(--red) 100%);
-      padding: 32px 36px 28px;
-      color: white
-    }
-
-    .v-modal-head h3 {
-      font-family: var(--font-d);
-      font-size: 1.7rem;
-      font-weight: 800;
-      margin-bottom: 6px
-    }
-
-    .v-modal-head p {
-      font-size: .9rem;
-      opacity: .75
-    }
-
-    .v-modal-body {
-      padding: 28px 36px 32px
-    }
-
-    .v-close {
-      position: absolute;
-      top: 16px;
-      right: 16px;
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, .2);
-      border: none;
-      cursor: pointer;
-      color: white;
-      font-size: 16px;
+    .store-hours {
       display: flex;
       align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      color: var(--gray-600);
+      margin-bottom: 12px
+    }
+
+    .store-hours i {
+      color: var(--navy);
+      font-size: 10px
+    }
+
+    /* side arrows of the new-arrivals strip */
+    .car-arrow.side {
+      position: absolute;
+      top: 74px; /* middle of the 140px product photo */
+      transform: translateY(-50%);
+      z-index: 2
+    }
+
+    .car-arrow.side.prev {
+      left: -20px
+    }
+
+    .car-arrow.side.next {
+      right: -20px
+    }
+
+    .deal-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px
+    }
+
+    .deal-actions .btn-deal {
+      flex: 1
+    }
+
+    .btn-deal.red,
+    .btn-submit.red {
+      background: var(--red)
+    }
+
+    .btn-deal.red:hover,
+    .btn-submit.red:hover {
+      background: var(--navy)
+    }
+
+    /* popular stores: filter chips, status line, empty state */
+    .pop-chips {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
       justify-content: center;
-      transition: background .2s
+      margin-bottom: 18px
     }
 
-    .v-close:hover {
-      background: rgba(255, 255, 255, .35)
+    .pop-chip {
+      min-height: 40px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1.5px solid var(--gray-200);
+      background: var(--gray-100);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 700;
+      transition: background .2s, color .2s, border-color .2s
     }
 
-    .v-fg {
-      margin-bottom: 14px
+    .pop-chip:hover {
+      border-color: var(--navy)
     }
 
-    .v-fg label {
-      display: block;
+    .pop-chip.on {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #fff
+    }
+
+    .pop-status {
+      min-height: 22px;
+      margin-bottom: 18px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--gray-600)
+    }
+
+    .pop-empty {
+      grid-column: 1 / -1;
+      padding: 40px 16px;
+      border-radius: var(--radius-lg);
+      background: var(--gray-100);
+      text-align: center;
+      font-size: 14px;
+      color: var(--gray-600)
+    }
+
+    .pop-cat {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+      color: var(--red)
+    }
+
+    .link-btn {
+      background: none;
+      border: 0;
+      padding: 0;
+      font-size: inherit;
+      font-weight: 700;
+      color: var(--red);
+      text-decoration: underline;
+      cursor: pointer
+    }
+
+    /* new arrivals: like + order */
+    .new-actions {
+      display: flex;
+      gap: 6px;
+      margin-top: 8px
+    }
+
+    .new-like,
+    .new-order {
+      flex: 1;
+      min-height: 32px;
+      padding: 6px 4px;
+      border-radius: 6px;
       font-size: 11px;
       font-weight: 700;
-      text-transform: uppercase;
-      color: var(--gray-600);
-      letter-spacing: 1px;
-      margin-bottom: 6px
+      white-space: nowrap;
+      transition: background .2s, color .2s, border-color .2s
     }
 
-    .v-fg input,
-    .v-fg select,
-    .v-fg textarea {
-      width: 100%;
-      padding: 12px 14px;
-      border: 1.5px solid var(--gray-300);
+    .new-like {
+      background: #fff;
+      border: 1.5px solid var(--gray-200);
+      color: var(--text)
+    }
+
+    .new-like.active {
+      border-color: var(--red);
+      color: var(--red)
+    }
+
+    .new-order {
+      background: var(--navy);
+      border: 1.5px solid var(--navy);
+      color: #fff
+    }
+
+    .new-order:hover {
+      background: var(--red);
+      border-color: var(--red)
+    }
+
+    /* list rows used inside the modal (deals, new arrivals, directory, shop) */
+    .vendor-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px
+    }
+
+    .vendor-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px;
+      border: 1px solid var(--gray-200);
+      border-radius: 12px;
+      background: #fff
+    }
+
+    .vendor-item>img {
+      width: 56px;
+      height: 56px;
       border-radius: 10px;
-      font-family: var(--font-b);
+      flex-shrink: 0
+    }
+
+    .vendor-info {
+      flex: 1;
+      min-width: 0
+    }
+
+    .vendor-cat {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+      color: var(--navy)
+    }
+
+    .vendor-name {
       font-size: 14px;
-      outline: none;
-      transition: border .25s, box-shadow .25s;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text);
+      overflow-wrap: anywhere
+    }
+
+    .vendor-meta {
+      margin-top: 2px;
+      font-size: 12px;
+      color: var(--gray-600)
+    }
+
+    .vendor-meta b {
+      color: var(--red);
+      font-weight: 800
+    }
+
+    .vendor-item .btn-visit {
+      flex-shrink: 0;
+      white-space: nowrap
+    }
+
+    /* modal: forms */
+    .modal-header {
+      padding-right: 64px
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 12px
+    }
+
+    .form-control {
       background: #fff;
       color: var(--text)
     }
 
-    .v-fg input:focus,
-    .v-fg select:focus,
-    .v-fg textarea:focus {
-      border-color: var(--red);
-      box-shadow: 0 0 0 3px rgba(178, 31, 31, .1)
-    }
-
-    .v-fg textarea {
-      min-height: 80px;
+    textarea.form-control {
+      min-height: 64px;
       resize: vertical
     }
 
-    .v-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px
+    .btn-submit i {
+      margin-right: 8px
     }
 
-    .v-btn-submit {
-      width: 100%;
-      padding: 15px;
-      background: var(--red);
-      color: white;
-      border-radius: 50px;
-      font-family: var(--font-d);
-      font-weight: 700;
-      font-size: 1rem;
-      border: none;
-      cursor: pointer;
-      margin-top: 8px;
-      transition: background .2s, transform .2s var(--bounce), box-shadow .2s;
-      box-shadow: 0 6px 20px rgba(178, 31, 31, .35)
+    .btn-submit[disabled] {
+      opacity: .6;
+      cursor: not-allowed;
+      transform: none;
+      box-shadow: none
     }
 
-    .v-btn-submit:hover {
-      background: var(--red-lt);
-      transform: translateY(-3px);
-      box-shadow: 0 10px 28px rgba(178, 31, 31, .4)
+    .form-error {
+      margin: 4px 0 6px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: #fdecee;
+      color: #8f1620;
+      font-size: 13px;
+      font-weight: 600
     }
 
-    .v-success {
-      display: none;
+    .form-note {
+      margin-top: 10px;
       text-align: center;
-      padding: 20px 0 10px
-    }
-
-    .v-success .vs-icon {
-      font-size: 52px;
-      margin-bottom: 12px
-    }
-
-    .v-success h4 {
-      font-family: var(--font-d);
-      font-size: 1.3rem;
-      color: var(--navy);
-      margin-bottom: 8px
-    }
-
-    .v-success p {
-      font-size: .88rem;
+      font-size: 12px;
       color: var(--gray-600)
     }
 
-    .v-status {
-      font-size: 12px;
-      padding: 8px 14px;
+    /* modal: deal details, previews, shop view, cart */
+    .m-hero {
+      position: relative;
+      margin-bottom: 16px;
+      border-radius: 14px;
+      overflow: hidden
+    }
+
+    .m-hero img {
+      width: 100%;
+      height: 200px
+    }
+
+    .m-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      padding: 6px 14px;
       border-radius: 20px;
-      font-weight: 600;
-      margin-top: 8px;
-      display: none
+      background: var(--red);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 800
     }
 
-    .v-status.error {
-      background: #fef2f2;
-      color: var(--red);
-      border: 1px solid #fca5a5;
-      display: block
+    .m-title {
+      margin-bottom: 8px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text)
     }
 
-    .v-status.loading {
-      background: #eff6ff;
-      color: #2563eb;
-      border: 1px solid #93c5fd;
-      display: block
+    .m-price-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--gray-100)
+    }
+
+    .m-new {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--red)
+    }
+
+    .m-old {
+      margin-left: 6px;
+      font-size: 13px;
+      color: var(--gray-600);
+      text-decoration: line-through
+    }
+
+    .m-pill {
+      padding: 5px 12px;
+      border-radius: 20px;
+      background: var(--navy);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700
+    }
+
+    .m-pill.light {
+      background: var(--gray-100);
+      color: var(--text);
+      white-space: nowrap
+    }
+
+    .m-stats {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 8px
+    }
+
+    .m-stat {
+      flex: 1;
+      min-width: 0;
+      padding: 10px 6px;
+      border-radius: 8px;
+      background: var(--gray-100);
+      text-align: center
+    }
+
+    .m-stat small {
+      display: block;
+      margin-bottom: 2px;
+      font-size: 11px;
+      color: var(--gray-600)
+    }
+
+    .m-stat b {
+      font-size: 13px;
+      font-weight: 800;
+      overflow-wrap: anywhere
+    }
+
+    .m-preview {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--gray-100)
+    }
+
+    .m-preview img {
+      width: 50px;
+      height: 50px;
+      border-radius: 8px;
+      flex-shrink: 0
+    }
+
+    .m-preview-txt {
+      flex: 1;
+      min-width: 0
+    }
+
+    .m-preview-name {
+      font-size: 13px;
+      font-weight: 700
+    }
+
+    .m-preview-price {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--red)
+    }
+
+    .m-preview-price span {
+      font-weight: 400;
+      color: var(--gray-600);
+      text-decoration: line-through
+    }
+
+    .m-preview-off {
+      flex-shrink: 0;
+      padding: 4px 10px;
+      border-radius: 12px;
+      background: var(--red);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700
+    }
+
+    .m-success {
+      padding: 20px 0;
+      text-align: center
+    }
+
+    .m-success-ico {
+      margin-bottom: 12px;
+      font-size: 54px;
+      line-height: 1;
+      color: var(--green)
+    }
+
+    .m-success h4 {
+      margin-bottom: 8px;
+      font-family: var(--font-d);
+      font-size: 1.5rem;
+      color: var(--navy)
+    }
+
+    .m-success p {
+      margin-bottom: 18px;
+      font-size: 14px;
+      color: var(--gray-600)
+    }
+
+    .m-success .btn-submit {
+      max-width: 240px;
+      margin: 0 auto
+    }
+
+    .m-empty {
+      padding: 6px 0;
+      text-align: center;
+      font-size: 12px;
+      color: var(--gray-600)
+    }
+
+    .m-back {
+      display: block;
+      margin: 14px auto 0;
+      font-size: 13px
+    }
+
+    .shop-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 12px;
+      color: var(--gray-600)
+    }
+
+    .shop-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px
+    }
+
+    .shop-tile {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--gray-200);
+      border-radius: 12px;
+      overflow: hidden
+    }
+
+    .shop-tile-img {
+      position: relative
+    }
+
+    .shop-tile-img img {
+      width: 100%;
+      height: 110px
+    }
+
+    .tile-tag {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      padding: 2px 8px;
+      border-radius: 10px;
+      background: var(--green);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800
+    }
+
+    .tile-tag.red {
+      background: var(--red)
+    }
+
+    .shop-tile-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 10px
+    }
+
+    .shop-tile-name {
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.35
+    }
+
+    .shop-tile-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px
+    }
+
+    .shop-tile-foot span {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--red)
+    }
+
+    .shop-tile-foot button {
+      min-height: 30px;
+      padding: 4px 10px;
+      border: 0;
+      border-radius: 6px;
+      background: var(--navy);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700
+    }
+
+    .shop-banner {
+      position: relative;
+      margin-bottom: 14px;
+      border-radius: 14px;
+      overflow: hidden
+    }
+
+    .shop-banner img {
+      width: 100%;
+      height: 140px
+    }
+
+    .shop-banner-info {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 28px 16px 12px;
+      background: linear-gradient(transparent, rgba(0, 0, 0, .8));
+      color: #fff
+    }
+
+    .shop-banner-info h4 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #fff
+    }
+
+    .shop-banner-info span {
+      font-size: 11px;
+      font-weight: 600
+    }
+
+    .shop-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding-bottom: 4px;
+      overflow-x: auto
+    }
+
+    .shop-tab {
+      flex-shrink: 0;
+      padding: 7px 14px;
+      border: 0;
+      border-radius: 20px;
+      background: var(--gray-200);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 700
+    }
+
+    .shop-tab.on {
+      background: var(--navy);
+      color: #fff
+    }
+
+    .shop-list {
+      margin-bottom: 18px
+    }
+
+    .cart-h {
+      margin-bottom: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--gray-200);
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--navy)
+    }
+
+    .cart-box {
+      margin-bottom: 16px;
+      padding: 12px;
+      border-radius: 10px;
+      background: var(--gray-100)
+    }
+
+    .cart-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 0;
+      border-bottom: 1px solid var(--gray-200);
+      font-size: 12px
+    }
+
+    .cart-row span {
+      flex: 1;
+      min-width: 0
+    }
+
+    .cart-row b {
+      white-space: nowrap
+    }
+
+    .cart-row button {
+      width: 32px;
+      height: 32px;
+      border: 0;
+      background: none;
+      color: var(--red)
+    }
+
+    .cart-row.total {
+      border-bottom: 0;
+      padding-top: 10px;
+      font-size: 14px;
+      font-weight: 800
+    }
+
+    .cart-row.total b {
+      color: var(--red)
+    }
+
+    @media(max-width:600px) {
+      .hero {
+        padding-bottom: 56px
+      }
+
+      .hdiv {
+        display: none
+      }
+
+      .hero-stats {
+        gap: 14px 24px
+      }
+
+      .hs-cat select {
+        flex: 1;
+        min-width: 0
+      }
+
+      .price-btn {
+        padding: 11px 20px;
+        font-size: 14px
+      }
+
+      .car-arrow.side.prev {
+        left: 2px
+      }
+
+      .car-arrow.side.next {
+        right: 2px
+      }
+
+      .modal-overlay {
+        padding: 10px
+      }
+
+      .modal-header {
+        padding: 22px 60px 16px 20px
+      }
+
+      .modal-body {
+        padding: 20px 16px
+      }
+    }
+
+    @media(max-width:480px) {
+      .form-row {
+        grid-template-columns: 1fr
+      }
+
+      .vendor-item {
+        gap: 10px;
+        padding: 8px
+      }
+
+      .vendor-item .btn-visit {
+        padding: 7px 10px
+      }
     }
   </style>
+  <meta name="theme-color" content="#0b1640">
+  <link rel="stylesheet" href="css/dz-core.css">
 </head>
 
 <body>
 
-  <div class="nav-overlay" id="navOverlay"></div>
-
-  <!-- HEADER -->
-  <header id="mainHeader">
-    <a href="index.html" class="logo-container">
-      <div class="logo-icon">DZ</div>
-      <span class="site-title">Dili<span>-Zone</span></span>
+  <!-- dz:header -->
+  <a class="dz-skip" href="#dz-main">Skip to content</a>
+  <div class="dz-nav-overlay" id="dzOverlay"></div>
+  <header class="dz-header" id="dzHeader">
+    <a href="index.html" class="dz-logo" aria-label="Dili-Zone home">
+      <span class="dz-logo-mark" aria-hidden="true">DZ</span>
+      <span class="dz-logo-text">Dili<span>-Zone</span></span>
     </a>
-    <div class="nav-wrapper" id="navWrapper">
-      <nav class="navbar">
+    <div class="dz-nav-wrap" id="dzNav">
+      <nav class="dz-nav" aria-label="Main">
         <a href="index.html">Home</a>
         <a href="Restaurants.html">Restaurants</a>
         <a href="Accomodation.html">Hotels</a>
         <a href="supermarkets.html">Supermarkets</a>
         <a href="Services.html">Services</a>
         <a href="industries.html">Industries</a>
-        <a href="Shops.html" class="active">Shops</a>
-        <a href="#" class="nav-cta" onclick="openVendorModal();return false;">Become a Vendor</a>
+        <a href="Shops.html">Shops</a>
+        <a href="#vendor" class="dz-cta" data-dz-vendor>Become a Vendor</a>
       </nav>
     </div>
-    <button class="menu-toggle" id="menuToggle"
-      aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <button type="button" class="dz-burger" id="dzBurger" aria-label="Menu" aria-expanded="false" aria-controls="dzNav"><span></span><span></span><span></span></button>
   </header>
+  <span id="dz-main"></span>
+  <!-- /dz:header -->
 
 
   <!-- ════════════════════════════ HERO ════════════════════════════ -->
@@ -3035,42 +2790,34 @@
     <div class="hero-bg"></div>
     <div class="hero-content">
       <div class="hero-badge">
-        <i class="fas fa-store"></i> 340+ Local Shops Listed
+        <i class="fas fa-store" aria-hidden="true"></i> Local shops across Kigali
       </div>
       <h1>Shop <span>Local</span> on Dili-Zone</h1>
-      <p>Discover the best local stores, boutiques, and markets</p>
+      <p>Discover local stores, boutiques and markets in Kigali</p>
       <div class="search-wrap">
-        <div class="hero-search">
+        <div class="hero-search" role="search">
           <div class="hs-cat">
-            <i class="fas fa-th-large"></i>
-            <select id="catSel">
-              <option>All Categories</option>
-              <option>Fashion & Clothing</option>
-              <option>Electronics</option>
-              <option>Home & Decor</option>
-              <option>Beauty & Cosmetics</option>
-              <option>Grocery</option>
-              <option>Books</option>
-              <option>Sports</option>
-              <option>Jewelry</option>
+            <i class="fas fa-th-large" aria-hidden="true"></i>
+            <select id="catSel" aria-label="Shop category">
+              <option value="all">All Categories</option>
             </select>
           </div>
           <div class="hs-input">
-            <i class="fas fa-search"></i>
-            <input type="text" placeholder="Search for products, brands, or stores..." id="heroSrc" autocomplete="off">
+            <i class="fas fa-search" aria-hidden="true"></i>
+            <input type="search" placeholder="Search for products or stores..." id="heroSrc" autocomplete="off"
+              aria-label="Search for products or stores">
           </div>
-          <button class="hs-btn" onclick="doSearch()">Search</button>
+          <button type="button" class="hs-btn" onclick="doSearch()">Search</button>
         </div>
         <div class="autocomplete" id="acDrop"></div>
       </div>
+      <!-- numbers are filled in from the listings on this page -->
       <div class="hero-stats">
-        <div class="hs"><strong>340+</strong><span>Shops</span></div>
+        <div class="hs"><strong id="statShops">9</strong><span>Shops listed</span></div>
         <div class="hdiv"></div>
-        <div class="hs"><strong>2.8K+</strong><span>Products</span></div>
+        <div class="hs"><strong id="statCats">9</strong><span>Categories</span></div>
         <div class="hdiv"></div>
-        <div class="hs"><strong>Rwf 50,000+</strong><span>Free Delivery</span></div>
-        <div class="hdiv"></div>
-        <div class="hs"><strong>4.7★</strong><span>Avg Rating</span></div>
+        <div class="hs"><strong id="statDeals">6</strong><span>Deals today</span></div>
       </div>
     </div>
   </section>
@@ -3081,7 +2828,7 @@
       <div class="sec-hd fu">
         <div class="sec-lbl">Explore</div>
         <h2 class="sec-ttl">Browse by <span>Category</span></h2>
-        <p class="sec-sub">From fashion to hardware, find every type of shop in Dili</p>
+        <p class="sec-sub">From fashion to electronics, find local shops across Kigali</p>
       </div>
       <div class="cat-gallery fu" id="catGallery"></div>
     </div>
@@ -3093,16 +2840,18 @@
       <div class="sec-hd fu">
         <div class="sec-lbl">Spotlight</div>
         <h2 class="sec-ttl">Featured <span>Stores</span></h2>
-        <p class="sec-sub">Hand-picked top-rated stores serving Dili with quality products</p>
+        <p class="sec-sub">A selection of local stores serving Kigali</p>
       </div>
       <div style="position:relative" class="fu">
         <div class="carousel-outer">
           <div class="carousel-track" id="carTrack"></div>
         </div>
         <div class="car-nav">
-          <button class="car-arrow" id="carPrev"><i class="fas fa-chevron-left"></i></button>
+          <button type="button" class="car-arrow" id="carPrev" aria-label="Previous featured stores"><i
+              class="fas fa-chevron-left" aria-hidden="true"></i></button>
           <div class="car-dots" id="carDots"></div>
-          <button class="car-arrow" id="carNext"><i class="fas fa-chevron-right"></i></button>
+          <button type="button" class="car-arrow" id="carNext" aria-label="Next featured stores"><i
+              class="fas fa-chevron-right" aria-hidden="true"></i></button>
         </div>
       </div>
     </div>
@@ -3114,9 +2863,9 @@
       <div class="deals-hdr fu">
         <h2 style="font-family:var(--font-d);font-size:1.8rem;font-weight:800;color:var(--text)">🔥 Today's Best Deals
         </h2>
-        <button class="view-all" onclick="openAllDealsModal()"
+        <button type="button" class="view-all" onclick="openAllDealsModal()"
           style="background:transparent;border:none;cursor:pointer;font-size:14px;font-weight:700">View all deals <i
-            class="fas fa-arrow-right"></i></button>
+            class="fas fa-arrow-right" aria-hidden="true"></i></button>
       </div>
       <div class="deals-grid" id="dealsGrid"></div>
     </div>
@@ -3131,10 +2880,10 @@
         <p class="sec-sub lt">Find exactly what fits your budget</p>
       </div>
       <div class="price-btns fu" id="priceBtns">
-        <button class="price-btn on" data-range="budget"> Budget</button>
-        <button class="price-btn" data-range="mid"> Mid-Range</button>
-        <button class="price-btn" data-range="premium"> Premium</button>
-        <button class="price-btn" data-range="luxury"> Luxury</button>
+        <button type="button" class="price-btn on" data-range="budget" aria-pressed="true">Budget</button>
+        <button type="button" class="price-btn" data-range="mid" aria-pressed="false">Mid-Range</button>
+        <button type="button" class="price-btn" data-range="premium" aria-pressed="false">Premium</button>
+        <button type="button" class="price-btn" data-range="luxury" aria-pressed="false">Luxury</button>
       </div>
       <div class="price-results fu" id="priceResults"></div>
     </div>
@@ -3145,29 +2894,15 @@
     <div class="con">
       <div class="sec-hd fu">
         <div class="sec-lbl">Popular</div>
-        <h2 class="sec-ttl">Top Stores in <span>Dili-Zone</span></h2>
-        <p class="sec-sub">Trusted by thousands of local shoppers</p>
+        <h2 class="sec-ttl">Stores on <span>Dili-Zone</span></h2>
+        <p class="sec-sub">Local shops in Kigali you can order from directly</p>
       </div>
-      <!-- Filter chips -->
-      <div class="fu" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:32px"
-        id="popFilters">
-        <button class="price-btn on" style="padding:9px 20px;font-size:13px" data-pf="all">All</button>
-        <button class="price-btn"
-          style="padding:9px 20px;font-size:13px;background:rgba(26,42,108,0.06);border-color:var(--gray-200);color:var(--text)"
-          data-pf="fashion">Fashion</button>
-        <button class="price-btn"
-          style="padding:9px 20px;font-size:13px;background:rgba(26,42,108,0.06);border-color:var(--gray-200);color:var(--text)"
-          data-pf="electronics">Electronics</button>
-        <button class="price-btn"
-          style="padding:9px 20px;font-size:13px;background:rgba(26,42,108,0.06);border-color:var(--gray-200);color:var(--text)"
-          data-pf="beauty">Beauty</button>
-        <button class="price-btn"
-          style="padding:9px 20px;font-size:13px;background:rgba(26,42,108,0.06);border-color:var(--gray-200);color:var(--text)"
-          data-pf="food">Food</button>
-      </div>
+      <!-- Filter chips (built from the categories that have shops) -->
+      <div class="pop-chips fu" id="popFilters" role="group" aria-label="Filter stores by category"></div>
+      <div class="pop-status" id="popStatus" aria-live="polite"></div>
       <div class="pop-grid" id="popGrid"></div>
-      <div class="load-wrap fu"><button class="btn-load" id="loadMoreBtn"><i class="fas fa-plus"
-            style="margin-right:8px"></i>Load More Stores</button></div>
+      <div class="load-wrap fu"><button type="button" class="btn-load" id="loadMoreBtn"><i class="fas fa-plus"
+            style="margin-right:8px" aria-hidden="true"></i>Load More Stores</button></div>
     </div>
   </section>
 
@@ -3177,7 +2912,7 @@
       <div class="sec-hd fu">
         <div class="sec-lbl">Loved</div>
         <h2 class="sec-ttl">Customer <span>Favorites</span></h2>
-        <p class="sec-sub">Products people on Dili-Zone are buying again and again</p>
+        <p class="sec-sub">Popular picks from local shops — tap the heart to save one for later</p>
       </div>
       <div class="fav-grid" id="favGrid"></div>
     </div>
@@ -3192,21 +2927,22 @@
     </div>
     <div class="lb-content fu">
       <div class="lb-counter">
-        <i class="fas fa-circle" style="font-size:8px"></i>
-        <span id="purchaseCount">2,500+</span> local purchases this month
+        <i class="fas fa-circle" style="font-size:8px" aria-hidden="true"></i>
+        Proudly local · Kigali, Rwanda
       </div>
       <h2 class="lb-h">Support Local Businesses on Dili-Zone</h2>
       <p class="lb-p">Every purchase you make helps our community thrive. Shop local, support Rwandan entrepreneurs.</p>
       <div class="lb-actions">
-        <button class="btn-lb-p" onclick="openShopDirectory()"><i class="fas fa-store"
-            style="margin-right:8px"></i>Explore Local Shops</button>
-        <button class="btn-lb-s"><i class="fas fa-info-circle" style="margin-right:8px"></i>Learn More</button>
+        <button type="button" class="btn-lb-p" onclick="openShopDirectory()"><i class="fas fa-store"
+            style="margin-right:8px" aria-hidden="true"></i>Explore Local Shops</button>
+        <a class="btn-lb-s" href="index.html#how"><i class="fas fa-info-circle" style="margin-right:8px"
+            aria-hidden="true"></i>How It Works</a>
       </div>
       <div class="lb-trust">
-        <div class="lb-t"><i class="fas fa-check-circle"></i>Local businesses</div>
-        <div class="lb-t"><i class="fas fa-check-circle"></i>Verified stores</div>
-        <div class="lb-t"><i class="fas fa-check-circle"></i>Secure checkout</div>
-        <div class="lb-t"><i class="fas fa-check-circle"></i>Same-day delivery</div>
+        <div class="lb-t"><i class="fas fa-check-circle" aria-hidden="true"></i>Local businesses</div>
+        <div class="lb-t"><i class="fas fa-check-circle" aria-hidden="true"></i>Order by phone or WhatsApp</div>
+        <div class="lb-t"><i class="fas fa-check-circle" aria-hidden="true"></i>Pay the shop directly</div>
+        <div class="lb-t"><i class="fas fa-check-circle" aria-hidden="true"></i>Pickup or shop delivery</div>
       </div>
     </div>
   </section>
@@ -3221,18 +2957,18 @@
           <div class="sec-lbl" style="justify-content:flex-start">New Arrivals</div>
           <h2 class="sec-ttl" style="text-align:left;margin-bottom:0">Just <span>Arrived</span> on Dili-Zone</h2>
         </div>
-        <button class="view-all" onclick="openNewArrivals()"
+        <button type="button" class="view-all" onclick="openNewArrivals()"
           style="background:transparent;border:none;cursor:pointer;font-size:14px;font-weight:700">View all <i
-            class="fas fa-arrow-right"></i></button>
+            class="fas fa-arrow-right" aria-hidden="true"></i></button>
       </div>
       <div style="position:relative" class="fu">
-        <div class="new-scroll" style="overflow:hidden">
-          <div class="new-track" id="newTrack" style="transition:transform 0.5s ease"></div>
+        <div class="new-scroll">
+          <div class="new-track" id="newTrack"></div>
         </div>
-        <button class="car-arrow" style="top:50%;left:-20px;transform:translateY(-50%)" id="newPrev"><i
-            class="fas fa-chevron-left"></i></button>
-        <button class="car-arrow" style="top:50%;right:-20px;transform:translateY(-50%)" id="newNext"><i
-            class="fas fa-chevron-right"></i></button>
+        <button type="button" class="car-arrow side prev" id="newPrev" aria-label="Previous new arrivals"><i
+            class="fas fa-chevron-left" aria-hidden="true"></i></button>
+        <button type="button" class="car-arrow side next" id="newNext" aria-label="Next new arrivals"><i
+            class="fas fa-chevron-right" aria-hidden="true"></i></button>
       </div>
     </div>
   </section>
@@ -3242,112 +2978,91 @@
     <div class="con">
       <div class="sec-hd fu">
         <div class="sec-lbl">Why Dili-Zone</div>
-        <h2 class="sec-ttl">Your Trusted <span>Shopping Guide</span></h2>
-        <p class="sec-sub">Everything you need to shop with confidence in Dili</p>
+        <h2 class="sec-ttl">Your Local <span>Shopping Guide</span></h2>
+        <p class="sec-sub">How shopping through Dili-Zone works in Kigali</p>
       </div>
       <div class="guide-grid">
         <div class="guide-card fu d1">
-          <div class="guide-ico a"><i class="fas fa-tags"></i></div>
-          <div class="guide-h">Price Match Guarantee</div>
-          <p class="guide-p">Found a lower price elsewhere? We'll match it. Our verified store network ensures you
-            always get the best deal in Dili.</p>
+          <div class="guide-ico a"><i class="fas fa-tags" aria-hidden="true"></i></div>
+          <h3 class="guide-h">Deals in One Place</h3>
+          <p class="guide-p">Compare current promotions from Kigali shops side by side before you buy, with prices
+            shown in RWF.</p>
         </div>
         <div class="guide-card fu d2">
-          <div class="guide-ico b"><i class="fas fa-shield-alt"></i></div>
-          <div class="guide-h">Secure Payments</div>
-          <p class="guide-p">All transactions on Dili-Zone are encrypted and protected. Shop with confidence knowing
-            your payment info is always safe.</p>
+          <div class="guide-ico b"><i class="fas fa-handshake" aria-hidden="true"></i></div>
+          <h3 class="guide-h">Pay the Shop Directly</h3>
+          <p class="guide-p">Dili-Zone never takes payment online. You pay the shop itself — cash, Mobile Money or
+            bank transfer — once it has confirmed your order.</p>
         </div>
         <div class="guide-card fu d3">
-          <div class="guide-ico c"><i class="fas fa-motorcycle"></i></div>
-          <div class="guide-h">Local Delivery Available</div>
-          <p class="guide-p">Fast delivery across Dili from local stores. Same-day delivery available for orders placed
-            before 2pm from select stores.</p>
+          <div class="guide-ico c"><i class="fas fa-motorcycle" aria-hidden="true"></i></div>
+          <h3 class="guide-h">Pickup or Shop Delivery</h3>
+          <p class="guide-p">Collect your order in store, or ask the shop whether it can deliver to you. Delivery is
+            arranged and priced by each shop.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ════════════════════════════ FOOTER ════════════════════════════ -->
-  <footer>
-    <div class="ft-inner">
-      <div class="ft-grid">
-        <div>
-          <div class="ft-logo">
-            <div class="logo-mark">D</div>
-            <div class="logo-text">
-              <div class="main">Dili-Zone</div>
-              <div class="sub">Your City Guide</div>
-            </div>
-          </div>
-          <p class="ft-desc">Dili's premier business and shopping directory. Connecting locals with the best stores and
-            services since 2025.</p>
-          <div class="soc-links">
-            <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
-            <a href="#" class="soc-btn"><i class="fab fa-twitter"></i></a>
-            <a href="#" class="soc-btn"><i class="fab fa-whatsapp"></i></a>
-          </div>
-        </div>
-        <div class="ft-col">
-          <h4>Shop Categories</h4>
-          <ul>
-            <li><a href="#">Fashion & Clothing</a></li>
-            <li><a href="#">Electronics</a></li>
-            <li><a href="#">Home & Decor</a></li>
-            <li><a href="#">Beauty & Cosmetics</a></li>
-            <li><a href="#">Groceries</a></li>
-            <li><a href="#">Jewelry</a></li>
-            <li><a href="#">Sports</a></li>
-          </ul>
-        </div>
-        <div class="ft-col">
-          <h4>Quick Links</h4>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="Restaurants.html">Restaurants</a></li>
-            <li><a href="Accomodation.html">Hotels</a></li>
-            <li><a href="Services.html">Services</a></li>
-            <li><a href="industries.html">Industries</a></li>
-            <li><a href="#" onclick="openVendorModal();return false;">List Your Store</a></li>
-            <li><a href="about.html">About Dili-Zone</a></li>
-          </ul>
-        </div>
-        <div class="ft-col">
-          <h4>Contact Us</h4>
-          <div class="ft-contact"><i class="fas fa-map-marker-alt"></i><span>Kigali-Gasabo-Rwanda</span></div>
-          <div class="ft-contact"><i class="fas fa-phone"></i><span>+250780491405</span></div>
-          <div class="ft-contact"><i class="fas fa-envelope"></i><span>info@dilizone.com</span></div>
-          <div class="ft-contact"><i class="fas fa-clock"></i><span>Mon–Fri: 8am–6pm</span></div>
-          <div style="margin-top:16px">
-            <h4 style="margin-bottom:10px">Newsletter</h4>
-            <div style="display:flex;border:1px solid rgba(255,255,255,0.15);border-radius:8px;overflow:hidden">
-              <input type="email" placeholder="Your email"
-                style="flex:1;background:transparent;border:none;outline:none;padding:10px 12px;font-family:var(--font-b);font-size:12px;color:white">
-              <button
-                style="background:var(--red);border:none;padding:0 14px;color:white;font-size:12px;font-weight:700;cursor:pointer">Go</button>
-            </div>
-          </div>
-        </div>
+  <!-- dz:footer -->
+  <footer class="dz-footer">
+    <div class="dz-footer-grid">
+      <div class="dz-footer-brand">
+        <a href="index.html" class="dz-logo" aria-label="Dili-Zone home">
+          <span class="dz-logo-mark" aria-hidden="true">DZ</span>
+          <span class="dz-logo-text">Dili<span>-Zone</span></span>
+        </a>
+        <p class="dz-footer-about">One place to find the best deals and promotions from businesses across Kigali, Rwanda.</p>
+        <a class="dz-wa" href="https://wa.me/250787011730" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp</a>
       </div>
-      <div class="ft-bot">
-        <p>© <span id="yr"></span> Dili-Zone. All rights reserved. Made with ❤️ by Wilfix.</p>
-        <div style="display:flex;gap:18px">
-          <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Sitemap</a>
+      <nav aria-label="Explore">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="Restaurants.html">Restaurants &amp; Bars</a></li>
+          <li><a href="Accomodation.html">Hotels &amp; Stays</a></li>
+          <li><a href="supermarkets.html">Supermarkets</a></li>
+          <li><a href="Services.html">Services</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="Shops.html">Shops</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Company">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="index.html#why">About Dili-Zone</a></li>
+          <li><a href="index.html#how">How it works</a></li>
+          <li><a href="#vendor" data-dz-vendor>Become a Vendor</a></li>
+          <li><a href="https://wa.me/250787011730" target="_blank" rel="noopener">Advertise with us</a></li>
+        </ul>
+      </nav>
+      <div class="dz-footer-contact">
+        <h2>Contact</h2>
+        <div class="dz-contact">
+          <a href="tel:+250787011730"><i class="fas fa-phone" aria-hidden="true"></i><span>+250 787 011 730</span></a>
+          <a href="mailto:dilizone@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i><span>dilizone@gmail.com</span></a>
+          <div><i class="fas fa-location-dot" aria-hidden="true"></i><span>Kigali, Rwanda</span></div>
+          <div><i class="fas fa-clock" aria-hidden="true"></i><span>Mon–Sat, 8am – 6pm</span></div>
         </div>
       </div>
     </div>
+    <div class="dz-footer-bottom">
+      <p>© <span data-dz-year>2026</span> Dili-Zone. All rights reserved.</p>
+      <p>Made in Kigali, Rwanda</p>
+    </div>
   </footer>
+  <!-- /dz:footer -->
 
   <!-- Floating Buttons -->
   <button id="btt" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
 
-  <div class="modal-overlay" id="commonModal" onclick="closeModal(event)">
-    <div class="modal-content" onclick="event.stopPropagation()">
-      <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+  <div class="modal-overlay" id="commonModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button type="button" class="modal-close" data-act="close-modal" aria-label="Close"><i class="fas fa-times"
+          aria-hidden="true"></i></button>
       <div class="modal-header">
-        <h3 class="modal-title" id="modalTitle">Modal Title</h3>
-        <p class="modal-desc" id="modalDesc">Modal Description</p>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
       </div>
       <div class="modal-body" id="modalBody">
         <!-- Dynamic Content -->
@@ -3358,137 +3073,138 @@
 
   <!-- ════════════════════════════ JS ════════════════════════════ -->
   <script>
-    /* ── DATA ─────────────────────────────────────── */
+    /* ── HELPERS ──────────────────────────── */
+    const $ = id => document.getElementById(id);
+    const esc = t => (window.DZ && DZ.esc) ? DZ.esc(t)
+      : String(t == null ? '' : t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const toast = (msg, isError) => { if (window.DZ && DZ.toast) DZ.toast(msg, isError); };
+    const money = n => 'RWF ' + Number(n).toLocaleString('en-US');
+    const IMG = (id, w) => `https://images.unsplash.com/photo-${id}?w=${w}&q=80`;
+
+    /* ── DATA (demo listings — one source for every section) ── */
     const CATEGORIES = [
-      { img: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&q=80', name: 'Fashion & Clothing', count: 68, wide: false },
-      { img: 'https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=600&q=80', name: 'Electronics', count: 34, wide: false },
-      { img: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80', name: 'Home & Decor', count: 41, wide: true },
-      { img: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=80', name: 'Beauty & Cosmetics', count: 52, wide: false },
-      { img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&q=80', name: 'Grocery Stores', count: 27, wide: false },
-      { img: 'https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&q=80', name: 'Bookstores', count: 15, wide: false },
-      { img: 'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600&q=80', name: 'Sports & Outdoors', count: 22, wide: false },
-      { img: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&q=80', name: 'Jewelry', count: 18, wide: false },
-      { img: 'https://images.unsplash.com/photo-1555212697-194d092e3b8f?w=800&q=80', name: 'Kids & Baby', count: 30, wide: true },
-      { img: 'https://images.unsplash.com/photo-1512909006721-3d6018887383?w=600&q=80', name: 'Gifts & Souvenirs', count: 24, wide: false },
+      { key: 'fashion', icon: '👗', img: '1483985988355-763728e1935b', name: 'Fashion & Clothing' },
+      { key: 'electronics', icon: '💻', img: '1550009158-9ebf69173e03', name: 'Electronics' },
+      { key: 'home', icon: '🛋️', img: '1555041469-a586c61ea9bc', name: 'Home & Decor', wide: true },
+      { key: 'beauty', icon: '💄', img: '1522335789203-aabd1fc54bc9', name: 'Beauty & Cosmetics' },
+      { key: 'food', icon: '🛒', img: '1542838132-92c53300491e', name: 'Grocery Stores' },
+      { key: 'books', icon: '📚', img: '1481627834876-b7833e8f5570', name: 'Bookstores' },
+      { key: 'sports', icon: '⚽', img: '1461896836934-ffe607ba8211', name: 'Sports & Outdoors' },
+      { key: 'jewelry', icon: '💍', img: '1515562141207-7a88fb7ce338', name: 'Jewelry' },
+      { key: 'kids', icon: '🧸', img: '1555212697-194d092e3b8f', name: 'Kids & Baby', wide: true },
+      { key: 'gifts', icon: '🎁', img: '1512909006721-3d6018887383', name: 'Gifts & Souvenirs' }
     ];
 
-    const FEATURED_STORES = [
-      { banner: 'https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=500&q=80', logo: 'https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=100&q=80', name: 'Dili Fashion Hub', cat: 'Fashion', rating: 4.9, reviews: 214, dist: '1.2 km', open: true },
-      { banner: 'https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=500&q=80', logo: 'https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=100&q=80', name: 'TechWorld Dili', cat: 'Electronics', rating: 4.7, reviews: 167, dist: '2.8 km', open: true },
-      { banner: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500&q=80', logo: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=100&q=80', name: 'Glam Beauty Store', cat: 'Beauty', rating: 4.8, reviews: 189, dist: '0.7 km', open: false },
-      { banner: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500&q=80', logo: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=100&q=80', name: 'Casa Decor Dili', cat: 'Home & Decor', rating: 4.6, reviews: 98, dist: '3.1 km', open: true },
-      { banner: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=500&q=80', logo: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=100&q=80', name: 'Timor Gems', cat: 'Jewelry', rating: 4.9, reviews: 73, dist: '1.9 km', open: true },
-      { banner: 'https://images.unsplash.com/photo-1512909006721-3d6018887383?w=500&q=80', logo: 'https://images.unsplash.com/photo-1512909006721-3d6018887383?w=100&q=80', name: 'Souvenir Paradise', cat: 'Gifts', rating: 4.7, reviews: 142, dist: '0.4 km', open: true },
+    /* from / to = opening hours (24h, Kigali time); tier = price-range filter */
+    const STORES = [
+      { id: 'fashion-hub', name: 'Kigali Fashion Hub', cat: 'fashion', img: '1567401893414-76b7b1e5a7a5', desc: 'Local and imported clothing, shoes and accessories for women and men.', from: 9, to: 19, area: 'Kiyovu', tier: 'mid', range: [15000, 150000], featured: true },
+      { id: 'techworld', name: 'TechWorld Kigali', cat: 'electronics', img: '1550009158-9ebf69173e03', desc: 'Smartphones, laptops, accessories and everyday consumer electronics.', from: 8, to: 20, area: 'City Centre', tier: 'premium', range: [20000, 1200000], featured: true },
+      { id: 'glam-beauty', name: 'Glam Beauty Store', cat: 'beauty', img: '1522335789203-aabd1fc54bc9', desc: 'Skincare, makeup, fragrance and haircare from international and local brands.', from: 9, to: 18, area: 'Kimihurura', tier: 'mid', range: [5000, 90000], featured: true },
+      { id: 'freshmart', name: 'FreshMart Superstore', cat: 'food', img: '1542838132-92c53300491e', desc: 'Local produce, imported goods, bakery and butchery under one roof.', from: 7, to: 22, area: 'Remera', tier: 'budget', range: [500, 30000] },
+      { id: 'casa-decor', name: 'Casa Decor Kigali', cat: 'home', img: '1555041469-a586c61ea9bc', desc: 'Home furnishings, decor and lifestyle pieces, including locally handwoven items.', from: 10, to: 18, area: 'Kacyiru', tier: 'premium', range: [20000, 700000], featured: true },
+      { id: 'sport-life', name: 'Sport & Life Kigali', cat: 'sports', img: '1461896836934-ffe607ba8211', desc: 'Gym gear, football, tennis and outdoor equipment.', from: 8, to: 19, area: 'Kicukiro', tier: 'mid', range: [10000, 140000] },
+      { id: 'kigali-gems', name: 'Kigali Gems', cat: 'jewelry', img: '1515562141207-7a88fb7ce338', desc: 'Handcrafted rings, necklaces and bracelets blending traditional Rwandan design with contemporary styles.', from: 10, to: 17, area: 'Nyarutarama', tier: 'luxury', range: [60000, 700000], featured: true },
+      { id: 'book-corner', name: 'Kigali Book Corner', cat: 'books', img: '1481627834876-b7833e8f5570', desc: 'Independent bookstore with Rwandan literature, international bestsellers, school books and stationery.', from: 8, to: 18, area: 'Nyamirambo', tier: 'budget', range: [2000, 35000] },
+      { id: 'souvenir-paradise', name: 'Souvenir Paradise', cat: 'gifts', img: '1512909006721-3d6018887383', desc: 'Rwandan crafts, agaseke baskets and gift boxes for every occasion.', from: 9, to: 18, area: 'Kimironko', tier: 'budget', range: [3000, 60000], featured: true }
     ];
 
-    const DEALS = [
-      { img: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&q=80', disc: '-35%', store: 'Dili Fashion Hub', name: 'Premium Running Shoes – Limited Edition Drop', newP: '$52', oldP: '$80', hours: 8 },
-      { img: 'https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=500&q=80', disc: '-40%', store: 'Glam Beauty Store', name: 'Luxury Perfume Collection – 50ml Bottle', newP: '$28', oldP: '$46', hours: 5 },
-      { img: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500&q=80', disc: '-25%', store: 'Casa Decor Dili', name: 'Handmade Rattan Decorative Basket Set', newP: '$35', oldP: '$47', hours: 11 },
-      { img: 'https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500&q=80', disc: '-30%', store: 'TechWorld Dili', name: 'Wireless Bluetooth Earbuds Pro Max', newP: '$42', oldP: '$60', hours: 3 },
-      { img: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=500&q=80', disc: '-20%', store: 'Timor Gems', name: 'Sterling Silver & Coral Timorese Bracelet', newP: '$64', oldP: '$80', hours: 14 },
-      { img: 'https://images.unsplash.com/photo-1512909006721-3d6018887383?w=500&q=80', disc: '-45%', store: 'Souvenir Paradise', name: 'Tais Handwoven Traditional Cloth Gift Box', newP: '$22', oldP: '$40', hours: 6 },
+    /* deal → Today's Best Deals · fav → Customer Favorites · isNew → New Arrivals */
+    const PRODUCTS = [
+      { id: 'd1', store: 'fashion-hub', name: 'Premium Running Shoes – Limited Edition', img: '1542291026-7eec264c27ff', price: 71500, old: 110000, deal: true },
+      { id: 'd2', store: 'glam-beauty', name: 'Luxury Perfume Collection – 50ml Bottle', img: '1585386959984-a4155224a1ad', price: 39000, old: 65000, deal: true },
+      { id: 'd3', store: 'casa-decor', name: 'Green Velvet 3-Seater Sofa', img: '1555041469-a586c61ea9bc', price: 495000, old: 660000, deal: true },
+      { id: 'd4', store: 'techworld', name: 'Smart Watch Sport Edition', img: '1546868871-7041f2a55e12', price: 59500, old: 85000, deal: true },
+      { id: 'd5', store: 'kigali-gems', name: 'Freshwater Pearl Necklace', img: '1515562141207-7a88fb7ce338', price: 88000, old: 110000, deal: true },
+      { id: 'd6', store: 'souvenir-paradise', name: 'Agaseke Handwoven Basket Gift Box', img: '1512909006721-3d6018887383', price: 33000, old: 60000, deal: true },
+
+      { id: 'p1', store: 'fashion-hub', name: 'Street Running Sneakers — Red', img: '1542291026-7eec264c27ff', price: 100000, fav: true, stock: 'in' },
+      { id: 'p2', store: 'glam-beauty', name: 'Eau de Parfum Gift Edition', img: '1585386959984-a4155224a1ad', price: 53000, fav: true, stock: 'ltd' },
+      { id: 'p3', store: 'techworld', name: 'Smart Watch Classic — Black Strap', img: '1546868871-7041f2a55e12', price: 77000, fav: true, stock: 'in' },
+      { id: 'p4', store: 'casa-decor', name: 'Solid Wood Bar Stool', img: '1503602642458-232111445657', price: 62000, fav: true, stock: 'in' },
+
+      { id: 'n1', store: 'techworld', name: 'Smart Watch Series 9', img: '1523275335684-37898b6baf30', price: 168000, isNew: true },
+      { id: 'n2', store: 'glam-beauty', name: 'Everyday Makeup Essentials Kit', img: '1596462502278-27bfdc403348', price: 48000, isNew: true },
+      { id: 'n3', store: 'kigali-gems', name: 'Classic Gold Wrist Watch', img: '1524592094714-0f0654e20314', price: 125000, isNew: true },
+      { id: 'n4', store: 'sport-life', name: 'Trail Running Shoes X', img: '1491553895911-0055eca6402d', price: 95000, isNew: true },
+      { id: 'n5', store: 'glam-beauty', name: 'Natural Skincare Gift Set', img: '1612817288484-6f916006741a', price: 38000, isNew: true },
+      { id: 'n6', store: 'techworld', name: 'Ultra Slim Laptop Pro', img: '1496181133206-80ce9b88a853', price: 1090000, isNew: true },
+      { id: 'n7', store: 'fashion-hub', name: 'Women\'s Wool-Blend Coat — Burgundy', img: '1483985988355-763728e1935b', price: 63000, isNew: true },
+      { id: 'n8', store: 'book-corner', name: 'A History of Rwanda', img: '1481627834876-b7833e8f5570', price: 31000, isNew: true },
+      { id: 'n9', store: 'freshmart', name: 'Fresh Fruit & Vegetable Basket', img: '1542838132-92c53300491e', price: 12000, isNew: true }
     ];
 
-    const PRICE_DATA = {
-      budget: [
-        { icon: '🛒', name: 'FreshMart Dili', range: '$2–$20' },
-        { icon: '👕', name: 'Budget Threads', range: '$5–$30' },
-        { icon: '📚', name: 'East Timor Books', range: '$3–$25' },
-        { icon: '🧴', name: 'Value Beauty', range: '$2–$15' },
-      ],
-      mid: [
-        { icon: '👗', name: 'Style Avenue', range: '$25–$80' },
-        { icon: '🏠', name: 'Home Plus Dili', range: '$30–$150' },
-        { icon: '⚽', name: 'Sport Central', range: '$20–$100' },
-        { icon: '🎁', name: 'Gift Gallery', range: '$15–$60' },
-      ],
-      premium: [
-        { icon: '💍', name: 'Timor Gems', range: '$80–$300' },
-        { icon: '💻', name: 'TechWorld Dili', range: '$100–$500' },
-        { icon: '🛋️', name: 'Casa Decor', range: '$80–$400' },
-        { icon: '💄', name: 'Glam Beauty', range: '$50–$200' },
-      ],
-      luxury: [
-        { icon: '✨', name: 'Dili Fashion Hub', range: '$200–$1000' },
-        { icon: '🏺', name: 'Art & Antiques', range: '$150–$800' },
-        { icon: '⌚', name: 'Time & Style', range: '$300–$2000' },
-        { icon: '🎨', name: 'Timorese Art Gallery', range: '$200–$5000' },
-      ],
-    };
+    const DEALS = PRODUCTS.filter(p => p.deal);
+    const FAVS = PRODUCTS.filter(p => p.fav);
+    const NEWS = PRODUCTS.filter(p => p.isNew);
+    const FEATURED = STORES.filter(s => s.featured);
 
-    const POP_STORES = [
-      { banner: 'https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=600&q=80', logo: 'https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=100&q=80', name: 'Dili Fashion Hub', cat: 'fashion', desc: 'Timor-Leste\'s leading fashion destination. Curating the best local and imported clothing, shoes, and accessories.', hours: '9am–7pm', open: true, dist: '1.2 km', viewers: 34, verified: true },
-      { banner: 'https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=600&q=80', logo: 'https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=100&q=80', name: 'TechWorld Dili', cat: 'electronics', desc: 'Your one-stop shop for smartphones, laptops, accessories, and the latest consumer electronics in Dili.', hours: '8am–8pm', open: true, dist: '2.8 km', viewers: 21, verified: true },
-      { banner: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=80', logo: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=100&q=80', name: 'Glam Beauty Store', cat: 'beauty', desc: 'Premium beauty products from international and local brands. Skincare, makeup, fragrance and haircare.', hours: '9am–6pm', open: false, dist: '0.7 km', viewers: 47, verified: true },
-      { banner: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&q=80', logo: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=100&q=80', name: 'FreshMart Superstore', cat: 'food', desc: 'Dili\'s freshest grocery superstore. Local produce, imported goods, bakery, and butcher under one roof.', hours: '7am–10pm', open: true, dist: '0.5 km', viewers: 89, verified: true },
-      { banner: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80', logo: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=100&q=80', name: 'Casa Decor Dili', cat: 'fashion', desc: 'Unique home furnishings, decor, and lifestyle products. Specialising in Timorese-inspired interior pieces.', hours: '10am–6pm', open: true, dist: '3.1 km', viewers: 18, verified: false },
-      { banner: 'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600&q=80', logo: 'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=100&q=80', name: 'Sport & Life Dili', cat: 'fashion', desc: 'Complete sporting goods and outdoor equipment store. Gym gear, football, tennis, and outdoor adventure supplies.', hours: '8am–7pm', open: true, dist: '4.2 km', viewers: 12, verified: false },
-      { banner: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&q=80', logo: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=100&q=80', name: 'Timor Gems & Jewelry', cat: 'fashion', desc: 'Handcrafted jewelry blending traditional Timorese design with contemporary styles. Rings, necklaces, and bracelets.', hours: '10am–5pm', open: false, dist: '1.9 km', viewers: 29, verified: true },
-      { banner: 'https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&q=80', logo: 'https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=100&q=80', name: 'East Timor Books', cat: 'fashion', desc: 'Independent bookstore with a wide range of Timorese literature, international bestsellers, school books and stationery.', hours: '8am–6pm', open: true, dist: '1.1 km', viewers: 8, verified: false },
-    ];
+    const storeById = id => STORES.find(s => s.id === id);
+    const prodById = id => PRODUCTS.find(p => p.id === id);
+    const catByKey = k => CATEGORIES.find(c => c.key === k) || { name: '', icon: '🏪' };
+    const productsOf = s => PRODUCTS.filter(p => p.store === s.id);
+    const discount = p => p.old ? Math.round((1 - p.price / p.old) * 100) : 0;
 
-    const FAV_PRODUCTS = [
-      { img: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80', store: 'Dili Fashion Hub', name: 'Street Air Max Sneakers — Navy/White', rating: 4.9, price: '$72', stock: 'in', id: 'p1' },
-      { img: 'https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&q=80', store: 'Glam Beauty Store', name: 'Rose Serum Brightening Facial Set', rating: 4.8, price: '$38', stock: 'ltd', id: 'p2' },
-      { img: 'https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=400&q=80', store: 'TechWorld Dili', name: 'ProBuds Air Wireless Earphones', rating: 4.7, price: '$55', stock: 'in', id: 'p3' },
-      { img: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80', store: 'Casa Decor Dili', name: 'Handwoven Timorese Rattan Lamp', rating: 4.9, price: '$44', stock: 'in', id: 'p4' },
-    ];
-
-    const NEW_PRODUCTS = [
-      { img: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&q=80', store: 'TechWorld', name: 'Smart Watch Series 9', price: '$120', id: 'n1' },
-      { img: 'https://images.unsplash.com/photo-1586495777744-4e6232bf3fd7?w=300&q=80', store: 'Glam Beauty', name: 'Vitamin C Glow Kit', price: '$34', id: 'n2' },
-      { img: 'https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=300&q=80', store: 'Timor Gems', name: 'Gold Tais Necklace', price: '$89', id: 'n3' },
-      { img: 'https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=300&q=80', store: 'Sport & Life', name: 'Trail Running Shoes X', price: '$68', id: 'n4' },
-      { img: 'https://images.unsplash.com/photo-1612817288484-6f916006741a?w=300&q=80', store: 'Casa Decor', name: 'Handmade Ceramic Vase', price: '$27', id: 'n5' },
-      { img: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=300&q=80', store: 'TechWorld', name: 'Ultra Slim Laptop Pro', price: '$780', id: 'n6' },
-      { img: 'https://images.unsplash.com/photo-1503602642458-232111445657?w=300&q=80', store: 'Dili Fashion', name: 'Timorese Print Dress', price: '$45', id: 'n7' },
-      { img: 'https://images.unsplash.com/photo-1560393464-5c69a73c5770?w=300&q=80', store: 'East Timor Books', name: 'History of Timor-Leste', price: '$22', id: 'n8' },
-    ];
+    /* ── OPENING HOURS (Kigali time) ──────── */
+    function kigaliHour() {
+      try {
+        return Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Kigali', hour: 'numeric', hour12: false }).format(new Date())) % 24;
+      } catch (e) {
+        return new Date().getHours();
+      }
+    }
+    const fmtHour = h => (h % 12 || 12) + (h < 12 ? 'am' : 'pm');
+    const hoursStr = s => `${fmtHour(s.from)}–${fmtHour(s.to)}`;
+    const isOpen = s => { const h = kigaliHour(); return h >= s.from && h < s.to; };
 
     /* ── STATE ────────────────────────────── */
-    let wishlist = JSON.parse(localStorage.getItem('dz_wishlist') || '[]');
+    let wishlist = [];
+    try { wishlist = JSON.parse(localStorage.getItem('dz_wishlist') || '[]') || []; } catch (e) { wishlist = []; }
+    if (!Array.isArray(wishlist)) wishlist = [];
     let popShown = 6;
     let activePopFilter = 'all';
+    let popQuery = '';
     let carIdx = 0;
     let autoScrollT;
 
-    /* ── UTILS ────────────────────────────── */
-    function stars(r) {
-      let s = '';
-      for (let i = 1; i <= 5; i++) {
-        s += i <= Math.floor(r) ? '<i class="fas fa-star"></i>'
-          : i - r < 1 ? '<i class="fas fa-star-half-alt"></i>'
-            : '<i class="far fa-star"></i>';
-      }
-      return s;
+    /* ── SCROLL OBSERVE ───────────────────── */
+    function observe() {
+      const els = document.querySelectorAll('.fu:not(.on)');
+      if (!('IntersectionObserver' in window)) { els.forEach(el => el.classList.add('on')); return; }
+      const ob = new IntersectionObserver(es => {
+        es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); ob.unobserve(e.target); } });
+      }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+      els.forEach(el => ob.observe(el));
     }
-    function isOpen() {
-      const h = new Date().getHours();
-      return h >= 8 && h < 20;
-    }
-    function dealTimerStr(h) {
-      const m = Math.floor(Math.random() * 60);
-      return `${h}h ${m}m left`;
+
+    /* ── HERO STATS (computed from the data above) ── */
+    function renderStats() {
+      const set = (id, v) => { const el = $(id); if (el) el.textContent = v; };
+      set('statShops', STORES.length);
+      set('statCats', CATEGORIES.filter(c => STORES.some(s => s.cat === c.key)).length);
+      set('statDeals', DEALS.length);
     }
 
     /* ── RENDER CATEGORIES ─────────────────── */
     function renderCategories() {
-      const g = document.getElementById('catGallery');
-      g.innerHTML = CATEGORIES.map((c, i) => `
-    <div class="cat-card fu d${(i % 6) + 1} ${c.wide ? 'wide' : ''}" onclick="filterPop('all')">
-      <img src="${c.img}" alt="${c.name}" loading="lazy">
+      $('catGallery').innerHTML = CATEGORIES.map((c, i) => {
+        const n = STORES.filter(s => s.cat === c.key).length;
+        return `
+    <button type="button" class="cat-card fu d${(i % 6) + 1} ${c.wide ? 'wide' : ''}" data-act="cat" data-cat="${c.key}">
+      <img src="${IMG(c.img, c.wide ? 800 : 600)}" alt="" loading="lazy">
       <div class="cat-ov"></div>
       <div class="cat-info">
-        <div class="cat-name">${c.name}</div>
-        <div class="cat-cnt">${c.count} stores</div>
+        <div class="cat-name">${esc(c.name)}</div>
+        <div class="cat-cnt">${n ? n + (n === 1 ? ' shop' : ' shops') : 'Coming soon'}</div>
       </div>
-    </div>
-  `).join('');
-      observe();
+    </button>`;
+      }).join('');
+
+      /* the hero dropdown uses the same categories */
+      $('catSel').innerHTML = '<option value="all">All Categories</option>' +
+        CATEGORIES.map(c => `<option value="${c.key}">${esc(c.name)}</option>`).join('');
     }
 
-    /* ── RENDER CAROUSEL ──────────────────── */
+    /* ── FEATURED CAROUSEL ────────────────── */
     function getVisible() {
       if (window.innerWidth <= 600) return 1;
       if (window.innerWidth <= 860) return 2;
@@ -3496,1178 +3212,665 @@
       return 4;
     }
 
+    function renderDots() {
+      const pages = Math.ceil(FEATURED.length / getVisible());
+      $('carDots').innerHTML = Array.from({ length: pages }, (_, i) =>
+        `<button type="button" class="cdot ${i === 0 ? 'on' : ''}" data-act="slide" data-i="${i}" aria-label="Featured stores, page ${i + 1}"></button>`).join('');
+    }
+
     function renderCarousel() {
-      const track = document.getElementById('carTrack');
-      const dots = document.getElementById('carDots');
-      track.innerHTML = FEATURED_STORES.map(s => `
+      $('carTrack').innerHTML = FEATURED.map(s => {
+        const open = isOpen(s);
+        return `
     <div class="store-card">
       <div class="store-img">
-        <img src="${s.banner}" alt="${s.name}" loading="lazy">
-        <div class="store-logo"><img src="${s.logo}" alt="${s.name}"></div>
-        <div class="open-dot">
-          <div class="dot ${s.open ? 'open' : 'closed'}"></div>
-          ${s.open ? 'Open Now' : 'Closed'}
-        </div>
+        <img src="${IMG(s.img, 500)}" alt="${esc(s.name)}" loading="lazy">
+        <div class="store-logo"><img src="${IMG(s.img, 100)}" alt="" loading="lazy"></div>
+        <div class="open-dot"><div class="dot ${open ? 'open' : 'closed'}"></div>${open ? 'Open now' : 'Closed'}</div>
       </div>
       <div class="store-body">
-        <div class="store-cat">${s.cat}</div>
-        <div class="store-name">${s.name}</div>
-        <div class="store-stars"><div class="stars">${stars(s.rating)}</div><span class="cnt">${s.rating} (${s.reviews})</span></div>
+        <div class="store-cat">${esc(catByKey(s.cat).name)}</div>
+        <div class="store-name">${esc(s.name)}</div>
+        <div class="store-hours"><i class="fas fa-clock" aria-hidden="true"></i>${hoursStr(s)}</div>
         <div class="store-foot">
-          <span class="store-dist"><i class="fas fa-location-dot"></i>${s.dist}</span>
-          <button class="btn-visit" onclick="openStoreModal('${s.name}')">Visit Store</button>
+          <span class="store-dist"><i class="fas fa-location-dot" aria-hidden="true"></i>${esc(s.area)}</span>
+          <button type="button" class="btn-visit" data-act="store" data-id="${s.id}">Visit Store</button>
         </div>
       </div>
-    </div>
-  `).join('');
-
-      const pages = Math.ceil(FEATURED_STORES.length / getVisible());
-      dots.innerHTML = Array.from({ length: pages }, (_, i) => `<div class="cdot ${i === 0 ? 'on' : ''}" onclick="goSlide(${i})"></div>`).join('');
-      startAuto();
+    </div>`;
+      }).join('');
+      renderDots();
     }
 
     function updateCar() {
-      const track = document.getElementById('carTrack');
+      const track = $('carTrack');
       const v = getVisible();
-      const max = FEATURED_STORES.length - v;
+      const max = Math.max(0, FEATURED.length - v);
       if (carIdx > max) carIdx = 0;
       if (carIdx < 0) carIdx = max;
       const card = track.querySelector('.store-card');
       if (!card) return;
-      const w = card.offsetWidth + 20;
-      track.style.transform = `translateX(-${carIdx * w}px)`;
-      document.querySelectorAll('.cdot').forEach((d, i) => d.classList.toggle('on', i === Math.floor(carIdx / v)));
+      track.style.transform = `translateX(-${carIdx * (card.offsetWidth + 20)}px)`;
+      document.querySelectorAll('#carDots .cdot').forEach((d, i) => d.classList.toggle('on', i === Math.floor(carIdx / v)));
     }
 
-    function goSlide(i) { carIdx = i * getVisible(); updateCar(); resetAuto(); }
+    const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     function startAuto() {
       clearInterval(autoScrollT);
+      if (reduceMotion) return;
       autoScrollT = setInterval(() => { carIdx++; updateCar(); }, 4500);
-      document.getElementById('carTrack').addEventListener('mouseenter', () => clearInterval(autoScrollT));
-      document.getElementById('carTrack').addEventListener('mouseleave', startAuto);
     }
-    function resetAuto() { clearInterval(autoScrollT); startAuto(); }
-    document.getElementById('carPrev').addEventListener('click', () => { carIdx--; updateCar(); resetAuto(); });
-    document.getElementById('carNext').addEventListener('click', () => { carIdx++; updateCar(); resetAuto(); });
-    window.addEventListener('resize', () => { carIdx = 0; updateCar(); });
+    function goSlide(i) { carIdx = i * getVisible(); updateCar(); startAuto(); }
 
-    /* ── RENDER DEALS ─────────────────────── */
+    $('carPrev').addEventListener('click', () => { carIdx--; updateCar(); startAuto(); });
+    $('carNext').addEventListener('click', () => { carIdx++; updateCar(); startAuto(); });
+    $('carTrack').addEventListener('mouseenter', () => clearInterval(autoScrollT));
+    $('carTrack').addEventListener('mouseleave', startAuto);
+    let lastW = window.innerWidth;
+    window.addEventListener('resize', () => {
+      if (window.innerWidth === lastW) return; /* mobile address bar show/hide */
+      lastW = window.innerWidth;
+      carIdx = 0; renderDots(); updateCar();
+    });
+
+    /* ── TODAY'S DEALS ────────────────────── */
     function renderDeals() {
-      const g = document.getElementById('dealsGrid');
-      // Show first 3 initially
-      g.innerHTML = DEALS.slice(0, 3).map(d => `
+      $('dealsGrid').innerHTML = DEALS.slice(0, 3).map(d => `
     <div class="deal-card fu">
       <div class="deal-img">
-        <img src="${d.img}" alt="${d.name}" loading="lazy">
-        <div class="disc-badge">${d.disc}</div>
-        <div class="deal-timer"><i class="fas fa-fire"></i>${dealTimerStr(d.hours)}</div>
+        <img src="${IMG(d.img, 500)}" alt="${esc(d.name)}" loading="lazy">
+        <div class="disc-badge">-${discount(d)}%</div>
       </div>
       <div class="deal-body">
-        <div class="deal-store">${d.store}</div>
-        <div class="deal-name">${d.name}</div>
-        <div class="deal-price"><span class="price-new">${d.newP}</span><span class="price-old">${d.oldP}</span></div>
-        <div style="display:flex;gap:8px;margin-top:10px">
-           <button class="btn-deal" style="flex:1;background:var(--navy);font-size:12px;padding:10px" onclick="openDealDetails('${d.name.replace(/'/g, "\\'")}')"><i class="fas fa-eye"></i> Details</button>
-           <button class="btn-deal" style="flex:1;background:var(--red);font-size:12px;padding:10px" onclick="openDealModal('${d.name.replace(/'/g, "\\'")}')"><i class="fas fa-tag"></i> Order</button>
+        <div class="deal-store">${esc(storeById(d.store).name)}</div>
+        <div class="deal-name">${esc(d.name)}</div>
+        <div class="deal-price"><span class="price-new">${money(d.price)}</span><span class="price-old">${money(d.old)}</span></div>
+        <div class="deal-actions">
+          <button type="button" class="btn-deal" data-act="deal" data-id="${d.id}"><i class="fas fa-eye" aria-hidden="true"></i> Details</button>
+          <button type="button" class="btn-deal red" data-act="order" data-id="${d.id}"><i class="fas fa-tag" aria-hidden="true"></i> Order</button>
         </div>
       </div>
-    </div>
-  `).join('');
-      observe();
+    </div>`).join('');
     }
 
     /* ── PRICE RANGE ──────────────────────── */
-    function renderPriceResults(range) {
-      const data = PRICE_DATA[range];
-      const g = document.getElementById('priceResults');
-      g.innerHTML = data.map(s => `
-    <div class="price-store-card fu">
-      <div class="ps-icon">${s.icon}</div>
-      <div class="ps-name">${s.name}</div>
-      <div class="ps-range">${s.range}</div>
-    </div>
-  `).join('');
+    function renderPriceResults(tier) {
+      const data = STORES.filter(s => s.tier === tier);
+      $('priceResults').innerHTML = data.map(s => `
+    <button type="button" class="price-store-card fu" data-act="store" data-id="${s.id}">
+      <div class="ps-icon" aria-hidden="true">${catByKey(s.cat).icon}</div>
+      <div class="ps-name">${esc(s.name)}</div>
+      <div class="ps-range">${money(s.range[0])} – ${Number(s.range[1]).toLocaleString('en-US')}</div>
+    </button>`).join('');
       observe();
     }
 
-    document.getElementById('priceBtns').addEventListener('click', e => {
+    $('priceBtns').addEventListener('click', e => {
       const btn = e.target.closest('.price-btn');
       if (!btn) return;
-      document.querySelectorAll('#priceBtns .price-btn').forEach(b => b.classList.remove('on'));
-      btn.classList.add('on');
+      document.querySelectorAll('#priceBtns .price-btn').forEach(b => {
+        b.classList.toggle('on', b === btn);
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
       renderPriceResults(btn.dataset.range);
     });
 
-    /* ── POPULAR STORES ───────────────────── */
-    function renderPop(filter = 'all', limit = 6) {
-      const g = document.getElementById('popGrid');
-      const data = filter === 'all' ? POP_STORES : POP_STORES.filter(s => s.cat === filter);
-      const shown = data.slice(0, limit);
-      g.innerHTML = shown.map(s => {
-        const safeName = s.name.replace(/'/g, "\\'");
+    /* ── POPULAR STORES (filter chips + hero search) ── */
+    function storeMatches(s, q) {
+      const hay = [s.name, s.desc, s.area, catByKey(s.cat).name].concat(productsOf(s).map(p => p.name)).join(' ').toLowerCase();
+      return q.split(/\s+/).every(word => hay.includes(word));
+    }
+
+    function renderChips() {
+      const cats = CATEGORIES.filter(c => STORES.some(s => s.cat === c.key));
+      $('popFilters').innerHTML = [{ key: 'all', name: 'All' }].concat(cats).map(c =>
+        `<button type="button" class="pop-chip ${c.key === activePopFilter ? 'on' : ''}" data-act="cat" data-cat="${c.key}" data-noscroll="1" aria-pressed="${c.key === activePopFilter}">${esc(c.name)}</button>`).join('');
+    }
+
+    function renderPop() {
+      const q = popQuery.trim().toLowerCase();
+      const data = STORES.filter(s => (activePopFilter === 'all' || s.cat === activePopFilter) && (!q || storeMatches(s, q)));
+      const shown = data.slice(0, popShown);
+      const filtered = q || activePopFilter !== 'all';
+      const what = (q ? ` for “${esc(popQuery.trim())}”` : '') + (activePopFilter !== 'all' ? ` in ${esc(catByKey(activePopFilter).name)}` : '');
+
+      $('popStatus').innerHTML = filtered
+        ? `${data.length} ${data.length === 1 ? 'shop' : 'shops'}${what} · <button type="button" class="link-btn" data-act="clear-filter">Show all shops</button>`
+        : '';
+
+      $('popGrid').innerHTML = shown.length ? shown.map(s => {
+        const open = isOpen(s);
         return `
     <div class="pop-card fu">
       <div class="pop-banner">
-        <img src="${s.banner}" alt="${s.name}" loading="lazy">
-        <div class="pop-logo-wrap">
-          <div class="pop-logo">
-            <img src="${s.logo}" alt="${s.name}">
-            ${s.verified ? '<div class="verified-ico"><i class="fas fa-check"></i></div>' : ''}
-          </div>
-        </div>
+        <img src="${IMG(s.img, 600)}" alt="${esc(s.name)}" loading="lazy">
+        <div class="pop-logo-wrap"><div class="pop-logo"><img src="${IMG(s.img, 100)}" alt="" loading="lazy"></div></div>
       </div>
       <div class="pop-body">
-        <div class="pop-name">
-          ${s.name}
-          ${s.verified ? '<span style="background:rgba(26,42,108,0.1);color:var(--navy);padding:3px 8px;border-radius:5px;font-size:10px;font-weight:700">✓ Verified</span>' : ''}
-        </div>
-        <p class="pop-desc">${s.desc}</p>
+        <div class="pop-name">${esc(s.name)}</div>
+        <p class="pop-desc">${esc(s.desc)}</p>
         <div class="pop-meta">
-          <div class="pop-meta-item"><i class="fas fa-clock"></i>${s.hours}</div>
-          <div class="pop-meta-item"><i class="fas fa-circle" style="font-size:6px;color:${s.open ? 'var(--green)' : '#ef4444'}"></i><span class="${s.open ? 'open-tag' : 'closed-tag'}">${s.open ? 'Open' : 'Closed'}</span></div>
-          <div class="pop-meta-item"><i class="fas fa-location-dot"></i>${s.dist}</div>
+          <div class="pop-meta-item"><i class="fas fa-clock" aria-hidden="true"></i>${hoursStr(s)}</div>
+          <div class="pop-meta-item"><i class="fas fa-circle" aria-hidden="true" style="font-size:6px;color:${open ? 'var(--green)' : '#ef4444'}"></i><span class="${open ? 'open-tag' : 'closed-tag'}">${open ? 'Open' : 'Closed'}</span></div>
+          <div class="pop-meta-item"><i class="fas fa-location-dot" aria-hidden="true"></i>${esc(s.area)}</div>
         </div>
         <div class="pop-foot">
-          <div class="viewers"><i class="fas fa-eye"></i>${s.viewers} viewing</div>
-          <button class="btn-browse" onclick="openBrowseProducts('${safeName}')">Browse Products</button>
+          <span class="pop-cat">${esc(catByKey(s.cat).name)}</span>
+          <button type="button" class="btn-browse" data-act="browse" data-id="${s.id}">Browse Products</button>
         </div>
       </div>
-    </div>
-  `}).join('');
-      document.getElementById('loadMoreBtn').style.display = shown.length < data.length ? 'block' : 'none';
+    </div>`;
+      }).join('') : `
+    <div class="pop-empty">
+      <strong>No shops listed here yet.</strong><br>
+      Try another category or search term, or <button type="button" class="link-btn" data-act="clear-filter">show all shops</button>.
+    </div>`;
+
+      $('loadMoreBtn').style.display = shown.length < data.length ? 'inline-block' : 'none';
       observe();
     }
 
-    function filterPop(f) {
-      activePopFilter = f;
+    function setPopFilter(cat, scroll) {
+      activePopFilter = cat;
       popShown = 6;
-      renderPop(f, 6);
-      document.getElementById('popular').scrollIntoView({ behavior: 'smooth' });
+      $('catSel').value = cat;
+      renderChips();
+      renderPop();
+      if (scroll) $('popular').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
     }
 
-    document.getElementById('popFilters').addEventListener('click', e => {
-      const btn = e.target.closest('[data-pf]');
-      if (!btn) return;
-      activePopFilter = btn.dataset.pf;
-      popShown = 6;
-      document.querySelectorAll('#popFilters button').forEach(b => b.classList.remove('on'));
-      btn.classList.add('on');
-      renderPop(activePopFilter, 6);
-    });
+    $('loadMoreBtn').addEventListener('click', () => { popShown += 3; renderPop(); });
 
-    document.getElementById('loadMoreBtn').addEventListener('click', () => {
-      popShown += 2;
-      renderPop(activePopFilter, popShown);
-    });
+    /* ── CUSTOMER FAVORITES + WISHLIST ────── */
+    function wishBtnInner(btn) {
+      const on = wishlist.includes(btn.dataset.id);
+      const withText = btn.classList.contains('new-like');
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.innerHTML = `<i class="fa${on ? 's' : 'r'} fa-heart" aria-hidden="true"></i>${withText ? (on ? ' Liked' : ' Like') : ''}`;
+    }
 
-    /* ── CUSTOMER FAVORITES ───────────────── */
     function renderFavorites() {
-      const g = document.getElementById('favGrid');
-      g.innerHTML = FAV_PRODUCTS.map(p => `
+      $('favGrid').innerHTML = FAVS.map(p => `
     <div class="fav-card fu">
       <div class="fav-img">
-        <img src="${p.img}" alt="${p.name}" loading="lazy">
-        <button class="heart-btn ${wishlist.includes(p.id) ? 'active' : ''}" onclick="toggleWish(this,'${p.id}')" aria-label="Wishlist">
-          <i class="fa${wishlist.includes(p.id) ? 's' : 'r'} fa-heart"></i>
-        </button>
-        <div class="stock-badge ${p.stock === 'in' ? 'in-stock' : 'ltd-stock'}">
-          ${p.stock === 'in' ? 'In Stock' : 'Limited Stock'}
-        </div>
-        <div class="fav-quick"><i class="fas fa-eye" style="font-size:11px"></i>Quick View</div>
+        <img src="${IMG(p.img, 400)}" alt="${esc(p.name)}" loading="lazy">
+        <button type="button" class="heart-btn" data-act="wish" data-id="${p.id}" aria-label="Save ${esc(p.name)} to wishlist"></button>
+        <div class="stock-badge ${p.stock === 'in' ? 'in-stock' : 'ltd-stock'}">${p.stock === 'in' ? 'In Stock' : 'Limited Stock'}</div>
       </div>
       <div class="fav-body">
-        <div class="fav-store">${p.store}</div>
-        <div class="fav-name">${p.name}</div>
-        <div class="fav-stars">${stars(p.rating)}</div>
-        <div class="fav-price">${p.price}</div>
+        <div class="fav-store">${esc(storeById(p.store).name)}</div>
+        <div class="fav-name">${esc(p.name)}</div>
+        <div class="fav-price">${money(p.price)}</div>
+        <button type="button" class="btn-deal" data-act="order" data-id="${p.id}"><i class="fas fa-bag-shopping" aria-hidden="true"></i> Order</button>
       </div>
-    </div>
-  `).join('');
-      observe();
+    </div>`).join('');
     }
 
-    function toggleWish(btn, id) {
-      const active = wishlist.includes(id);
-      if (active) { wishlist = wishlist.filter(w => w !== id); }
-      else { wishlist.push(id); }
-      localStorage.setItem('dz_wishlist', JSON.stringify(wishlist));
-      btn.classList.toggle('active', !active);
-      btn.innerHTML = `<i class="fa${!active ? 's' : 'r'} fa-heart"></i>`;
-      btn.style.transform = 'scale(1.4)';
-      setTimeout(() => btn.style.transform = '', 300);
-    }
-
-    function openLikeModal(itemName, itemStore) {
-      const modal = document.getElementById('commonModal');
-      document.getElementById('modalTitle').innerText = 'Like This Offer';
-      document.getElementById('modalDesc').innerText = `Register your interest for ${itemName}`;
-      const safeInfo = (itemName + ' at ' + itemStore).replace(/'/g, "&apos;");
-
-      document.getElementById('modalBody').innerHTML = `
-        <form onsubmit="submitOrderForm(event, '${safeInfo}')">
-          <div class="form-group"><label>Your Name</label><input type="text" name="name" class="form-control" required></div>
-          <div class="form-group"><label>Email</label><input type="email" name="email" class="form-control" required></div>
-          <div class="form-group"><label>Phone</label><input type="tel" name="phone" class="form-control" required></div>
-          <input type="hidden" name="details" value="Liked Offer">
-          <button type="submit" class="btn-submit"><i class="fas fa-heart"></i> Submit Interest</button>
-        </form>
-      `;
-      modal.classList.add('open');
+    /* "Like" only saves the item on this device — nothing is sent anywhere */
+    function toggleWish(id) {
+      const on = !wishlist.includes(id);
+      wishlist = on ? wishlist.concat(id) : wishlist.filter(w => w !== id);
+      try { localStorage.setItem('dz_wishlist', JSON.stringify(wishlist)); } catch (e) { /* private mode */ }
+      document.querySelectorAll('[data-act="wish"]').forEach(b => { if (b.dataset.id === id) wishBtnInner(b); });
+      const p = prodById(id);
+      toast(on ? `Saved “${p ? p.name : 'item'}” to your wishlist on this device` : 'Removed from your wishlist');
     }
 
     /* ── NEW ARRIVALS ─────────────────────── */
     function renderNew() {
-      const t = document.getElementById('newTrack');
-      t.innerHTML = NEW_PRODUCTS.map(p => `
+      const track = $('newTrack');
+      const scroller = track.parentElement;
+      track.innerHTML = NEWS.map(p => `
     <div class="new-card">
       <div class="new-img">
-        <img src="${p.img}" alt="${p.name}" loading="lazy">
+        <img src="${IMG(p.img, 300)}" alt="${esc(p.name)}" loading="lazy">
         <div class="new-badge">NEW</div>
       </div>
       <div class="new-body">
-        <div class="new-store">${p.store}</div>
-        <div class="new-name">${p.name}</div>
-        <div class="new-price">${p.price}</div>
-        <button class="btn-submit" onclick="openLikeModal('${p.name.replace(/'/g, "\\'")}', '${p.store.replace(/'/g, "\\'")}')" style="margin-top:10px;padding:6px 12px;font-size:12px;background:var(--navy);color:white;border:none;border-radius:5px;cursor:pointer"><i class="fas fa-heart"></i> Like This</button>
+        <div class="new-store">${esc(storeById(p.store).name)}</div>
+        <div class="new-name">${esc(p.name)}</div>
+        <div class="new-price">${money(p.price)}</div>
+        <div class="new-actions">
+          <button type="button" class="new-like" data-act="wish" data-id="${p.id}"></button>
+          <button type="button" class="new-order" data-act="order" data-id="${p.id}">Order</button>
+        </div>
       </div>
-    </div>
-  `).join('');
+    </div>`).join('');
 
-      let nIdx = 0;
-      function updateNewCar() {
-        const v = window.innerWidth > 900 ? 5 : window.innerWidth > 600 ? 3 : 2;
-        const max = NEW_PRODUCTS.length - v;
-        if (nIdx > max) nIdx = 0;
-        if (nIdx < 0) nIdx = max;
-        const card = t.querySelector('.new-card');
-        if (card) {
-          t.style.transform = `translateX(-${nIdx * (card.offsetWidth + 14)}px)`;
-        }
+      function move(dir) {
+        const card = track.querySelector('.new-card');
+        if (!card) return;
+        const max = scroller.scrollWidth - scroller.clientWidth;
+        let x = scroller.scrollLeft + dir * (card.offsetWidth + 14);
+        if (x > max + 4) x = scroller.scrollLeft >= max - 4 ? 0 : max;
+        if (x < -4) x = scroller.scrollLeft <= 4 ? max : 0;
+        scroller.scrollTo({ left: x, behavior: reduceMotion ? 'auto' : 'smooth' });
       }
-
-      let ni;
-      function startN() { clearInterval(ni); ni = setInterval(() => { nIdx++; updateNewCar(); }, 3500); }
-      startN();
-
-      document.getElementById('newPrev').addEventListener('click', () => { nIdx--; updateNewCar(); startN(); });
-      document.getElementById('newNext').addEventListener('click', () => { nIdx++; updateNewCar(); startN(); });
-      t.addEventListener('mouseenter', () => clearInterval(ni));
-      t.addEventListener('mouseleave', startN);
+      $('newPrev').addEventListener('click', () => move(-1));
+      $('newNext').addEventListener('click', () => move(1));
     }
 
-    /* ── AUTOCOMPLETE ─────────────────────── */
-    const suggestions = ['Dili Fashion Hub', 'TechWorld Electronics', 'Glam Beauty Store', 'Casa Decor Dili', 'FreshMart Superstore', 'Timor Gems', 'Sport & Life', 'East Timor Books', 'Souvenir Paradise'];
-    const heroSrc = document.getElementById('heroSrc');
-    const acDrop = document.getElementById('acDrop');
+    /* ── HERO SEARCH + AUTOCOMPLETE ───────── */
+    const heroSrc = $('heroSrc');
+    const acDrop = $('acDrop');
+    const suggestions = STORES.map(s => s.name);
+
+    function showSuggestions(list) {
+      acDrop.innerHTML = list.map(s =>
+        `<button type="button" class="ac-item" data-act="suggest" data-v="${esc(s)}"><i class="fas fa-store" aria-hidden="true"></i>${esc(s)}</button>`).join('');
+      acDrop.classList.toggle('open', list.length > 0);
+    }
     heroSrc.addEventListener('input', function () {
-      const v = this.value.toLowerCase();
-      if (!v) { acDrop.classList.remove('open'); return; }
-      const f = suggestions.filter(s => s.toLowerCase().includes(v));
-      acDrop.innerHTML = f.map(s => `<div class="ac-item" onclick="setSrc('${s}')"><i class="fas fa-store"></i>${s}</div>`).join('');
-      acDrop.classList.toggle('open', f.length > 0);
+      const v = this.value.trim().toLowerCase();
+      showSuggestions(v ? suggestions.filter(s => s.toLowerCase().includes(v)) : []);
     });
     heroSrc.addEventListener('focus', function () {
-      if (!this.value) {
-        acDrop.innerHTML = suggestions.slice(0, 5).map(s => `<div class="ac-item" onclick="setSrc('${s}')"><i class="fas fa-store"></i>${s}</div>`).join('');
-        acDrop.classList.add('open');
-      }
+      if (!this.value) showSuggestions(suggestions.slice(0, 5));
     });
+    heroSrc.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); doSearch(); } });
     document.addEventListener('click', e => { if (!e.target.closest('.search-wrap')) acDrop.classList.remove('open'); });
-    function setSrc(v) { heroSrc.value = v; acDrop.classList.remove('open'); }
-    function doSearch() { acDrop.classList.remove('open'); document.getElementById('popular').scrollIntoView({ behavior: 'smooth' }); }
 
-    /* ── SCROLL OBSERVE ───────────────────── */
-    function observe() {
-      const ob = new IntersectionObserver(es => {
-        es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); ob.unobserve(e.target); } });
-      }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-      document.querySelectorAll('.fu:not(.on)').forEach(el => ob.observe(el));
+    function doSearch() {
+      acDrop.classList.remove('open');
+      popQuery = heroSrc.value;
+      setPopFilter($('catSel').value || 'all', true);
     }
-
-    /* ── MOBILE MENU ── */
-    const tog = document.getElementById('menuToggle'), nav = document.getElementById('navWrapper'), ov = document.getElementById('navOverlay');
-    if (tog) {
-      tog.addEventListener('click', () => { const o = nav.classList.toggle('open'); tog.classList.toggle('open', o); ov.classList.toggle('open', o); document.body.style.overflow = o ? 'hidden' : ''; });
-      ov.addEventListener('click', () => { nav.classList.remove('open'); tog.classList.remove('open'); ov.classList.remove('open'); document.body.style.overflow = ''; });
-    }
+    $('catSel').addEventListener('change', doSearch);
 
     /* ── BACK TO TOP ──────────────────────── */
-    const btt = document.getElementById('btt');
+    const btt = $('btt');
     window.addEventListener('scroll', () => btt.classList.toggle('on', window.scrollY > 400), { passive: true });
-    btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }));
 
-    /* ── PURCHASE COUNTER ANIMATION ──────── */
-    function animatePurchases() {
-      const el = document.getElementById('purchaseCount');
-      if (!el) return;
-      let count = 0;
-      const target = 2500;
-      const obs = new IntersectionObserver(([entry]) => {
-        if (entry.isIntersecting) {
-          const d = 2000, st = performance.now();
-          (function u(now) {
-            const p = Math.min((now - st) / d, 1);
-            count = Math.round(p * target);
-            el.textContent = count.toLocaleString() + '+';
-            if (p < 1) requestAnimationFrame(u);
-          })(st);
-          obs.disconnect();
-        }
-      }, { threshold: 0.5 });
-      obs.observe(el);
-    }
+    /* ── MODAL ────────────────────────────── */
+    const modal = $('commonModal');
+    let lastFocus = null;
+    let pendingOrder = null;   /* what the order form in the modal will send */
 
-    /* ── HEADER SCROLL ── */
-    window.addEventListener('scroll', () => {
-      const hdr = document.getElementById('mainHeader');
-      if (hdr) hdr.classList.toggle('scrolled', scrollY > 40);
-    }, { passive: true });
-
-    /* ── YEAR ─────────────────────────────── */
-    document.getElementById('yr').textContent = new Date().getFullYear();
-
-    /* ── DEAL COUNTDOWN ───────────────────── */
-    function startDealTimers() {
-      const timers = document.querySelectorAll('.deal-timer');
-      timers.forEach(t => {
-        let secs = Math.floor(Math.random() * 36000) + 3600;
-        setInterval(() => {
-          secs--;
-          const h = Math.floor(secs / 3600);
-          const m = Math.floor((secs % 3600) / 60);
-          const s = secs % 60;
-          t.innerHTML = `<i class="fas fa-fire"></i>${h}h ${m}m ${s}s left`;
-        }, 1000);
-      });
-    }
-
-    /* ── SMOOTH SCROLL ────────────────────── */
-    document.querySelectorAll('a[href^="#"]').forEach(a => {
-      a.addEventListener('click', e => {
-        const t = document.querySelector(a.getAttribute('href'));
-        if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
-      });
-    });
-
-    /* ── MODALS & FORMS ───────────────────── */
-    function closeModal(e) {
-      if (e && e.target.id !== 'commonModal') return;
-      document.getElementById('commonModal').classList.remove('open');
-    }
-
-    const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx8VuBmrkDKAvPieeqXtB3Sk9ctbDGVt8HSxoBp9-03ui_V9MXoVuMZ96rlm7ytTdrb/exec';
-
-    async function submitOrderForm(e, dealName) {
-      e.preventDefault();
-      const form = e.target;
-      const btn = form.querySelector('button[type="submit"]');
-      const ogText = btn.innerHTML;
-      btn.innerHTML = '<i class="fas fa-spinner fa-spin" style="margin-right:8px"></i> Sending...';
-      btn.disabled = true;
-
-      const payload = new URLSearchParams({
-        'Timestamp': new Date().toLocaleString('en-GB', { timeZone: 'Africa/Kigali' }),
-        'First Name': form.querySelector('[name="name"]') ? form.querySelector('[name="name"]').value : '',
-        'Last Name': '',
-        'Business Name': dealName,
-        'Sector': 'Deal Order',
-        'Email': form.querySelector('[name="email"]') ? form.querySelector('[name="email"]').value : '',
-        'Phone': "'" + (form.querySelector('[name="phone"]') ? form.querySelector('[name="phone"]').value : ''),
-        'Address': form.querySelector('[name="delivery"]') ? form.querySelector('[name="delivery"]').value : '',
-        'Reason': `Payment: ${form.querySelector('[name="payment"]') ? form.querySelector('[name="payment"]').value : ''} | Delivery: ${form.querySelector('[name="deliveryOpt"]') ? form.querySelector('[name="deliveryOpt"]').value : ''} | Note: ${form.querySelector('[name="note"]') ? form.querySelector('[name="note"]').value : ''}`
-      });
-
-      try {
-        await fetch(GOOGLE_SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: payload.toString() });
-        document.getElementById('modalTitle').innerText = 'Order Placed!';
-        document.getElementById('modalDesc').innerText = 'We have received your order.';
-        document.getElementById('modalBody').innerHTML = `
-          <div style="text-align:center; padding:24px 0;">
-            <div style="font-size:56px; color:var(--green); margin-bottom:14px;"><i class="fas fa-check-circle"></i></div>
-            <h4 style="font-family:var(--font-d); font-size:1.5rem; color:var(--navy); margin-bottom:8px;">Order Successful! 🎉</h4>
-            <p style="font-size:14px; color:var(--gray-600); margin-bottom:20px;">Thank you! The store will contact you shortly to confirm your order and payment.</p>
-            <button class="btn-submit" onclick="closeModal()" style="max-width:200px; margin:0 auto;"><i class="fas fa-store" style="margin-right:8px"></i>Continue Shopping</button>
-          </div>`;
-      } catch (err) {
-        btn.innerHTML = ogText;
-        btn.disabled = false;
-        alert('Error submitting. Please check your connection and try again.');
+    function openModal(title, desc, html) {
+      $('modalTitle').textContent = title;
+      $('modalDesc').textContent = desc;
+      $('modalBody').innerHTML = html;
+      modal.querySelector('.modal-content').scrollTop = 0;
+      if (!modal.classList.contains('open')) {
+        lastFocus = document.activeElement;
+        modal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        setTimeout(() => modal.querySelector('.modal-close').focus(), 60);
       }
     }
 
-    function openDealDetails(dealName) {
-      const deal = DEALS.find(d => d.name === dealName);
-      if (!deal) return;
-      const modal = document.getElementById('commonModal');
-      document.getElementById('modalTitle').innerText = deal.store;
-      document.getElementById('modalDesc').innerText = 'Deal Details';
-      const safeDealName = dealName.replace(/'/g, "&apos;");
-
-      document.getElementById('modalBody').innerHTML = `
-        <div style="position:relative; margin-bottom:16px; border-radius:14px; overflow:hidden;">
-          <img src="${deal.img}" style="width:100%;height:200px;object-fit:cover;display:block;">
-          <div style="position:absolute; top:12px; right:12px; background:var(--red); color:white; padding:6px 14px; border-radius:20px; font-size:13px; font-weight:800;">${deal.disc} OFF</div>
-        </div>
-        <h4 style="font-size:1.25rem; font-weight:800; color:var(--text); margin-bottom:8px;">${deal.name}</h4>
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; background:var(--gray-100); padding:12px 14px; border-radius:10px;">
-          <div>
-            <span style="font-weight:800; font-size:1.3rem; color:var(--red);">${deal.newP}</span>
-            <span style="text-decoration:line-through; color:var(--gray-600); font-size:13px; margin-left:6px;">${deal.oldP}</span>
-          </div>
-          <span style="background:var(--navy); color:var(--gold); padding:5px 12px; border-radius:20px; font-size:12px; font-weight:700;">🏪 ${deal.store}</span>
-        </div>
-        <div style="display:flex; gap:8px; margin-bottom:8px;">
-          <div style="flex:1; background:rgba(16,185,129,0.08); padding:10px; border-radius:8px; text-align:center;">
-            <div style="font-size:11px; color:var(--gray-600); margin-bottom:2px;">Discount</div>
-            <div style="font-weight:800; color:var(--green); font-size:14px;">${deal.disc}</div>
-          </div>
-          <div style="flex:1; background:rgba(26,42,108,0.06); padding:10px; border-radius:8px; text-align:center;">
-            <div style="font-size:11px; color:var(--gray-600); margin-bottom:2px;">You Save</div>
-            <div style="font-weight:800; color:var(--navy); font-size:14px;">💰 Big!</div>
-          </div>
-          <div style="flex:1; background:rgba(178,31,31,0.06); padding:10px; border-radius:8px; text-align:center;">
-            <div style="font-size:11px; color:var(--gray-600); margin-bottom:2px;">Available</div>
-            <div style="font-weight:800; color:var(--red); font-size:14px;">✅ Yes</div>
-          </div>
-        </div>
-        <button class="btn-submit" style="margin-top:12px; background:var(--red);" onclick="closeModal(); setTimeout(()=>openDealModal('${safeDealName}'), 300)">
-          <i class="fas fa-tag" style="margin-right:8px"></i> Order This Deal
-        </button>
-      `;
-      modal.classList.add('open');
+    function closeModal() {
+      if (!modal.classList.contains('open')) return;
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+      pendingOrder = null;
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
     }
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
 
-    function openDealModal(dealName) {
-      const deal = DEALS.find(d => d.name === dealName);
-      const modal = document.getElementById('commonModal');
-      document.getElementById('modalTitle').innerText = 'Place Your Order';
-      document.getElementById('modalDesc').innerText = dealName;
-      const safeDealName = dealName.replace(/'/g, "&apos;");
-
-      const dealPreview = deal ? `
-        <div style="display:flex; gap:10px; align-items:center; background:var(--gray-100); padding:10px 12px; border-radius:10px; margin-bottom:16px;">
-          <img src="${deal.img}" style="width:50px; height:50px; border-radius:8px; object-fit:cover;">
-          <div>
-            <div style="font-size:13px; font-weight:700;">${deal.name}</div>
-            <div style="font-size:12px; color:var(--red); font-weight:800;">${deal.newP} <span style="text-decoration:line-through; color:var(--gray-600); font-weight:400;">${deal.oldP}</span></div>
-          </div>
-          <div style="margin-left:auto; background:var(--red); color:white; padding:4px 10px; border-radius:12px; font-size:11px; font-weight:700;">${deal.disc} OFF</div>
-        </div>` : '';
-
-      document.getElementById('modalBody').innerHTML = `
-        ${dealPreview}
-        <form onsubmit="submitOrderForm(event, '${safeDealName}')">
-          <div class="v-row">
-            <div class="v-fg">
-              <label>Full Name *</label>
-              <input type="text" name="name" required placeholder="John Doe" style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
+    /* ── ORDER FORM (shared by deal, shop and browse orders) ── */
+    function orderFormHTML(buttonLabel) {
+      return `
+        <form class="order-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ofName">Full name *</label>
+              <input class="form-control" id="ofName" name="name" type="text" required autocomplete="name" placeholder="Your name">
             </div>
-            <div class="v-fg">
-              <label>Phone Number *</label>
-              <input type="tel" name="phone" required placeholder="+670..." style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
+            <div class="form-group">
+              <label for="ofPhone">Phone / WhatsApp *</label>
+              <input class="form-control" id="ofPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required minlength="9" maxlength="16" pattern="[+0-9 ]{9,16}" placeholder="078 000 0000" title="Phone number, e.g. 078 000 0000 or +250 78 000 0000">
             </div>
           </div>
-          <div class="v-fg" style="margin-top:10px;">
-            <label>Email Address</label>
-            <input type="email" name="email" placeholder="Optional" style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
+          <div class="form-group">
+            <label for="ofEmail">Email (optional)</label>
+            <input class="form-control" id="ofEmail" name="email" type="email" autocomplete="email" placeholder="you@email.com">
           </div>
-          <div class="v-row" style="margin-top:10px;">
-            <div class="v-fg">
-              <label>Payment Method *</label>
-              <select name="payment" required style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ofPay">How you will pay the shop *</label>
+              <select class="form-control" id="ofPay" name="payment" required>
                 <option value="Cash">Cash</option>
-                <option value="Mobile money/MOMO">Mobile money/MOMO</option>
+                <option value="Mobile Money (MoMo)">Mobile Money (MoMo)</option>
                 <option value="Bank transfer">Bank transfer</option>
               </select>
             </div>
-            <div class="v-fg">
-              <label>Delivery Option *</label>
-              <select name="deliveryOpt" required style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
-                <option value="Delivery">Delivery</option>
-                <option value="Store Pickup">Store Pickup</option>
+            <div class="form-group">
+              <label for="ofGet">Pickup or delivery *</label>
+              <select class="form-control" id="ofGet" name="deliveryOpt" required>
+                <option value="Store pickup">Store pickup</option>
+                <option value="Delivery (if the shop offers it)">Delivery, if the shop offers it</option>
               </select>
             </div>
           </div>
-          <div class="v-fg" style="margin-top:10px;">
-            <label>Delivery Address *</label>
-            <input type="text" name="delivery" required placeholder="Your delivery address" style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
+          <div class="form-group">
+            <label for="ofAddr">Your area / delivery address</label>
+            <input class="form-control" id="ofAddr" name="address" type="text" autocomplete="street-address" placeholder="e.g. Kimironko, KG 11 Ave">
           </div>
-          <div class="v-fg" style="margin-top:10px; margin-bottom:14px;">
-            <label>Special Note (Optional)</label>
-            <textarea name="note" rows="2" placeholder="Any special instructions..." style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;resize:vertical;"></textarea>
+          <div class="form-group">
+            <label for="ofNote">Note (optional)</label>
+            <textarea class="form-control" id="ofNote" name="note" rows="2" placeholder="Size, colour, preferred time…"></textarea>
           </div>
-          <button type="submit" class="btn-submit"><i class="fas fa-paper-plane" style="margin-right:8px"></i> Submit Order</button>
-        </form>
-      `;
-      modal.classList.add('open');
-    }
-
-    /* ── BROWSE PRODUCTS (Popular) ─────────── */
-    let browseCart = [];
-
-    function addToBrowseCart(name, price) {
-      const ex = browseCart.find(i => i.name === name);
-      if (ex) ex.qty++;
-      else browseCart.push({ name, price, qty: 1 });
-      document.getElementById('browseCartCount').textContent = browseCart.reduce((a, i) => a + i.qty, 0);
-      const btn = document.querySelector(`[data-bpname="${CSS.escape(name)}"]`);
-      if (btn) { btn.textContent = '✓ Added'; btn.style.background = 'var(--green)'; setTimeout(() => { btn.textContent = '+ Cart'; btn.style.background = ''; }, 1200); }
-    }
-
-    function openBrowseCheckout(storeName) {
-      if (browseCart.length === 0) return alert('Your cart is empty!');
-      const modal = document.getElementById('commonModal');
-      document.getElementById('modalTitle').innerText = 'Shop Now — ' + storeName;
-      document.getElementById('modalDesc').innerText = 'Review cart & complete your order';
-      const safeStore = storeName.replace(/'/g, "&apos;");
-
-      let cartRows = browseCart.map(i => `
-        <div style="display:flex; justify-content:space-between; font-size:12px; border-bottom:1px solid var(--gray-200); padding:6px 0;">
-          <span>${i.qty}x ${i.name}</span>
-          <span style="font-weight:700;">${i.price}</span>
-        </div>`).join('');
-
-      let totalAmt = browseCart.reduce((sum, i) => sum + parseInt(i.price.replace(/[^0-9]/g, ''), 10) * i.qty, 0).toLocaleString();
-
-      document.getElementById('modalBody').innerHTML = `
-        <div style="background:var(--gray-100); border-radius:10px; padding:12px; margin-bottom:14px;">
-          <h5 style="font-size:13px; font-weight:800; color:var(--navy); margin-bottom:8px;">🛒 Cart Summary</h5>
-          ${cartRows}
-          <div style="display:flex; justify-content:space-between; font-size:14px; font-weight:800; border-top:1px solid var(--gray-300); padding-top:8px; margin-top:6px;">
-            <span>Total</span><span style="color:var(--red);">RWF ${totalAmt}</span>
-          </div>
-        </div>
-        <form onsubmit="submitBrowseOrder(event, '${safeStore}')">
-          <div class="v-row">
-            <div class="v-fg">
-              <label>Full Name *</label>
-              <input type="text" name="name" required style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
-            </div>
-            <div class="v-fg">
-              <label>Phone Number *</label>
-              <input type="tel" name="phone" required style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
-            </div>
-          </div>
-          <div class="v-fg" style="margin-top:10px;">
-            <label>Email (Optional)</label>
-            <input type="email" name="email" style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
-          </div>
-          <div class="v-row" style="margin-top:10px;">
-            <div class="v-fg">
-              <label>Payment Method *</label>
-              <select name="payment" required style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
-                <option value="Cash">Cash</option>
-                <option value="Mobile money/MOMO">Mobile money/MOMO</option>
-                <option value="Bank transfer">Bank transfer</option>
-              </select>
-            </div>
-            <div class="v-fg">
-              <label>Delivery Option *</label>
-              <select name="deliveryOpt" required style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
-                <option value="Delivery">Delivery</option>
-                <option value="Store Pickup">Store Pickup</option>
-              </select>
-            </div>
-          </div>
-          <div class="v-fg" style="margin-top:10px;">
-            <label>Delivery Address *</label>
-            <input type="text" name="delivery" required style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
-          </div>
-          <div class="v-fg" style="margin-top:10px; margin-bottom:14px;">
-            <label>Special Note (Optional)</label>
-            <textarea name="note" rows="2" style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;resize:vertical;"></textarea>
-          </div>
-          <button type="submit" class="btn-submit"><i class="fas fa-check-circle" style="margin-right:8px"></i> Confirm Order</button>
+          <p class="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn-submit"><i class="fas fa-paper-plane" aria-hidden="true"></i>${esc(buttonLabel)}</button>
+          <p class="form-note">You pay the shop directly — Dili-Zone never takes payment online.</p>
         </form>`;
     }
 
-    async function submitBrowseOrder(e, storeName) {
+    $('modalBody').addEventListener('submit', e => {
+      const form = e.target.closest('form.order-form');
+      if (!form) return;
       e.preventDefault();
-      const form = e.target;
+      const o = pendingOrder;
+      if (!o) return;
+      const fd = new FormData(form);
+      const v = n => String(fd.get(n) || '').trim();
       const btn = form.querySelector('button[type="submit"]');
-      const ogText = btn.innerHTML;
-      btn.innerHTML = '<i class="fas fa-spinner fa-spin" style="margin-right:8px"></i> Processing...';
+      const err = form.querySelector('.form-error');
+      const label = btn.innerHTML;
+      const fail = () => {
+        err.textContent = 'We could not send this — please check your internet connection and try again, or message us on WhatsApp.';
+        err.hidden = false;
+        btn.disabled = false;
+        btn.innerHTML = label;
+      };
+      err.hidden = true;
       btn.disabled = true;
-      const items = browseCart.map(i => `${i.qty}x ${i.name} (${i.price})`).join(', ');
-      const total = browseCart.reduce((s, i) => s + parseInt(i.price.replace(/[^0-9]/g, ''), 10) * i.qty, 0).toLocaleString();
-      const payload = new URLSearchParams({
-        'Timestamp': new Date().toLocaleString('en-GB', { timeZone: 'Africa/Kigali' }),
-        'First Name': form.querySelector('[name="name"]').value,
-        'Last Name': '',
-        'Business Name': storeName,
-        'Sector': 'Browse Products Order',
-        'Email': form.querySelector('[name="email"]').value,
-        'Phone': "'" + form.querySelector('[name="phone"]').value,
-        'Address': form.querySelector('[name="delivery"]').value,
-        'Reason': `Items: ${items} | Total: RWF ${total} | Payment: ${form.querySelector('[name="payment"]').value} | Delivery: ${form.querySelector('[name="deliveryOpt"]').value} | Note: ${form.querySelector('[name="note"]').value}`
-      });
-      try {
-        await fetch(GOOGLE_SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: payload.toString() });
-        browseCart = [];
-        document.getElementById('modalTitle').innerText = 'Order Placed!';
-        document.getElementById('modalDesc').innerText = 'Your order has been received.';
-        document.getElementById('modalBody').innerHTML = `
-          <div style="text-align:center; padding:24px 0;">
-            <div style="font-size:56px; color:var(--green); margin-bottom:14px;"><i class="fas fa-check-circle"></i></div>
-            <h4 style="font-family:var(--font-d); font-size:1.5rem; color:var(--navy); margin-bottom:8px;">Order Successful! 🎉</h4>
-            <p style="font-size:14px; color:var(--gray-600); margin-bottom:20px;">The store will contact you shortly to confirm your order and arrange delivery.</p>
-            <button class="btn-submit" onclick="closeModal()" style="max-width:200px; margin:0 auto;"><i class="fas fa-store" style="margin-right:8px"></i>Continue Shopping</button>
-          </div>`;
-      } catch (err) {
-        btn.innerHTML = ogText; btn.disabled = false;
-        alert('Error submitting. Please try again.');
-      }
+      btn.innerHTML = '<i class="fas fa-spinner fa-spin" aria-hidden="true"></i>Sending…';
+      if (!(window.DZ && DZ.send)) { fail(); return; }
+
+      DZ.send({
+        page: 'Shops',
+        'First Name': v('name'),
+        'Phone': "'" + v('phone'),
+        'Email': v('email'),
+        'Business Name': o.store,
+        'Sector': o.sector,
+        'Address': v('address'),
+        'Reason': `${o.reason} | Payment: ${v('payment')} | ${v('deliveryOpt')}` + (v('note') ? ` | Note: ${v('note')}` : '')
+      }).then(() => {
+        if (o.done) o.done();
+        pendingOrder = null;
+        openModal('Request sent', o.store, `
+          <div class="m-success">
+            <div class="m-success-ico"><i class="fas fa-check-circle" aria-hidden="true"></i></div>
+            <h4>Thank you!</h4>
+            <p>We received your request — the business will contact you by phone or WhatsApp.</p>
+            <button type="button" class="btn-submit" data-act="close-modal"><i class="fas fa-store" aria-hidden="true"></i>Continue browsing</button>
+          </div>`);
+      }).catch(fail);
+    });
+
+    /* ── DEAL DETAILS + SINGLE-ITEM ORDER ─── */
+    function openDealDetails(id) {
+      const d = prodById(id);
+      if (!d) return;
+      const s = storeById(d.store);
+      openModal(s.name, 'Deal details', `
+        <div class="m-hero">
+          <img src="${IMG(d.img, 600)}" alt="${esc(d.name)}">
+          <div class="m-badge">${discount(d)}% OFF</div>
+        </div>
+        <h4 class="m-title">${esc(d.name)}</h4>
+        <div class="m-price-row">
+          <div><span class="m-new">${money(d.price)}</span><span class="m-old">${money(d.old)}</span></div>
+          <span class="m-pill">🏪 ${esc(s.name)}</span>
+        </div>
+        <div class="m-stats">
+          <div class="m-stat"><small>Discount</small><b style="color:var(--green)">-${discount(d)}%</b></div>
+          <div class="m-stat"><small>You save</small><b style="color:var(--navy)">${money(d.old - d.price)}</b></div>
+          <div class="m-stat"><small>Shop area</small><b style="color:var(--red)">${esc(s.area)}</b></div>
+        </div>
+        <button type="button" class="btn-submit red" data-act="order" data-id="${d.id}"><i class="fas fa-tag" aria-hidden="true"></i>Order This Deal</button>`);
     }
 
-    function openBrowseProducts(storeName) {
-      browseCart = [];
-      const store = POP_STORES.find(s => s.name === storeName) || FEATURED_STORES.find(s => s.name === storeName);
-      if (!store) return;
-      const modal = document.getElementById('commonModal');
-      document.getElementById('modalTitle').innerText = 'Browse — ' + store.name;
-      document.getElementById('modalDesc').innerText = 'Add products to cart, then Shop Now';
-      const safeStore = storeName.replace(/'/g, "\\'");
+    function openOrderModal(id) {
+      const p = prodById(id);
+      if (!p) return;
+      const s = storeById(p.store);
+      const priceTxt = money(p.price) + (p.old ? ` (was ${money(p.old)}, -${discount(p)}%)` : '');
+      pendingOrder = {
+        store: s.name,
+        sector: 'Deal Order',
+        reason: `${p.deal ? 'Deal' : 'Item'}: ${p.name} — ${priceTxt}`
+      };
+      openModal('Place Your Order', `${p.name} — ${s.name}`, `
+        <div class="m-preview">
+          <img src="${IMG(p.img, 200)}" alt="">
+          <div class="m-preview-txt">
+            <div class="m-preview-name">${esc(p.name)}</div>
+            <div class="m-preview-price">${money(p.price)}${p.old ? ` <span>${money(p.old)}</span>` : ''}</div>
+          </div>
+          ${p.old ? `<div class="m-preview-off">${discount(p)}% OFF</div>` : ''}
+        </div>
+        ${orderFormHTML('Send order request')}`);
+    }
 
-      const allProducts = [
-        { name: 'Fresh Produce Box', price: 'RWF 5,000', img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=300&h=300&fit=crop', tag: 'New' },
-        { name: 'Premium Pack', price: 'RWF 12,000', img: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=300&h=300&fit=crop', tag: 'Hot' },
-        { name: 'Smart Watch Pro', price: 'RWF 45,000', img: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop', tag: 'Sale' },
-        { name: 'Fashion Bundle', price: 'RWF 18,000', img: 'https://images.unsplash.com/photo-1520006403909-838d6b92c22e?w=300&h=300&fit=crop', tag: 'New' },
-        { name: 'Electronics Kit', price: 'RWF 30,000', img: 'https://images.unsplash.com/photo-1498049794561-7780e7231661?w=300&h=300&fit=crop', tag: 'Hot' },
-        { name: 'Beauty Set', price: 'RWF 8,000', img: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=300&h=300&fit=crop', tag: 'Sale' }
-      ];
+    /* ── SHOP MODAL: "Visit Store" (list + tabs) and "Browse Products" (grid) ── */
+    let cart = [];             /* [{ id, qty }] */
+    let shopStore = null;
+    let shopMode = 'store';    /* 'store' | 'browse' */
+    let shopTab = 'all';
 
-      const tagColors = { New: 'var(--green)', Hot: 'var(--red)', Sale: 'var(--navy)' };
+    const cartCount = () => cart.reduce((a, i) => a + i.qty, 0);
+    const cartTotal = () => cart.reduce((a, i) => a + prodById(i.id).price * i.qty, 0);
 
-      const grid = allProducts.map(p => {
-        const safeName = p.name.replace(/"/g, '&quot;');
-        return `
-          <div style="border:1px solid var(--gray-200); border-radius:12px; overflow:hidden; display:flex; flex-direction:column;">
-            <div style="position:relative;">
-              <img src="${p.img}" style="width:100%; height:110px; object-fit:cover; display:block;">
-              <span style="position:absolute;top:8px;left:8px;background:${tagColors[p.tag]};color:white;font-size:10px;font-weight:800;padding:2px 8px;border-radius:10px;">${p.tag}</span>
-            </div>
-            <div style="padding:10px; flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-              <div style="font-size:12px; font-weight:700; margin-bottom:4px;">${p.name}</div>
-              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:6px;">
-                <span style="font-size:12px; color:var(--red); font-weight:800;">${p.price}</span>
-                <button data-bpname="${safeName}" onclick="addToBrowseCart('${safeName}','${p.price}')" style="background:var(--navy);color:white;border:none;border-radius:6px;padding:4px 10px;font-size:11px;font-weight:700;cursor:pointer;">+ Cart</button>
+    function openShop(id, mode) {
+      const s = storeById(id);
+      if (!s) return;
+      shopStore = s; shopMode = mode; shopTab = 'all'; cart = [];
+      renderShop();
+    }
+    const openStoreModal = id => openShop(id, 'store');
+    const openBrowseProducts = id => openShop(id, 'browse');
+
+    function renderShop() {
+      const s = shopStore;
+      const all = productsOf(s);
+      const tabs = [
+        { key: 'all', label: 'All', list: all },
+        { key: 'deal', label: 'Deals', list: all.filter(p => p.deal) },
+        { key: 'new', label: 'New Arrivals', list: all.filter(p => p.isNew) },
+        { key: 'fav', label: 'Favorites', list: all.filter(p => p.fav) }
+      ].filter(t => t.key === 'all' || t.list.length);
+      const list = (tabs.find(t => t.key === shopTab) || tabs[0]).list;
+      const tag = p => p.deal ? `<span class="tile-tag red">-${discount(p)}%</span>` : p.isNew ? '<span class="tile-tag">New</span>' : '';
+      const none = '<p class="m-empty">This shop has not listed products here yet.</p>';
+      let body;
+
+      if (shopMode === 'browse') {
+        body = `
+        <div class="shop-top">
+          <span>${esc(catByKey(s.cat).name)} · ${esc(s.area)} · ${hoursStr(s)}</span>
+          <span class="m-pill light">🛒 Cart: ${cartCount()}</span>
+        </div>
+        ${all.length ? `<div class="shop-grid">${all.map(p => `
+          <div class="shop-tile">
+            <div class="shop-tile-img"><img src="${IMG(p.img, 300)}" alt="${esc(p.name)}" loading="lazy">${tag(p)}</div>
+            <div class="shop-tile-body">
+              <div class="shop-tile-name">${esc(p.name)}</div>
+              <div class="shop-tile-foot">
+                <span>${money(p.price)}</span>
+                <button type="button" data-act="add" data-id="${p.id}" aria-label="Add ${esc(p.name)} to cart">+ Cart</button>
               </div>
             </div>
-          </div>`;
-      }).join('');
-
-      document.getElementById('modalBody').innerHTML = `
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
-          <span style="font-size:13px; color:var(--gray-600);">Select products and add to cart</span>
-          <span style="background:var(--gray-100); padding:5px 12px; border-radius:20px; font-size:12px; font-weight:700;">
-            🛒 Cart: <span id="browseCartCount">0</span>
-          </span>
-        </div>
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; max-height:320px; overflow-y:auto; padding-right:4px; margin-bottom:14px;">
-          ${grid}
-        </div>
-        <button class="btn-submit" style="background:var(--red);" onclick="openBrowseCheckout('${safeStore}')">
-          <i class="fas fa-shopping-bag" style="margin-right:8px"></i> Shop Now
-        </button>`;
-
-      modal.classList.add('open');
-    }
-
-    let currentStoreCart = [];
-    let currentActiveTab = 'New Arrivals';
-
-    function parsePrice(priceStr) {
-      return parseInt(priceStr.replace(/[^0-9]/g, ''), 10) || 0;
-    }
-
-    function getCartTotal() {
-      let total = 0;
-      for (const item of currentStoreCart) {
-        total += parsePrice(item.price) * item.qty;
-      }
-      return total.toLocaleString();
-    }
-
-    function openCheckoutModal(storeName) {
-      if (currentStoreCart.length === 0) return;
-      const modal = document.getElementById('commonModal');
-      document.getElementById('modalTitle').innerText = 'Checkout';
-      document.getElementById('modalDesc').innerText = 'Complete your order from ' + storeName;
-
-      let cartSummary = currentStoreCart.map(item => `
-        <div style="display:flex; justify-content:space-between; font-size:12px; margin-bottom:4px;">
-           <span>${item.qty}x ${item.name}</span>
-           <span style="font-weight:700;">${item.price}</span>
-        </div>
-      `).join('');
-
-      let totalAmt = getCartTotal();
-      const safeStoreName = storeName.replace(/'/g, "&apos;");
-
-      document.getElementById('modalBody').innerHTML = `
-        <div style="background:var(--gray-100); border-radius:10px; padding:12px; margin-bottom:16px;">
-          <h5 style="font-size:13px; font-weight:800; margin-bottom:8px; color:var(--navy);">Order Summary</h5>
-          ${cartSummary}
-          <div style="display:flex; justify-content:space-between; font-size:14px; font-weight:800; border-top:1px solid var(--gray-300); padding-top:8px; margin-top:8px;">
-            <span>Total Amount</span>
-            <span style="color:var(--red);">RWF ${totalAmt}</span>
-          </div>
-        </div>
-        
-        <form onsubmit="submitStoreOrder(event, '${safeStoreName}')">
-          <div class="v-row">
-            <div class="v-fg">
-              <label>Your Name *</label>
-              <input type="text" name="customerName" required style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
-            </div>
-            <div class="v-fg">
-              <label>Phone Number *</label>
-              <input type="tel" name="customerPhone" required style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
-            </div>
-          </div>
-          
-          <div class="v-row">
-            <div class="v-fg">
-              <label>Delivery Option *</label>
-              <select name="deliveryOption" required style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
-                <option value="Delivery">Delivery</option>
-                <option value="Pickup">Store Pickup</option>
-              </select>
-            </div>
-            <div class="v-fg">
-              <label>Payment Method *</label>
-              <select name="paymentOption" required style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
-                <option value="Cash">Cash</option>
-                <option value="Mobile money/MOMO">Mobile money/MOMO</option>
-                <option value="Bank transfer">Bank transfer</option>
-              </select>
-            </div>
-          </div>
-          
-          <div class="v-row">
-            <div class="v-fg">
-              <label>Delivery Location *</label>
-              <input type="text" name="customerLocation" required style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;">
-            </div>
-            <div class="v-fg">
-              <label>Email Address</label>
-              <input type="email" name="customerEmail" style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;" placeholder="Optional">
-            </div>
-          </div>
-          
-          <div class="v-fg" style="margin-bottom:12px;">
-            <label>Order Notes (Optional)</label>
-            <textarea name="orderNote" rows="2" style="width:100%;padding:10px;border:1px solid var(--gray-300);border-radius:8px;font-size:13px;outline:none;resize:vertical;"></textarea>
-          </div>
-
-          <button type="submit" class="btn-submit"><i class="fas fa-check-circle" style="margin-right:8px"></i> Confirm Order</button>
-        </form>
-      `;
-    }
-
-    function renderStoreModalInner(store, tab) {
-      currentActiveTab = tab || 'New Arrivals';
-
-      const tabs = ['New Arrivals', 'Discounts', 'Offers', 'Most Liked'];
-      const tabsHtml = tabs.map(t => `<button type="button" onclick="renderStoreModalInner(FEATURED_STORES.find(s=>s.name==='${store.name}') || POP_STORES.find(s=>s.name==='${store.name}'), '${t}')" style="background:${currentActiveTab === t ? 'var(--navy)' : 'var(--gray-200)'}; color:${currentActiveTab === t ? 'white' : 'var(--text)'}; padding:6px 12px; border-radius:20px; font-size:11px; font-weight:700; border:none; margin-right:8px; cursor:pointer;">${t}</button>`).join('');
-
-      let productsHtml = '';
-      let tabProducts = [];
-      if (tab === 'Discounts') {
-        tabProducts = [
-          { name: store.cat + ' Deal', price: 'RWF 8,000', img: 'https://images.unsplash.com/photo-1520006403909-838d6b92c22e?w=200&h=200&fit=crop' },
-          { name: 'Clearance Item', price: 'RWF 12,000', img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=200&h=200&fit=crop' }
-        ];
-      } else if (tab === 'Offers') {
-        tabProducts = [
-          { name: 'Special Offer Bundle', price: 'RWF 20,000', img: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=200&h=200&fit=crop' }
-        ];
-      } else if (tab === 'Most Liked') {
-        tabProducts = [
-          { name: 'Best Seller 1', price: 'RWF 15,000', img: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200&h=200&fit=crop' },
-          { name: 'Customer Favorite', price: 'RWF 25,000', img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=200&h=200&fit=crop' }
-        ];
+          </div>`).join('')}</div>` : none}`;
       } else {
-        tabProducts = [
-          { name: 'Premium ' + store.cat + ' Item', price: 'RWF 15,000', img: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=200&h=200&fit=crop' },
-          { name: 'Deluxe ' + store.name + ' Product', price: 'RWF 25,000', img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=200&h=200&fit=crop' },
-          { name: 'New ' + store.cat + ' Arrival', price: 'RWF 10,000', img: 'https://images.unsplash.com/photo-1520006403909-838d6b92c22e?w=200&h=200&fit=crop' }
-        ];
+        body = `
+        <div class="shop-banner">
+          <img src="${IMG(s.img, 600)}" alt="">
+          <div class="shop-banner-info">
+            <h4>${esc(s.name)}</h4>
+            <span>${esc(catByKey(s.cat).name)} · ${esc(s.area)} · ${hoursStr(s)}</span>
+          </div>
+        </div>
+        <div class="shop-tabs">${tabs.map(t =>
+          `<button type="button" class="shop-tab ${t.key === shopTab ? 'on' : ''}" data-act="tab" data-tab="${t.key}">${t.label}</button>`).join('')}</div>
+        <div class="vendor-list shop-list">${list.length ? list.map(p => `
+          <div class="vendor-item">
+            <img src="${IMG(p.img, 200)}" alt="" loading="lazy">
+            <div class="vendor-info">
+              <div class="vendor-name">${esc(p.name)}</div>
+              <div class="vendor-meta"><b>${money(p.price)}</b>${p.old ? ` <s>${money(p.old)}</s>` : ''}</div>
+            </div>
+            <button type="button" class="btn-visit" data-act="add" data-id="${p.id}">Add to Cart</button>
+          </div>`).join('') : none}</div>`;
       }
 
-      productsHtml = tabProducts.map((p, i) => {
-        const safeName = p.name.replace(/'/g, "&apos;");
+      const cartHtml = cart.length ? cart.map((item, i) => {
+        const p = prodById(item.id);
         return `
-        <div class="vendor-item" style="border: 1px solid var(--gray-200); padding: 8px; border-radius: 10px; margin-bottom:10px;">
-          <img src="${p.img}" alt="${p.name}" style="width:50px; height:50px; border-radius:8px;">
+          <div class="cart-row">
+            <span>${item.qty}× ${esc(p.name)}</span>
+            <b>${money(p.price * item.qty)}</b>
+            <button type="button" data-act="remove" data-i="${i}" aria-label="Remove ${esc(p.name)} from cart"><i class="fas fa-trash" aria-hidden="true"></i></button>
+          </div>`;
+      }).join('') + `<div class="cart-row total"><span>Total</span><b>${money(cartTotal())}</b></div>`
+        : '<p class="m-empty">Your cart is empty.</p>';
+
+      openModal(shopMode === 'browse' ? 'Browse — ' + s.name : s.name,
+        shopMode === 'browse' ? 'Add products to your cart, then send your order to the shop' : 'Products & current deals', `
+        ${body}
+        <h5 class="cart-h">🛒 Your Cart</h5>
+        <div class="cart-box">${cartHtml}</div>
+        <button type="button" class="btn-submit red" data-act="checkout" ${cart.length ? '' : 'disabled'}><i class="fas fa-shopping-bag" aria-hidden="true"></i>${shopMode === 'browse' ? 'Shop Now' : 'Checkout Now'}</button>`);
+    }
+
+    function addToCart(id) {
+      const ex = cart.find(i => i.id === id);
+      if (ex) ex.qty++; else cart.push({ id, qty: 1 });
+      const keep = modal.querySelector('.modal-content').scrollTop;
+      renderShop();
+      modal.querySelector('.modal-content').scrollTop = keep;
+      toast('Added to cart');
+    }
+
+    function removeFromCart(i) {
+      cart.splice(i, 1);
+      renderShop();
+    }
+
+    function openCheckout() {
+      if (!cart.length || !shopStore) { toast('Your cart is empty', true); return; }
+      const s = shopStore;
+      const items = cart.map(i => { const p = prodById(i.id); return `${i.qty}x ${p.name} (${money(p.price)})`; }).join(', ');
+      pendingOrder = {
+        store: s.name,
+        sector: shopMode === 'browse' ? 'Browse Products Order' : 'Shop Order',
+        reason: `Items: ${items} | Total: ${money(cartTotal())}`,
+        done: () => { cart = []; }
+      };
+      openModal('Checkout', 'Send your order to ' + s.name, `
+        <div class="cart-box">
+          <h5 class="cart-h" style="border:0;padding:0;margin-bottom:8px">Order summary</h5>
+          ${cart.map(i => { const p = prodById(i.id); return `<div class="cart-row"><span>${i.qty}× ${esc(p.name)}</span><b>${money(p.price * i.qty)}</b></div>`; }).join('')}
+          <div class="cart-row total"><span>Total</span><b>${money(cartTotal())}</b></div>
+        </div>
+        ${orderFormHTML('Confirm order request')}
+        <button type="button" class="link-btn m-back" data-act="back-to-shop">← Back to the shop</button>`);
+    }
+
+    /* ── LIST MODALS ──────────────────────── */
+    function productRow(p, act, label) {
+      return `
+        <div class="vendor-item">
+          <img src="${IMG(p.img, 200)}" alt="" loading="lazy">
           <div class="vendor-info">
-            <div class="vendor-name" style="font-size:13px">${p.name}</div>
-            <div style="font-size:12px; color:var(--red);font-weight:800; margin-top:2px;">${p.price}</div>
+            <div class="vendor-cat">${esc(storeById(p.store).name)}</div>
+            <div class="vendor-name">${esc(p.name)}</div>
+            <div class="vendor-meta"><b>${money(p.price)}</b>${p.old ? ` <s>${money(p.old)}</s>` : ''}</div>
           </div>
-          <button class="btn-visit" style="padding:6px 10px;font-size:11px" onclick="addToStoreCart('${safeName}', '${p.price}', '${store.name}')">Add to Cart</button>
-        </div>
-      `}).join('');
-
-      let cartHtml = '';
-      if (currentStoreCart.length === 0) {
-        cartHtml = `<p style="font-size:12px; color:var(--gray-600); text-align:center;">Your cart is empty.</p>`;
-      } else {
-        cartHtml = currentStoreCart.map((item, i) => `
-          <div style="display:flex; justify-content:space-between; align-items:center; font-size:12px; border-bottom:1px solid var(--gray-200); padding:6px 0;">
-             <span>${item.qty}x ${item.name}</span>
-             <span style="font-weight:700;">${item.price}</span>
-             <button type="button" onclick="removeFromStoreCart(${i}, '${store.name}')" style="background:none; border:none; color:var(--red); cursor:pointer;"><i class="fas fa-trash"></i></button>
-          </div>
-        `).join('');
-      }
-
-      document.getElementById('modalBody').innerHTML = `
-        <div style="margin-bottom:16px; border-radius:14px; overflow:hidden; position:relative;">
-          <img src="${store.banner}" style="width:100%;height:140px;object-fit:cover;display:block;">
-          <div style="position:absolute; bottom:0; left:0; right:0; background:linear-gradient(transparent, rgba(0,0,0,0.8)); padding:20px 16px 12px; display:flex; align-items:flex-end; gap:12px;">
-            <img src="${store.logo}" style="width:60px;height:60px;border-radius:10px;object-fit:cover;border:2px solid white;background:white;">
-            <div style="color:white; flex:1;">
-              <h4 style="font-size:1.4rem;font-weight:800;margin-bottom:2px;text-shadow:0 2px 4px rgba(0,0,0,0.5);">${store.name}</h4>
-              <span style="font-size:11px;font-weight:700;display:inline-block;padding:2px 8px;background:var(--red);border-radius:12px;">${store.cat}</span>
-            </div>
-          </div>
-        </div>
-        <div style="margin-bottom:16px; display:flex; gap:8px; overflow-x:auto; padding-bottom:4px;">
-           ${tabsHtml}
-        </div>
-        <div class="store-products" style="margin-bottom:20px; max-height:220px; overflow-y:auto; padding-right:5px;">
-           ${productsHtml}
-        </div>
-        
-        <h5 style="font-size:14px;font-weight:800;margin-bottom:12px;color:var(--navy);border-top:1px solid var(--gray-200);padding-top:16px;">🛒 Your Cart</h5>
-        <div style="background:var(--gray-100); border-radius:10px; padding:12px; margin-bottom:16px; max-height:150px; overflow-y:auto;">
-           ${cartHtml}
-        </div>
-        
-        <button class="btn-submit" onclick="openCheckoutModal('${store.name.replace(/'/g, "\\'")}')" ${currentStoreCart.length === 0 ? 'disabled style="opacity:0.6; cursor:not-allowed;"' : ''}><i class="fas fa-shopping-bag" style="margin-right:8px"></i> Checkout Now</button>
-      `;
-    }
-
-    function addToStoreCart(name, price, storeName) {
-      const existing = currentStoreCart.find(i => i.name === name);
-      if (existing) existing.qty += 1;
-      else currentStoreCart.push({ name, price, qty: 1 });
-
-      const store = FEATURED_STORES.find(s => s.name === storeName) || POP_STORES.find(s => s.name === storeName);
-      if (store) renderStoreModalInner(store, currentActiveTab);
-    }
-
-    function removeFromStoreCart(idx, storeName) {
-      currentStoreCart.splice(idx, 1);
-      const store = FEATURED_STORES.find(s => s.name === storeName) || POP_STORES.find(s => s.name === storeName);
-      if (store) renderStoreModalInner(store, currentActiveTab);
-    }
-
-    async function submitStoreOrder(e, storeName) {
-      e.preventDefault();
-      if (currentStoreCart.length === 0) return alert('Your cart is empty!');
-      const form = e.target;
-      const btn = form.querySelector('button[type="submit"]');
-      const ogText = btn.innerHTML;
-
-      btn.innerHTML = '<i class="fas fa-spinner fa-spin" style="margin-right:8px"></i> Processing...';
-      btn.disabled = true;
-
-      const orderDetails = currentStoreCart.map(item => `${item.qty}x ${item.name} (${item.price})`).join(', ');
-      const totalAmt = getCartTotal();
-      const deliveryOpt = form.querySelector('[name="deliveryOption"]') ? form.querySelector('[name="deliveryOption"]').value : '';
-      const paymentOpt = form.querySelector('[name="paymentOption"]') ? form.querySelector('[name="paymentOption"]').value : '';
-      const location = form.querySelector('[name="customerLocation"]') ? form.querySelector('[name="customerLocation"]').value : '';
-      const note = form.querySelector('[name="orderNote"]') ? form.querySelector('[name="orderNote"]').value : '';
-
-      const fullReason = `Items: ${orderDetails} | Total: RWF ${totalAmt} | Delivery: ${deliveryOpt} | Payment: ${paymentOpt} | Note: ${note}`;
-
-      const payload = new URLSearchParams({
-        'Timestamp': new Date().toLocaleString('en-GB', { timeZone: 'Africa/Kigali' }),
-        'First Name': form.querySelector('[name="customerName"]') ? form.querySelector('[name="customerName"]').value : '',
-        'Last Name': '',
-        'Business Name': storeName,
-        'Sector': 'Shop Order',
-        'Email': form.querySelector('[name="customerEmail"]') ? form.querySelector('[name="customerEmail"]').value : '',
-        'Phone': "'" + (form.querySelector('[name="customerPhone"]') ? form.querySelector('[name="customerPhone"]').value : ''),
-        'Address': location,
-        'Reason': fullReason
-      });
-
-      try {
-        await fetch(
-          'https://script.google.com/macros/s/AKfycbx8VuBmrkDKAvPieeqXtB3Sk9ctbDGVt8HSxoBp9-03ui_V9MXoVuMZ96rlm7ytTdrb/exec',
-          { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: payload.toString() }
-        );
-
-        document.getElementById('modalTitle').innerText = 'Success';
-        document.getElementById('modalDesc').innerText = 'Thank you for your order.';
-        document.getElementById('modalBody').innerHTML = `
-          <div style="text-align:center; padding: 20px 0;">
-             <div style="font-size:50px; color:var(--green); margin-bottom:16px;"><i class="fas fa-check-circle"></i></div>
-             <h4 style="font-family:var(--font-d); font-size:1.5rem; color:var(--navy); margin-bottom:8px;">Order Successful!</h4>
-             <p style="font-size:14px; color:var(--gray-600); margin-bottom:24px;">Your order has been sent. The store will contact you shortly to confirm your delivery and payment.</p>
-             <button class="btn-submit" onclick="closeModal()" style="max-width:200px; margin:0 auto;">Continue Shopping</button>
-          </div>
-        `;
-        currentStoreCart = [];
-      } catch (err) {
-        alert('There was an error submitting your order. Please try again.');
-        if (document.getElementById('modalBody').contains(btn)) {
-          btn.innerHTML = ogText;
-          btn.disabled = false;
-        }
-      }
-    }
-
-    function openStoreModal(storeName) {
-      const store = FEATURED_STORES.find(s => s.name === storeName) || POP_STORES.find(s => s.name === storeName);
-      if (!store) return;
-      currentStoreCart = []; // reset cart for new store
-      const modal = document.getElementById('commonModal');
-      document.getElementById('modalTitle').innerText = store.name;
-      document.getElementById('modalDesc').innerText = 'Shop Varieties & Deals';
-
-      renderStoreModalInner(store, 'New Arrivals');
-
-      modal.classList.add('open');
+          <button type="button" class="btn-visit" data-act="${act}" data-id="${p.id}">${label}</button>
+        </div>`;
     }
 
     function openAllDealsModal() {
-      const modal = document.getElementById('commonModal');
-      document.getElementById('modalTitle').innerText = 'All Available Deals';
-      document.getElementById('modalDesc').innerText = 'Browse all active deals on Dili-Zone.';
-
-      const listHtml = DEALS.map(d => {
-        const safeName = d.name.replace(/'/g, "&apos;");
-        return `
-        <div class="vendor-item">
-          <img src="${d.img}" alt="${d.name}">
-          <div class="vendor-info">
-            <div class="vendor-cat">${d.store}</div>
-            <div class="vendor-name">${d.name}</div>
-            <div style="font-size:12px; color:var(--gray-600); margin-top:2px;">
-              <span style="color:var(--red);font-weight:800">${d.newP}</span> <span style="text-decoration:line-through">${d.oldP}</span>
-            </div>
-          </div>
-          <button class="btn-visit" onclick="closeModal(); setTimeout(()=>openDealDetails('${safeName}'), 300)">View</button>
-        </div>
-      `;
-      }).join('');
-
-      document.getElementById('modalBody').innerHTML = `<div class="vendor-list">${listHtml}</div>`;
-      modal.classList.add('open');
-    }
-
-    window.filterDirectory = function (v) {
-      const q = v.toLowerCase();
-      document.querySelectorAll('#dirList .vendor-item').forEach(el => {
-        const name = el.querySelector('.vendor-name').innerText.toLowerCase();
-        el.style.display = name.includes(q) ? 'flex' : 'none';
-      });
-    };
-
-    function openShopDirectory() {
-      const modal = document.getElementById('commonModal');
-      document.getElementById('modalTitle').innerText = 'Local Shops Directory';
-      document.getElementById('modalDesc').innerText = 'Find and verify all registered local shops.';
-
-      const allShops = [...FEATURED_STORES, ...POP_STORES].filter((v, i, a) => a.findIndex(t => (t.name === v.name)) === i);
-
-      const listHtml = allShops.map(s => {
-        const safeName = s.name.replace(/'/g, "&apos;");
-        return `
-        <div class="vendor-item">
-          <img src="\${s.logo}" alt="\${s.name}">
-          <div class="vendor-info">
-            <div class="vendor-cat" style="color:var(--navy);font-weight:700;font-size:10px;">\${s.cat}</div>
-            <div class="vendor-name" style="font-size:14px; margin:2px 0;">\${s.name}</div>
-            <div style="font-size:12px; color:var(--gray-600);">
-              <i class="fas fa-star" style="color:var(--gold)"></i> \${s.rating || '4.8'} • <i class="fas fa-location-dot" style="margin-left:4px"></i> \${s.dist}
-            </div>
-          </div>
-          <button class="btn-visit" style="padding:8px 14px; background:var(--navy); color:white; border-radius:8px; border:none; cursor:pointer;" onclick="closeModal(); setTimeout(()=>openStoreModal('\${safeName}'), 300)">Visit</button>
-        </div>
-      `;
-      }).join('');
-
-      document.getElementById('modalBody').innerHTML = `
-        <input type="text" placeholder="🔍 Search for a shop..." onkeyup="filterDirectory(this.value)" style="width:100%; padding:12px 14px; border:1.5px solid var(--gray-200); border-radius:10px; margin-bottom:16px; font-size:13px; font-family:var(--font-b); outline:none; transition:border 0.2s;" onfocus="this.style.borderColor='var(--navy)'" onblur="this.style.borderColor='var(--gray-200)'">
-        <div class="vendor-list" id="dirList" style="max-height:300px; overflow-y:auto; padding-right:5px;">
-          \${listHtml}
-        </div>
-      `;
-      modal.classList.add('open');
+      openModal('All Available Deals', 'Every deal currently listed on this page.',
+        `<div class="vendor-list">${DEALS.map(d => productRow(d, 'deal', 'View')).join('')}</div>`);
     }
 
     function openNewArrivals() {
-      const modal = document.getElementById('commonModal');
-      document.getElementById('modalTitle').innerText = 'All New Arrivals';
-      document.getElementById('modalDesc').innerText = 'The latest products from our vendors.';
-
-      const listHtml = NEW_PRODUCTS.map(p => {
-        const dealStr = `New Arrival: ${p.name} at ${p.store}`;
-        const safeName = dealStr.replace(/'/g, "&apos;");
-        return `
-        <div class="vendor-item">
-          <img src="${p.img}" alt="${p.name}">
-          <div class="vendor-info">
-            <div class="vendor-cat">${p.store}</div>
-            <div class="vendor-name">${p.name}</div>
-            <div style="font-size:12px; color:var(--gray-600); margin-top:2px;">
-              <span style="color:var(--navy);font-weight:800">${p.price}</span>
-            </div>
-          </div>
-          <button class="btn-visit" onclick="closeModal(); setTimeout(()=>openDealModal('${safeName}'), 300)" style="width: auto; padding-left:12px; padding-right:12px;">Like/Order</button>
-        </div>
-      `;
-      }).join('');
-
-      document.getElementById('modalBody').innerHTML = `<div class="vendor-list">${listHtml}</div>`;
-      modal.classList.add('open');
+      openModal('All New Arrivals', 'The latest products from shops on Dili-Zone.',
+        `<div class="vendor-list">${NEWS.map(p => productRow(p, 'order', 'Order')).join('')}</div>`);
     }
+
+    function openShopDirectory() {
+      openModal('Local Shops Directory', 'All shops currently listed on this page.', `
+        <label for="dirSearch" class="sr-only">Search for a shop</label>
+        <input type="search" id="dirSearch" class="form-control" placeholder="Search for a shop…" autocomplete="off" style="margin-bottom:16px">
+        <div class="vendor-list" id="dirList">${STORES.map(s => `
+          <div class="vendor-item" data-name="${esc((s.name + ' ' + catByKey(s.cat).name + ' ' + s.area).toLowerCase())}">
+            <img src="${IMG(s.img, 100)}" alt="" loading="lazy">
+            <div class="vendor-info">
+              <div class="vendor-cat">${esc(catByKey(s.cat).name)}</div>
+              <div class="vendor-name">${esc(s.name)}</div>
+              <div class="vendor-meta"><i class="fas fa-location-dot" aria-hidden="true"></i> ${esc(s.area)} · <i class="fas fa-clock" aria-hidden="true"></i> ${hoursStr(s)}</div>
+            </div>
+            <button type="button" class="btn-visit" data-act="store" data-id="${s.id}">Visit</button>
+          </div>`).join('')}
+          <p class="m-empty" id="dirEmpty" hidden>No shop matches that search.</p>
+        </div>`);
+    }
+
+    $('modalBody').addEventListener('input', e => {
+      if (e.target.id !== 'dirSearch') return;
+      const q = e.target.value.trim().toLowerCase();
+      let any = false;
+      document.querySelectorAll('#dirList .vendor-item').forEach(el => {
+        const hit = el.dataset.name.includes(q);
+        el.style.display = hit ? '' : 'none';
+        if (hit) any = true;
+      });
+      const empty = $('dirEmpty');
+      if (empty) empty.hidden = any;
+    });
+
+    /* ── ONE CLICK HANDLER FOR EVERYTHING RENDERED ABOVE ── */
+    document.addEventListener('click', e => {
+      const el = e.target.closest('[data-act]');
+      if (!el) return;
+      const d = el.dataset;
+      switch (d.act) {
+        case 'cat':
+          if (!d.noscroll) { popQuery = ''; heroSrc.value = ''; }
+          setPopFilter(d.cat, !d.noscroll);
+          break;
+        case 'clear-filter': popQuery = ''; heroSrc.value = ''; setPopFilter('all', false); break;
+        case 'slide': goSlide(Number(d.i)); break;
+        case 'store': openStoreModal(d.id); break;
+        case 'browse': openBrowseProducts(d.id); break;
+        case 'deal': openDealDetails(d.id); break;
+        case 'order': openOrderModal(d.id); break;
+        case 'wish': toggleWish(d.id); break;
+        case 'add': addToCart(d.id); break;
+        case 'remove': removeFromCart(Number(d.i)); break;
+        case 'tab': shopTab = d.tab; renderShop(); break;
+        case 'checkout': openCheckout(); break;
+        case 'back-to-shop': pendingOrder = null; if (shopStore) renderShop(); break;
+        case 'suggest': heroSrc.value = d.v; doSearch(); break;
+        case 'close-modal': closeModal(); break;
+      }
+    });
 
     /* ── INIT ─────────────────────────────── */
     document.addEventListener('DOMContentLoaded', () => {
+      renderStats();
       renderCategories();
       renderCarousel();
       renderDeals();
       renderPriceResults('budget');
+      renderChips();
       renderPop();
       renderFavorites();
       renderNew();
-      animatePurchases();
+      document.querySelectorAll('[data-act="wish"]').forEach(wishBtnInner);
       observe();
-      setTimeout(startDealTimers, 500);
+      startAuto();
     });
   </script>
-  <!-- ══════════════════════════════════════
-     VENDOR MODAL
-  ════════════════════════════════════════ -->
-  <div id="vendorModal" class="v-modal-ov">
-    <div class="v-modal-box">
-      <div class="v-modal-head">
-        <button class="v-close" onclick="closeVendorModal()"><i class="fas fa-times"></i></button>
-        <h3>🏪 Become a Vendor</h3>
-        <p>Join Dili-Zone and start reaching thousands of customers today.</p>
-      </div>
-      <div class="v-modal-body">
-        <div id="vSuccess" class="v-success" style="display:none">
-          <div class="vs-icon">✅</div>
-          <h4>Application Received!</h4>
-          <p>Thank you! Our team will review your application and contact you within 24–48 hours.</p>
-          <button class="v-btn-submit" style="max-width:200px;margin:20px auto 0"
-            onclick="closeVendorModal()">Done</button>
-        </div>
-        <form id="vendorForm" onsubmit="submitVendor(event)">
-          <div class="v-row">
-            <div class="v-fg">
-              <label>First Name *</label>
-              <input type="text" name="firstName" required placeholder="e.g. João">
-            </div>
-            <div class="v-fg">
-              <label>Last Name *</label>
-              <input type="text" name="lastName" required placeholder="e.g. Silva">
-            </div>
-          </div>
-          <div class="v-fg">
-            <label>Business / Company Name *</label>
-            <input type="text" name="businessName" required placeholder="e.g. Grill Hub Dili">
-          </div>
-          <div class="v-fg">
-            <label>Business Sector *</label>
-            <select name="sector" required>
-              <option value="">Select your sector</option>
-              <option>Restaurants & Bars</option>
-              <option>Hotels & Accommodation</option>
-              <option>Supermarkets & Grocery</option>
-              <option>Shops & Retail</option>
-              <option>Services</option>
-              <option>Industries & Manufacturing</option>
-              <option>Other</option>
-            </select>
-          </div>
-          <div class="v-row">
-            <div class="v-fg">
-              <label>Email Address *</label>
-              <input type="email" name="email" required placeholder="you@business.com">
-            </div>
-            <div class="v-fg">
-              <label>Phone / WhatsApp *</label>
-              <input type="tel" name="phone" required placeholder="+250 7...">
-            </div>
-          </div>
-          <div class="v-fg">
-            <label>Business Address / Location</label>
-            <input type="text" name="address" placeholder="e.g. Av. Marginal, Dili">
-          </div>
-          <div class="v-fg">
-            <label>Why do you want to join Dili-Zone?</label>
-            <textarea name="reason"
-              placeholder="Tell us about your business and what you'd like to promote..."></textarea>
-          </div>
-          <div id="vStatus" class="v-status"></div>
-          <button type="submit" class="v-btn-submit" id="vSubmitBtn">Submit Application <i
-              class="fas fa-arrow-right"></i></button>
-        </form>
-      </div>
-    </div>
-  </div>
-  <script>
-    /* ── MODAL OPEN / CLOSE ── */
-    function openVendorModal() {
-      document.getElementById('vendorModal').classList.add('open');
-      document.getElementById('vSuccess').style.display = 'none';
-      document.getElementById('vendorForm').style.display = 'block';
-      document.getElementById('vendorForm').reset();
-      const st = document.getElementById('vStatus'); st.style.display = 'none'; st.className = 'v-status';
-      document.body.style.overflow = 'hidden';
-    }
-    function closeVendorModal() {
-      document.getElementById('vendorModal').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-    document.getElementById('vendorModal').addEventListener('click', e => { if (e.target === document.getElementById('vendorModal')) closeVendorModal(); });
-
-    async function submitVendor(e) {
-      e.preventDefault();
-      const fd = new FormData(e.target);
-      const btn = document.getElementById('vSubmitBtn');
-      const st = document.getElementById('vStatus');
-
-      btn.textContent = 'Submitting…'; btn.disabled = true;
-      st.className = 'v-status loading'; st.textContent = 'Sending your application…';
-
-      const payload = new URLSearchParams({
-        'Timestamp': new Date().toLocaleString('en-GB', { timeZone: 'Africa/Kigali' }),
-        'First Name': fd.get('firstName') || '',
-        'Last Name': fd.get('lastName') || '',
-        'Business Name': fd.get('businessName') || '',
-        'Sector': fd.get('sector') || '',
-        'Email': fd.get('email') || '',
-        'Phone': fd.get('phone') || '',
-        'Address': fd.get('address') || '',
-        'Reason': fd.get('reason') || ''
-      });
-
-      try {
-        await fetch(
-          'https://script.google.com/macros/s/AKfycbx8VuBmrkDKAvPieeqXtB3Sk9ctbDGVt8HSxoBp9-03ui_V9MXoVuMZ96rlm7ytTdrb/exec',
-          { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: payload.toString() }
-        );
-        st.style.display = 'none';
-        document.getElementById('vendorForm').style.display = 'none';
-        document.getElementById('vSuccess').style.display = 'block';
-      } catch (err) {
-        st.className = 'v-status error';
-        st.textContent = '⚠️ Connection error. Please check your internet and try again.';
-      } finally {
-        btn.innerHTML = 'Submit Application <i class="fas fa-arrow-right"></i>';
-        btn.disabled = false;
-      }
-    }
-  </script>
+  <script src="js/dz-core.js" defer></script>
 </body>
 
 </html>

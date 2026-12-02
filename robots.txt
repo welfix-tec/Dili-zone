@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard.html
+Disallow: /vendors/
+
+Sitemap: https://www.dilizone.rw/sitemap.xml

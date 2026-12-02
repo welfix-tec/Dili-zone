@@ -6,12 +6,12 @@
   <link rel="shortcut icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Supermarkets – Dili-Zone | Fresh Groceries & Deals</title>
+  <title>Supermarket Deals in Kigali – Dili-Zone</title>
+  <meta name="description" content="Compare grocery deals from supermarkets in Kigali, Rwanda. Send a request on Dili-Zone and the store contacts you by phone or WhatsApp.">
+  <link rel="canonical" href="https://www.dilizone.rw/supermarkets.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <style>
     :root {
@@ -103,295 +103,10 @@
       border-radius: 3px
     }
 
-    /* HEADER */
-    #header {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 900
-    }
-
-    .header-top {
-      background: transparent;
-      padding: 9px 0;
-      border-bottom: none;
-    }
-
-    .ht-inner {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 0 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 12px;
-      color: rgba(255, 255, 255, .65)
-    }
-
-    .ht-inner .left {
-      display: flex;
-      align-items: center;
-      gap: 20px
-    }
-
-    .ht-inner .left span {
-      display: flex;
-      align-items: center;
-      gap: 6px
-    }
-
-    .ht-inner .left i {
-      color: var(--gold);
-      font-size: 11px
-    }
-
-    .ht-inner .right {
-      display: flex;
-      gap: 14px
-    }
-
-    .ht-inner .right a {
-      color: rgba(255, 255, 255, .55);
-      transition: color .2s
-    }
-
-    .ht-inner .right a:hover,
-    .ht-inner .right a.active {
-      color: var(--gold)
-    }
-
-    .header-main {
-      background: transparent;
-      backdrop-filter: blur(20px);
-      border-bottom: none;
-    }
-
-    .hm-inner {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 0 20px;
-      height: 68px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px
-    }
-
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-shrink: 0
-    }
-
-    .logo-mark {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, var(--red), #e83030);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 18px;
-      font-weight: 900;
-      color: white;
-      font-family: var(--font-d);
-      box-shadow: 0 4px 14px rgba(178, 31, 31, .4);
-      letter-spacing: -1px
-    }
-
-    .logo-text .main {
-      font-size: 1.2rem;
-      font-weight: 800;
-      color: white;
-      letter-spacing: -.3px
-    }
-
-    .logo-text .sub {
-      font-size: 9px;
-      font-weight: 500;
-      color: var(--gold);
-      letter-spacing: 3px;
-      text-transform: uppercase
-    }
-
-    nav.main-nav {
-      display: flex;
-      align-items: center;
-      gap: 2px
-    }
-
-    nav.main-nav a {
-      padding: 8px 13px;
-      border-radius: 7px;
-      font-size: 13px;
-      font-weight: 500;
-      color: rgba(255, 255, 255, .7);
-      transition: all .25s var(--ease);
-      white-space: nowrap
-    }
-
-    nav.main-nav a:hover {
-      color: white;
-      background: rgba(255, 255, 255, .08)
-    }
-
-    nav.main-nav a.active {
-      color: white;
-      font-weight: 700;
-      background: linear-gradient(135deg, var(--red), var(--red-lt));
-      box-shadow: 0 4px 14px rgba(178, 31, 31, .4)
-    }
-
-    .header-right {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-shrink: 0
-    }
-
-    .btn-hdr-cta {
-      background: var(--gold);
-      color: var(--navy-dk);
-      padding: 9px 18px;
-      border-radius: 8px;
-      font-size: 12px;
-      font-weight: 700;
-      border: none;
-      transition: all .3s var(--ease)
-    }
-
-    .btn-hdr-cta:hover {
-      background: var(--gold-dk);
-      transform: translateY(-1px)
-    }
-
-    .hamburger {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      background: none;
-      border: none;
-      padding: 5px
-    }
-
-    .hamburger span {
-      width: 22px;
-      height: 2px;
-      background: white;
-      border-radius: 1px;
-      transition: all .3s;
-      display: block
-    }
-
-    .hamburger.open span:nth-child(1) {
-      transform: rotate(45deg) translate(5px, 5px)
-    }
-
-    .hamburger.open span:nth-child(2) {
-      opacity: 0
-    }
-
-    .hamburger.open span:nth-child(3) {
-      transform: rotate(-45deg) translate(5px, -5px)
-    }
-
-    .mob-menu {
-      position: fixed;
-      top: 0;
-      right: -100%;
-      width: min(320px, 85vw);
-      height: 100vh;
-      background: var(--navy-dk);
-      z-index: 800;
-      padding: 90px 24px 40px;
-      transition: right .4s var(--ease);
-      overflow-y: auto;
-      border-left: 1px solid rgba(255, 255, 255, .07)
-    }
-
-    .mob-menu.open {
-      right: 0
-    }
-
-    .mob-menu a {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 13px 14px;
-      border-radius: 10px;
-      font-size: 14px;
-      font-weight: 500;
-      color: rgba(255, 255, 255, .75);
-      transition: all .2s;
-      margin-bottom: 3px
-    }
-
-    .mob-menu a:hover,
-    .mob-menu a.active {
-      background: rgba(255, 255, 255, .08);
-      color: white
-    }
-
-    .mob-menu a.active {
-      background: var(--red)
-    }
-
-    .mob-ov {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, .5);
-      z-index: 799;
-      backdrop-filter: blur(2px)
-    }
-
-    .mob-ov.open {
-      display: block
-    }
-
-    /* BREADCRUMB */
-    .breadcrumb-bar {
-      background: var(--gray-100);
-      padding: 11px 20px;
-      border-bottom: 1px solid var(--gray-200);
-      margin-top: 108px
-    }
-
-    .breadcrumb {
-      max-width: 1200px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 13px;
-      color: var(--gray-400)
-    }
-
-    .breadcrumb a {
-      color: var(--gray-600);
-      transition: color .2s
-    }
-
-    .breadcrumb a:hover {
-      color: var(--navy)
-    }
-
-    .breadcrumb i {
-      font-size: 10px
-    }
-
-    .breadcrumb .current {
-      color: var(--navy);
-      font-weight: 600
-    }
-
-    /* HERO */
+    /* HERO — starts under the fixed shared header (68px) */
     .hero {
       min-height: 560px;
-      padding: calc(80px + 108px) 20px 80px; /* preserve hero spacing while allowing it to extend behind the fixed header */
-      margin-top: -108px; /* lift hero so its background extends behind the fixed header */
+      padding: calc(var(--dz-header-h, 68px) + 56px) 20px 80px;
       position: relative;
       display: flex;
       align-items: center;
@@ -831,27 +546,6 @@
       letter-spacing: .3px
     }
 
-    .deal-timer {
-      position: absolute;
-      bottom: 10px;
-      right: 10px;
-      background: rgba(0, 0, 0, .65);
-      backdrop-filter: blur(6px);
-      color: white;
-      padding: 4px 10px;
-      border-radius: 6px;
-      font-size: 10px;
-      font-weight: 600;
-      display: flex;
-      align-items: center;
-      gap: 5px
-    }
-
-    .deal-timer i {
-      color: var(--gold);
-      font-size: 9px
-    }
-
     .deal-body {
       padding: 16px
     }
@@ -1103,20 +797,11 @@
       color: var(--green)
     }
 
-    .verified-ico {
-      display: inline-flex;
-      width: 16px;
-      height: 16px;
-      background: var(--green);
-      border-radius: 50%;
-      align-items: center;
-      justify-content: center;
-      margin-left: 5px
-    }
-
-    .verified-ico i {
-      font-size: 7px;
-      color: white
+    .pop-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 8px
     }
 
     .pop-body {
@@ -1205,123 +890,7 @@
       box-shadow: 0 4px 14px rgba(16, 185, 129, .4)
     }
 
-    /* FOOTER */
-    footer {
-      background: var(--navy-dk);
-      padding: 60px 20px 0;
-      color: rgba(255, 255, 255, .65)
-    }
-
-    .ft-inner {
-      max-width: 1200px;
-      margin: 0 auto
-    }
-
-    .ft-grid {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr 1fr;
-      gap: 44px;
-      margin-bottom: 48px
-    }
-
-    .ft-logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 14px
-    }
-
-    .ft-desc {
-      font-size: 14px;
-      line-height: 1.72;
-      margin-bottom: 20px;
-      max-width: 255px
-    }
-
-    .soc-links {
-      display: flex;
-      gap: 8px
-    }
-
-    .soc-btn {
-      width: 36px;
-      height: 36px;
-      border-radius: 9px;
-      background: rgba(255, 255, 255, .08);
-      border: 1px solid rgba(255, 255, 255, .1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: rgba(255, 255, 255, .55);
-      font-size: 13px;
-      transition: all .3s var(--ease)
-    }
-
-    .soc-btn:hover {
-      background: var(--red);
-      border-color: var(--red);
-      color: white;
-      transform: translateY(-2px)
-    }
-
-    .ft-col h4 {
-      font-size: 13px;
-      font-weight: 800;
-      color: white;
-      letter-spacing: .8px;
-      text-transform: uppercase;
-      margin-bottom: 16px
-    }
-
-    .ft-col ul li {
-      margin-bottom: 10px
-    }
-
-    .ft-col a {
-      font-size: 14px;
-      color: rgba(255, 255, 255, .5);
-      transition: color .2s
-    }
-
-    .ft-col a:hover {
-      color: var(--gold)
-    }
-
-    .ft-contact {
-      display: flex;
-      align-items: flex-start;
-      gap: 9px;
-      margin-bottom: 12px;
-      font-size: 13px
-    }
-
-    .ft-contact i {
-      color: var(--gold);
-      font-size: 12px;
-      margin-top: 2px;
-      flex-shrink: 0
-    }
-
-    .ft-bot {
-      border-top: 1px solid rgba(255, 255, 255, .07);
-      padding: 20px 0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-size: 13px
-    }
-
-    .ft-bot a {
-      color: rgba(255, 255, 255, .35);
-      transition: color .2s
-    }
-
-    .ft-bot a:hover {
-      color: var(--gold)
-    }
-
+    /* BACK TO TOP */
     #btt {
       position: fixed;
       bottom: 26px;
@@ -1713,7 +1282,7 @@
       position: absolute;
       bottom: 20px;
       left: 24px;
-      right: 180px;
+      right: 24px;
       color: white
     }
 
@@ -1733,22 +1302,6 @@
     }
 
     .sm-meta span {
-      display: flex;
-      align-items: center;
-      gap: 5px
-    }
-
-    .sm-rating-chip {
-      position: absolute;
-      top: 14px;
-      right: 58px;
-      background: rgba(0, 0, 0, .55);
-      backdrop-filter: blur(8px);
-      color: var(--gold);
-      padding: 6px 14px;
-      border-radius: 100px;
-      font-size: 12px;
-      font-weight: 700;
       display: flex;
       align-items: center;
       gap: 5px
@@ -2779,14 +2332,6 @@
 
     /* RESPONSIVE */
     @media(max-width:1100px) {
-      nav.main-nav {
-        display: none
-      }
-
-      .hamburger {
-        display: flex
-      }
-
       .deal-card {
         flex: 0 0 calc(33.333% - 14px)
       }
@@ -2801,10 +2346,6 @@
         grid-template-columns: repeat(2, 1fr)
       }
 
-      .ft-grid {
-        grid-template-columns: 1fr 1fr
-      }
-
       .deal-card {
         flex: 0 0 calc(50% - 10px)
       }
@@ -2815,12 +2356,98 @@
         padding: 44px 14px
       }
 
-      .breadcrumb-bar {
-        margin-top: 90px
+      .hero {
+        min-height: 0;
+        padding: calc(var(--dz-header-h, 68px) + 36px) 14px 56px
       }
 
-      .header-top {
-        display: none
+      .grocery-cat-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px
+      }
+
+      .grocery-cat {
+        padding: 20px 10px
+      }
+
+      .deals-hdr h2 {
+        font-size: 1.5rem
+      }
+
+      .all-deals-panel {
+        padding: 20px 14px
+      }
+
+      /* modals: use the full small screen and keep rows readable */
+      .mov {
+        padding: 8px
+      }
+
+      .ddm-hero {
+        height: 170px
+      }
+
+      .sm-banner {
+        height: 160px
+      }
+
+      .co-hero {
+        height: 130px
+      }
+
+      .sm-banner-info {
+        left: 16px;
+        right: 16px;
+        bottom: 14px
+      }
+
+      .sm-banner-info h2 {
+        font-size: 1.3rem
+      }
+
+      .ddm-body,
+      .co-body {
+        padding: 16px
+      }
+
+      .sm-scroll {
+        padding: 14px
+      }
+
+      .ss {
+        padding: 32px 18px
+      }
+
+      .cir,
+      .co-row {
+        flex-wrap: wrap
+      }
+
+      .cir {
+        padding: 12px
+      }
+
+      .cir-info {
+        flex: 1 1 60%
+      }
+
+      .co-rname {
+        flex: 1 1 60%
+      }
+
+      .cip,
+      .co-rprice {
+        min-width: 0;
+        margin-left: auto
+      }
+
+      .cibtn,
+      .cqbtn,
+      .cidel,
+      .co-rdel,
+      .pqb {
+        width: 34px;
+        height: 34px
       }
 
       .hero-search {
@@ -2844,11 +2471,6 @@
 
       .pop-grid {
         grid-template-columns: 1fr
-      }
-
-      .ft-grid {
-        grid-template-columns: 1fr;
-        gap: 28px
       }
 
       .deal-card {
@@ -2884,269 +2506,100 @@
       }
     }
 
-    /* STANDARDIZED HEADER */
-    header {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 1000;
-      padding: 0 clamp(1.2rem, 4vw, 3rem);
-      height: 72px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      transition: background .4s var(--ease), box-shadow .4s, height .3s;
-      background: rgba(16, 185, 129, 0);
-      box-shadow: 0 2px 16px rgba(16, 185, 129, .18);
-    }
-
-    header.scrolled {
-      background:  rgba(11, 22,64, .97);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      box-shadow: 0 2px 24px rgba(16, 185, 129, .25);
-      height: 62px;
-    }
-
-    .logo-container {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-    }
-
-    .logo-icon {
-      width: 38px;
-      height: 38px;
-      background: var(--gold);
+    /* inline form error + small helpers */
+    .form-err {
+      margin: 0 0 12px;
+      padding: 10px 12px;
       border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Syne', sans-serif;
-      font-weight: 800;
-      font-size: 1.1rem;
-      color: var(--navy);
-      flex-shrink: 0;
-      transition: transform .3s var(--ease-bounce);
+      background: #fdecee;
+      color: #8f1620;
+      font-size: .85rem;
+      font-weight: 600
     }
 
-    .logo-container:hover .logo-icon {
-      transform: rotate(-8deg) scale(1.08);
+    .form-err[hidden] {
+      display: none
     }
 
-    .site-title {
-      font-family: 'Syne', sans-serif;
-      font-size: clamp(1.3rem, 2.5vw, 1.7rem);
-      font-weight: 800;
-      color: white;
-      letter-spacing: -.5px;
+    .form-note {
+      margin-top: 10px;
+      font-size: .78rem;
+      color: var(--gray-600);
+      text-align: center
     }
 
-    .site-title span {
-      color: var(--gold);
+    .ss {
+      overflow-y: auto
     }
 
-    .nav-wrapper {
-      display: flex;
-      align-items: center;
-      gap: 1.5rem;
+    .mbox {
+      max-height: 94dvh
     }
 
-    .navbar {
-      display: flex;
-      gap: .2rem;
-      list-style: none;
-    }
-
-    .navbar a {
-      color: rgba(255, 255, 255, .96);
-      text-decoration: none;
-      font-size: .88rem;
-      font-weight: 600;
-      padding: .45rem .85rem;
-      border-radius: 6px;
-      letter-spacing: .2px;
-      transition: color .2s, background .2s;
-      white-space: nowrap;
-    }
-
-    .navbar a:hover {
-      color: white;
-      background: rgba(255, 255, 255, .12);
-    }
-
-    .nav-cta {
-      background: var(--red) !important;
-      color: white !important;
-      padding: .5rem 1.1rem !important;
-      border-radius: 24px !important;
-      font-weight: 600 !important;
-      font-size: .85rem !important;
-      box-shadow: 0 2px 12px rgba(178, 31, 31, .3);
-      transition: background .2s, transform .2s var(--spring), box-shadow .2s !important;
-    }
-
-    .nav-cta:hover {
-      background: var(--red-lt) !important;
-      transform: translateY(-2px) !important;
-      box-shadow: 0 4px 20px rgba(178, 31, 31, .45) !important;
-    }
-
-    .menu-toggle {
-      z-index: 1000;
-      display: none;
-      background: none;
-      border: none;
-      cursor: pointer;
-      flex-direction: column;
-      gap: 5px;
-      padding: 4px;
-    }
-
-    .menu-toggle span {
-      display: block;
-      width: 24px;
-      height: 2px;
-      background: white;
-      border-radius: 2px;
-      transition: all .3s var(--ease);
-    }
-
-    .menu-toggle.open span:nth-child(1) {
-      transform: translateY(7px) rotate(45deg);
-    }
-
-    .menu-toggle.open span:nth-child(2) {
-      opacity: 0;
-      transform: translateX(-8px);
-    }
-
-    .menu-toggle.open span:nth-child(3) {
-      transform: translateY(-7px) rotate(-45deg);
-    }
-
-    .nav-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, .45);
-      backdrop-filter: blur(2px);
-      z-index: 998;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity .3s ease;
-    }
-
-    .nav-overlay.open {
-      opacity: 1;
-      pointer-events: all;
-    }
-
-    @media(max-width:1100px) {
-      .nav-wrapper {
-        position: fixed;
-        top: 0;
-        right: 0;
-        bottom: 0;
-        width: min(320px, 85vw);
-        background: rgb(16, 185, 129);
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 5rem 1.4rem 2rem;
-        transform: translateX(100%);
-        transition: transform .4s var(--ease);
-        z-index: 999;
-        box-shadow: -8px 0 40px rgba(0, 0, 0, .3);
-      }
-
-      .nav-wrapper.open {
-        transform: translateX(0);
-      }
-
-      .navbar {
-        flex-direction: column;
-        width: 100%;
-        gap: 0;
-      }
-
-      .navbar a {
-        width: 100%;
-        font-size: 1rem;
-        padding: .75rem .5rem;
-        border-radius: 0;
-        border-bottom: 1px solid rgba(255, 255, 255, .08);
-      }
-
-      .menu-toggle {
-        display: flex;
-      }
+    .grocery-cat:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 2px
     }
   </style>
+  <meta name="theme-color" content="#0b1640">
+  <link rel="stylesheet" href="css/dz-core.css">
 </head>
 
 <body>
 
-  <div class="nav-overlay" id="navOverlay"></div>
-
-  <!-- HEADER -->
-  <header id="mainHeader">
-    <a href="index.html" class="logo-container">
-      <div class="logo-icon">DZ</div>
-      <span class="site-title">Dili<span>-Zone</span></span>
+  <!-- dz:header -->
+  <a class="dz-skip" href="#dz-main">Skip to content</a>
+  <div class="dz-nav-overlay" id="dzOverlay"></div>
+  <header class="dz-header" id="dzHeader">
+    <a href="index.html" class="dz-logo" aria-label="Dili-Zone home">
+      <span class="dz-logo-mark" aria-hidden="true">DZ</span>
+      <span class="dz-logo-text">Dili<span>-Zone</span></span>
     </a>
-    <div class="nav-wrapper" id="navWrapper">
-      <nav class="navbar">
+    <div class="dz-nav-wrap" id="dzNav">
+      <nav class="dz-nav" aria-label="Main">
         <a href="index.html">Home</a>
         <a href="Restaurants.html">Restaurants</a>
         <a href="Accomodation.html">Hotels</a>
-        <a href="supermarkets.html" class="active">Supermarkets</a>
+        <a href="supermarkets.html">Supermarkets</a>
         <a href="Services.html">Services</a>
         <a href="industries.html">Industries</a>
         <a href="Shops.html">Shops</a>
-        <a href="#" class="nav-cta" onclick="openVendorModal();return false;">Become a Vendor</a>
+        <a href="#vendor" class="dz-cta" data-dz-vendor>Become a Vendor</a>
       </nav>
     </div>
-    <button class="menu-toggle" id="menuToggle"
-      aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <button type="button" class="dz-burger" id="dzBurger" aria-label="Menu" aria-expanded="false" aria-controls="dzNav"><span></span><span></span><span></span></button>
   </header>
-  <nav class="mob-menu" id="mobMenu">
-    <a href="index.html"><i class="fas fa-home"></i>Home</a><a href="Restaurants.html"><i
-        class="fas fa-utensils"></i>Restaurants</a>
-    <a href="Accomodation.html"><i class="fas fa-bed"></i>Hotels</a><a href="supermarkets.html" class="active"><i
-        class="fas fa-shopping-basket"></i>Supermarkets</a>
-    <a href="Services.html"><i class="fas fa-concierge-bell"></i>Services</a><a href="industries.html"><i
-        class="fas fa-industry"></i>Industries</a><a href="Shops.html"><i class="fas fa-store"></i>Shops</a>
-  </nav>
-  <div class="mob-ov" id="mobOv"></div>
+  <span id="dz-main"></span>
+  <!-- /dz:header -->
 
   <!-- HERO -->
   <section class="hero">
     <div class="hero-bg"></div>
     <div class="hero-content">
-      <div class="hero-badge"><i class="fas fa-leaf"></i> Fresh &amp; Daily Groceries</div>
-      <h1>Citywide <span>Supermarket</span> Deals</h1>
-      <p>Discover fresh produce, household essentials, and daily discounts at top supermarkets near you</p>
-      <div class="hero-search">
-        <div class="hs-cat"><i class="fas fa-tags"></i><select id="catSel">
-            <option>All Aisles</option>
+      <div class="hero-badge"><i class="fas fa-leaf" aria-hidden="true"></i> Fresh &amp; Daily Groceries</div>
+      <h1>Kigali <span>Supermarket</span> Deals</h1>
+      <p>Discover fresh produce, household essentials and discounts at supermarkets across Kigali</p>
+      <div class="hero-search" role="search">
+        <div class="hs-cat"><i class="fas fa-tags" aria-hidden="true"></i><select id="catSel" aria-label="Aisle">
+            <option value="">All Aisles</option>
             <option>Fresh Produce</option>
-            <option>Meat &amp; Seafood</option>
             <option>Dairy &amp; Eggs</option>
             <option>Bakery</option>
             <option>Household</option>
             <option>Beverages</option>
+            <option>Pantry</option>
           </select></div>
-        <div class="hs-input"><i class="fas fa-search"></i><input type="text"
-            placeholder="Search groceries, brands, deals…" id="heroSrc" autocomplete="off"></div>
-        <button class="hs-btn" onclick="doSearch()">Search</button>
+        <div class="hs-input"><i class="fas fa-search" aria-hidden="true"></i><input type="search"
+            placeholder="Search groceries, stores, deals..." id="heroSrc" autocomplete="off"
+            aria-label="Search groceries, stores and deals"></div>
+        <button type="button" class="hs-btn" onclick="doSearch()">Search</button>
       </div>
       <div class="hero-stats">
-        <div class="hs-stat"><strong>15+</strong><span>Supermarkets</span></div>
+        <div class="hs-stat"><strong id="statStores">3</strong><span>Supermarkets</span></div>
         <div class="hdiv"></div>
-        <div class="hs-stat"><strong>Daily</strong><span>Fresh Deals</span></div>
+        <div class="hs-stat"><strong id="statDeals">8</strong><span>Current Deals</span></div>
         <div class="hdiv"></div>
-        <div class="hs-stat"><strong style="color:var(--green)">Up to 40%</strong><span>Discounts</span></div>
+        <div class="hs-stat"><strong id="statMax" style="color:var(--green)">Up to 32%</strong><span>Discounts</span></div>
       </div>
     </div>
   </section>
@@ -3163,37 +2616,32 @@
         <div class="grocery-cat active" data-category="all">
           <div class="g-cat-icon"><i class="fas fa-th-large"></i></div>
           <div class="g-cat-name">View All</div>
-          <div class="g-cat-count">All Vendors</div>
+          <div class="g-cat-count">All stores</div>
         </div>
         <div class="grocery-cat" data-category="Fresh Produce">
           <div class="g-cat-icon"><i class="fas fa-apple-alt"></i></div>
           <div class="g-cat-name">Fresh Produce</div>
-          <div class="g-cat-count">120+ Deals</div>
-        </div>
-        <div class="grocery-cat" data-category="Meat & Seafood">
-          <div class="g-cat-icon"><i class="fas fa-drumstick-bite"></i></div>
-          <div class="g-cat-name">Meat &amp; Seafood</div>
-          <div class="g-cat-count">45+ Deals</div>
+          <div class="g-cat-count">Browse stores</div>
         </div>
         <div class="grocery-cat" data-category="Dairy & Eggs">
           <div class="g-cat-icon"><i class="fas fa-cheese"></i></div>
           <div class="g-cat-name">Dairy &amp; Eggs</div>
-          <div class="g-cat-count">80+ Deals</div>
+          <div class="g-cat-count">Browse stores</div>
         </div>
         <div class="grocery-cat" data-category="Bakery">
           <div class="g-cat-icon"><i class="fas fa-bread-slice"></i></div>
           <div class="g-cat-name">Bakery</div>
-          <div class="g-cat-count">30+ Deals</div>
+          <div class="g-cat-count">Browse stores</div>
         </div>
         <div class="grocery-cat" data-category="Beverages">
           <div class="g-cat-icon"><i class="fas fa-wine-bottle"></i></div>
           <div class="g-cat-name">Beverages</div>
-          <div class="g-cat-count">150+ Deals</div>
+          <div class="g-cat-count">Browse stores</div>
         </div>
         <div class="grocery-cat" data-category="Household">
           <div class="g-cat-icon"><i class="fas fa-soap"></i></div>
           <div class="g-cat-name">Household</div>
-          <div class="g-cat-count">90+ Deals</div>
+          <div class="g-cat-count">Browse stores</div>
         </div>
       </div>
     </div>
@@ -3203,25 +2651,28 @@
   <section class="sec" style="background:white" id="dealsSection">
     <div class="con-wide">
       <div class="deals-hdr fu">
-        <h2>🔥 Hot Grocery Deals Today</h2>
-        <button class="btn-view-all" id="viewAllBtn" onclick="toggleAllDeals()">View all deals <i
-            class="fas fa-arrow-right"></i></button>
+        <h2>🔥 Hot Grocery Deals</h2>
+        <button type="button" class="btn-view-all" id="viewAllBtn" onclick="toggleAllDeals()">View all deals <i
+            class="fas fa-arrow-right" aria-hidden="true"></i></button>
       </div>
       <div class="fu d1">
         <div class="carousel-outer">
           <div class="carousel-track" id="dealsTrack"></div>
         </div>
         <div class="car-nav">
-          <button class="car-arrow" id="carPrev"><i class="fas fa-chevron-left"></i></button>
+          <button type="button" class="car-arrow" id="carPrev" aria-label="Previous deals"><i
+              class="fas fa-chevron-left" aria-hidden="true"></i></button>
           <div class="car-dots" id="carDots"></div>
-          <button class="car-arrow" id="carNext"><i class="fas fa-chevron-right"></i></button>
+          <button type="button" class="car-arrow" id="carNext" aria-label="Next deals"><i
+              class="fas fa-chevron-right" aria-hidden="true"></i></button>
         </div>
       </div>
       <!-- Expanded all deals -->
       <div class="all-deals-panel" id="allDealsPanel">
         <div class="adp-header">
-          <h3>All Grocery Deals</h3>
-          <button class="adp-close" onclick="toggleAllDeals()"><i class="fas fa-times"></i> Close</button>
+          <h3 id="adpTitle">All Grocery Deals</h3>
+          <button type="button" class="adp-close" onclick="toggleAllDeals()"><i class="fas fa-times"
+              aria-hidden="true"></i> Close</button>
         </div>
         <div class="all-deals-grid" id="allDealsGrid"></div>
       </div>
@@ -3234,64 +2685,64 @@
       <div class="sec-hd fu">
         <div class="sec-lbl">Directory</div>
         <h2 class="sec-ttl">Top Local <span>Supermarkets</span></h2>
-        <p class="sec-sub">The most trusted and highly rated supermarkets operating near you.</p>
+        <p class="sec-sub">Browse supermarkets in Kigali and request their current offers.</p>
       </div>
       <div class="pop-grid fu d2" id="vendorGrid">
-        <div class="pop-card smarket-card" data-categories="Fresh Produce,Meat & Seafood,Beverages,Household">
+        <div class="pop-card smarket-card" data-store="Simba Supermarket"
+          data-categories="Fresh Produce,Dairy & Eggs,Bakery,Beverages,Household,Pantry">
           <div class="pop-banner"><img src="https://images.unsplash.com/photo-1534723452862-4c874018d66d?w=800&q=80"
-              alt="Simba">
+              alt="Inside Simba Supermarket" loading="lazy">
             <div class="pop-logo-wrap">
-              <div class="pop-logo"><i class="fas fa-shopping-basket"></i></div>
+              <div class="pop-logo"><img src="images/simba%20logo.png" alt="" loading="lazy"></div>
             </div>
           </div>
           <div class="pop-body">
-            <div class="pop-name">Simba Supermarket<span class="verified-ico"><i class="fas fa-check"></i></span></div>
-            <p class="pop-desc">Kigali's leading supermarket chain — wide variety of local and imported groceries,
-              electronics, and household items.</p>
-            <div class="pop-meta"><span class="pop-meta-item"><i class="fas fa-map-marker-alt"></i>Gishushu,
-                Kigali</span><span class="pop-meta-item"><span class="open-tag">Open</span> until 10 PM</span><span
-                class="pop-meta-item"><i class="fas fa-star" style="color:var(--gold)"></i>4.8</span></div>
-            <div class="pop-foot"><span class="delivery-tag"><i class="fas fa-motorcycle"></i>Delivery
-                Available</span><button class="btn-browse" onclick="openStoreModal('Simba Supermarket')">View
+            <div class="pop-name">Simba Supermarket</div>
+            <p class="pop-desc">A well-known Kigali supermarket chain — local and imported groceries, electronics
+              and household items.</p>
+            <div class="pop-meta"><span class="pop-meta-item"><i class="fas fa-map-marker-alt"
+                  aria-hidden="true"></i>Gishushu, Kigali</span><span class="pop-meta-item"><i class="fas fa-clock"
+                  aria-hidden="true"></i>Daily until 10 PM</span></div>
+            <div class="pop-foot"><span class="delivery-tag"><i class="fas fa-motorcycle" aria-hidden="true"></i>Delivery
+                Available</span><button type="button" class="btn-browse" data-open-store="Simba Supermarket">View
                 Store</button></div>
           </div>
         </div>
-        <div class="pop-card smarket-card" data-categories="Fresh Produce,Dairy & Eggs,Bakery,Beverages">
-          <div class="pop-banner"><img src="https://images.unsplash.com/photo-1541334969287-202a0b16f2cc?w=800&q=80"
-              alt="Sawa Citi">
+        <div class="pop-card smarket-card" data-store="Sawa Citi Supermarket"
+          data-categories="Fresh Produce,Dairy & Eggs,Bakery,Beverages,Pantry">
+          <div class="pop-banner"><img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=800&q=80"
+              alt="Inside Sawa Citi Supermarket" loading="lazy">
             <div class="pop-logo-wrap">
-              <div class="pop-logo"><i class="fas fa-cart-arrow-down"></i></div>
+              <div class="pop-logo"><img src="images/sawa%20logo.png" alt="" loading="lazy"></div>
             </div>
           </div>
           <div class="pop-body">
-            <div class="pop-name">Sawa Citi Supermarket<span class="verified-ico"><i class="fas fa-check"></i></span>
-            </div>
-            <p class="pop-desc">Renowned for excellent fresh produce, bakery, and premium quality imported goods.
-              Perfect for everyday shopping.</p>
-            <div class="pop-meta"><span class="pop-meta-item"><i class="fas fa-map-marker-alt"></i>Remera,
-                Kigali</span><span class="pop-meta-item"><span class="open-tag">Open</span> 24 Hours</span><span
-                class="pop-meta-item"><i class="fas fa-star" style="color:var(--gold)"></i>4.7</span></div>
-            <div class="pop-foot"><span class="delivery-tag"><i class="fas fa-motorcycle"></i>Delivery
-                Available</span><button class="btn-browse" onclick="openStoreModal('Sawa Citi Supermarket')">View
+            <div class="pop-name">Sawa Citi Supermarket</div>
+            <p class="pop-desc">Fresh produce, bakery and imported goods for everyday shopping.</p>
+            <div class="pop-meta"><span class="pop-meta-item"><i class="fas fa-map-marker-alt"
+                  aria-hidden="true"></i>Remera, Kigali</span><span class="pop-meta-item"><i class="fas fa-clock"
+                  aria-hidden="true"></i>Open 24 hours</span></div>
+            <div class="pop-foot"><span class="delivery-tag"><i class="fas fa-motorcycle" aria-hidden="true"></i>Delivery
+                Available</span><button type="button" class="btn-browse" data-open-store="Sawa Citi Supermarket">View
                 Store</button></div>
           </div>
         </div>
-        <div class="pop-card smarket-card" data-categories="Fresh Produce,Bakery,Household">
+        <div class="pop-card smarket-card" data-store="Woodlands Supermarket"
+          data-categories="Fresh Produce,Dairy & Eggs,Bakery,Beverages,Household">
           <div class="pop-banner"><img src="https://images.unsplash.com/photo-1533900298318-6b8da08a523e?w=800&q=80"
-              alt="Woodlands">
+              alt="Inside Woodlands Supermarket" loading="lazy">
             <div class="pop-logo-wrap">
-              <div class="pop-logo"><i class="fas fa-carrot"></i></div>
+              <div class="pop-logo"><i class="fas fa-carrot" aria-hidden="true"></i></div>
             </div>
           </div>
           <div class="pop-body">
             <div class="pop-name">Woodlands Supermarket</div>
-            <p class="pop-desc">Extensive selection of groceries and fresh deli items with excellent customer service
-              and fair prices.</p>
-            <div class="pop-meta"><span class="pop-meta-item"><i class="fas fa-map-marker-alt"></i>Nyarutarama,
-                Kigali</span><span class="pop-meta-item"><span class="open-tag">Open</span> until 9 PM</span><span
-                class="pop-meta-item"><i class="fas fa-star" style="color:var(--gold)"></i>4.5</span></div>
-            <div class="pop-foot"><span class="delivery-tag"><i class="fas fa-motorcycle"></i>In-Store
-                Pickup</span><button class="btn-browse" onclick="openStoreModal('Woodlands Supermarket')">View
+            <p class="pop-desc">Groceries, fresh bakery and deli items at fair prices.</p>
+            <div class="pop-meta"><span class="pop-meta-item"><i class="fas fa-map-marker-alt"
+                  aria-hidden="true"></i>Nyarutarama, Kigali</span><span class="pop-meta-item"><i class="fas fa-clock"
+                  aria-hidden="true"></i>Daily until 9 PM</span></div>
+            <div class="pop-foot"><span class="delivery-tag"><i class="fas fa-store" aria-hidden="true"></i>In-Store
+                Pickup</span><button type="button" class="btn-browse" data-open-store="Woodlands Supermarket">View
                 Store</button></div>
           </div>
         </div>
@@ -3300,74 +2751,74 @@
   </section>
 
   <!-- FOOTER -->
-  <footer>
-    <div class="ft-inner">
-      <div class="ft-grid">
-        <div>
-          <div class="ft-logo">
-            <div class="logo-mark">D</div>
-            <div class="logo-text">
-              <div class="main">Dili-Zone</div>
-              <div class="sub">Your City Guide</div>
-            </div>
-          </div>
-          <p class="ft-desc">Dili's premier business directory. Connecting locals with the best stores since 2025.</p>
-          <div class="soc-links"><a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a><a href="#"
-              class="soc-btn"><i class="fab fa-instagram"></i></a><a href="#" class="soc-btn"><i
-                class="fab fa-twitter"></i></a><a href="#" class="soc-btn"><i class="fab fa-whatsapp"></i></a></div>
-        </div>
-        <div class="ft-col">
-          <h4>Discover</h4>
-          <ul>
-            <li><a href="supermarkets.html">Supermarkets</a></li>
-            <li><a href="Restaurants.html">Restaurants</a></li>
-            <li><a href="Accomodation.html">Hotels</a></li>
-            <li><a href="industries.html">Industries</a></li>
-            <li><a href="Shops.html">Shops</a></li>
-          </ul>
-        </div>
-        <div class="ft-col">
-          <h4>Quick Links</h4>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="#" onclick="openVendorModal();return false">List Your Store</a></li>
-            <li><a href="#">Careers</a></li>
-            <li><a href="#">About</a></li>
-          </ul>
-        </div>
-        <div class="ft-col">
-          <h4>Contact</h4>
-          <div class="ft-contact"><i class="fas fa-map-marker-alt"></i><span>Kigali-Gasabo-Rwanda</span></div>
-          <div class="ft-contact"><i class="fas fa-phone"></i><span>+250780491405</span></div>
-          <div class="ft-contact"><i class="fas fa-envelope"></i><span>info&#64;dilizone.com</span></div>
-          <div class="ft-contact"><i class="fas fa-clock"></i><span>Mon–Fri: 8am–6pm</span></div>
-        </div>
+  <!-- dz:footer -->
+  <footer class="dz-footer">
+    <div class="dz-footer-grid">
+      <div class="dz-footer-brand">
+        <a href="index.html" class="dz-logo" aria-label="Dili-Zone home">
+          <span class="dz-logo-mark" aria-hidden="true">DZ</span>
+          <span class="dz-logo-text">Dili<span>-Zone</span></span>
+        </a>
+        <p class="dz-footer-about">One place to find the best deals and promotions from businesses across Kigali, Rwanda.</p>
+        <a class="dz-wa" href="https://wa.me/250787011730" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp</a>
       </div>
-      <div class="ft-bot">
-        <p>© <span id="yr"></span> Dili-Zone. All rights reserved.</p>
-        <div style="display:flex;gap:18px"><a href="#">Privacy</a><a href="#">Terms</a></div>
+      <nav aria-label="Explore">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="Restaurants.html">Restaurants &amp; Bars</a></li>
+          <li><a href="Accomodation.html">Hotels &amp; Stays</a></li>
+          <li><a href="supermarkets.html">Supermarkets</a></li>
+          <li><a href="Services.html">Services</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="Shops.html">Shops</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Company">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="index.html#why">About Dili-Zone</a></li>
+          <li><a href="index.html#how">How it works</a></li>
+          <li><a href="#vendor" data-dz-vendor>Become a Vendor</a></li>
+          <li><a href="https://wa.me/250787011730" target="_blank" rel="noopener">Advertise with us</a></li>
+        </ul>
+      </nav>
+      <div class="dz-footer-contact">
+        <h2>Contact</h2>
+        <div class="dz-contact">
+          <a href="tel:+250787011730"><i class="fas fa-phone" aria-hidden="true"></i><span>+250 787 011 730</span></a>
+          <a href="mailto:dilizone@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i><span>dilizone@gmail.com</span></a>
+          <div><i class="fas fa-location-dot" aria-hidden="true"></i><span>Kigali, Rwanda</span></div>
+          <div><i class="fas fa-clock" aria-hidden="true"></i><span>Mon–Sat, 8am – 6pm</span></div>
+        </div>
       </div>
     </div>
+    <div class="dz-footer-bottom">
+      <p>© <span data-dz-year>2026</span> Dili-Zone. All rights reserved.</p>
+      <p>Made in Kigali, Rwanda</p>
+    </div>
   </footer>
-  <button id="btt"><i class="fas fa-chevron-up"></i></button>
+  <!-- /dz:footer -->
+  <button type="button" id="btt" aria-label="Back to top"><i class="fas fa-chevron-up" aria-hidden="true"></i></button>
 
   <!-- ════ DEAL REQUEST MODAL ════ -->
-  <div class="mov" id="dealModal">
+  <div class="mov" id="dealModal" role="dialog" aria-modal="true" aria-labelledby="ddm-title">
     <div class="mbox">
-      <button class="mclose" onclick="closeModal('dealModal')"><i class="fas fa-times"></i></button>
-      <div class="ddm-hero"><img id="ddm-img" src="" alt="">
+      <button type="button" class="mclose" aria-label="Close" onclick="closeModal('dealModal')"><i
+          class="fas fa-times" aria-hidden="true"></i></button>
+      <div class="ddm-hero"><img id="ddm-img" alt="">
         <div class="ddm-hero-grad"></div>
         <div class="ddm-hero-badge" id="ddm-disc"></div>
-        <div class="ddm-hero-store"><i class="fas fa-store"></i><span id="ddm-store-chip"></span></div>
+        <div class="ddm-hero-store"><i class="fas fa-store" aria-hidden="true"></i><span id="ddm-store-chip"></span></div>
       </div>
       <div class="ss" id="dealSS">
-        <div class="ss-icon"><i class="fas fa-check"></i></div>
-        <h3>Request Sent!</h3>
-        <p>The supermarket will contact you shortly to confirm.</p>
+        <div class="ss-icon"><i class="fas fa-check" aria-hidden="true"></i></div>
+        <h3>Request received</h3>
+        <p>We received your request — the supermarket will contact you by phone or WhatsApp.</p>
         <div class="ss-checks">
-          <div><i class="fas fa-check-circle"></i>Confirmation sent to your email</div>
-          <div><i class="fas fa-check-circle"></i>Response within 1–2 hours</div>
-        </div><button class="btn-main" onclick="closeModal('dealModal')"><i class="fas fa-check"></i>Done</button>
+          <div><i class="fas fa-check-circle" aria-hidden="true"></i>The store confirms price and availability with you</div>
+          <div><i class="fas fa-check-circle" aria-hidden="true"></i>You pay the supermarket directly — nothing is paid online</div>
+        </div><button type="button" class="btn-main" onclick="closeModal('dealModal')"><i class="fas fa-check"
+            aria-hidden="true"></i>Done</button>
       </div>
       <div class="ddm-body" id="dealFW">
         <div class="ddm-title" id="ddm-title"></div>
@@ -3380,66 +2831,76 @@
         <div class="flabel"><i class="fas fa-clipboard-list"></i>Your Request Details</div>
         <form id="dealForm" onsubmit="submitDeal(event)">
           <div class="frow">
-            <div class="fg"><label>Full Name *</label><input type="text" name="customerName" required
-                placeholder="Jean Claude"></div>
-            <div class="fg"><label>Phone *</label><input type="tel" name="customerPhone" required placeholder="078...">
+            <div class="fg"><label for="df-name">Full Name *</label><input type="text" id="df-name" name="customerName"
+                required autocomplete="name" placeholder="Jean Claude"></div>
+            <div class="fg"><label for="df-phone">Phone / WhatsApp *</label><input type="tel" id="df-phone"
+                name="customerPhone" required inputmode="tel" autocomplete="tel" pattern="[+0-9 ]{9,16}"
+                maxlength="16" placeholder="078 000 0000"
+                title="Phone number, e.g. 078 000 0000 or +250 78 000 0000">
             </div>
           </div>
-          <div class="fg"><label>Email *</label><input type="email" name="customerEmail" required
-              placeholder="you&#64;example.com"></div>
-          <div class="fg"><label>Supermarket</label><input type="text" id="ddm-store-input" name="supermarketName"
-              readonly></div>
-          <div class="fg"><label>Delivery Address *</label><input type="text" name="deliveryAddress" required
-              placeholder="e.g. Remera, KN 5 Rd"></div>
+          <div class="fg"><label for="df-email">Email (optional)</label><input type="email" id="df-email"
+              name="customerEmail" autocomplete="email" placeholder="you&#64;example.com"></div>
+          <div class="fg"><label for="ddm-store-input">Supermarket</label><input type="text" id="ddm-store-input"
+              name="supermarketName" readonly></div>
+          <div class="fg"><label for="df-addr">Delivery Address / Area *</label><input type="text" id="df-addr"
+              name="deliveryAddress" required placeholder="e.g. Remera, KN 5 Rd"></div>
           <div class="frow">
-            <div class="fg"><label>Delivery Option *</label><select name="deliveryOption" required>
-                <option value="">Select…</option>
-                <option>🏠 Home Delivery</option>
-                <option>🏪 In-Store Pickup</option>
+            <div class="fg"><label for="df-del">Delivery Option *</label><select id="df-del" name="deliveryOption"
+                required>
+                <option value="">Select...</option>
+                <option value="Home Delivery">🏠 Home Delivery (by the store)</option>
+                <option value="In-Store Pickup">🏪 In-Store Pickup</option>
               </select></div>
-            <div class="fg"><label>Payment Method *</label><select name="paymentMethod" required>
-                <option value="">Select…</option>
-                <option>📱 Mobile Money (MoMo)</option>
-                <option>💵 Cash on Delivery</option>
-                <option>🏦 Bank Transfer</option>
+            <div class="fg"><label for="df-pay">Preferred Payment *</label><select id="df-pay" name="paymentMethod"
+                required>
+                <option value="">Select...</option>
+                <option value="Mobile Money (MoMo)">📱 Mobile Money (MoMo)</option>
+                <option value="Cash">💵 Cash</option>
+                <option value="Bank Transfer">🏦 Bank Transfer</option>
               </select></div>
           </div>
-          <div class="fg"><label>Notes</label><textarea name="specialNotes"
-              placeholder="Quantity, preferred time…"></textarea></div>
+          <div class="fg"><label for="df-notes">Notes</label><textarea id="df-notes" name="specialNotes"
+              placeholder="Quantity, preferred time..."></textarea></div>
           <input type="hidden" name="dealItem" id="ddm-item-h">
           <input type="hidden" name="dealDiscount" id="ddm-disc-h">
           <input type="hidden" name="page" value="Supermarkets-DealRequest">
-          <button type="submit" class="btn-main" id="dealBtn"><i class="fas fa-paper-plane"></i>Send Request</button>
+          <p class="form-err" id="dealErr" role="alert" hidden></p>
+          <button type="submit" class="btn-main" id="dealBtn"><i class="fas fa-paper-plane"
+              aria-hidden="true"></i>Send Request</button>
+          <p class="form-note">You pay the supermarket directly — Dili-Zone never takes payment online.</p>
         </form>
       </div>
     </div>
   </div>
 
   <!-- ════ STORE MODAL ════ -->
-  <div class="mov" id="storeModal">
+  <div class="mov" id="storeModal" role="dialog" aria-modal="true" aria-labelledby="sm-name">
     <div class="mbox">
-      <button class="mclose" onclick="closeStoreModal()"><i class="fas fa-times"></i></button>
+      <button type="button" class="mclose" aria-label="Close" onclick="closeStoreModal()"><i class="fas fa-times"
+          aria-hidden="true"></i></button>
 
       <!-- Store banner -->
-      <div class="sm-banner"><img id="sm-img" src="" alt="">
+      <div class="sm-banner"><img id="sm-img" alt="">
         <div class="sm-banner-grad"></div>
-        <div class="sm-rating-chip" id="sm-rating"><i class="fas fa-star"></i>4.8</div>
         <div class="sm-banner-info">
           <h2 id="sm-name"></h2>
           <div class="sm-meta">
-            <span><i class="fas fa-map-marker-alt" style="color:var(--gold)"></i><span id="sm-loc"></span></span>
-            <span><i class="fas fa-motorcycle" style="color:var(--green)"></i>Delivery available</span>
+            <span><i class="fas fa-map-marker-alt" style="color:var(--gold)" aria-hidden="true"></i><span
+                id="sm-loc"></span></span>
+            <span><i class="fas fa-motorcycle" style="color:var(--green)" aria-hidden="true"></i><span
+                id="sm-del"></span></span>
           </div>
         </div>
       </div>
 
       <!-- Tabs -->
       <div class="sm-tabs-wrap" id="smTabs">
-        <button class="sm-tab active" data-tab="all">🛒 All Items</button>
-        <button class="sm-tab" data-tab="new">🆕 New Arrivals</button>
-        <button class="sm-tab" data-tab="liked">❤️ Most Liked</button>
-        <button class="sm-tab" data-tab="ordered">🔥 Most Ordered</button>
-        <button class="sm-tab" data-tab="discount">🏷️ Discounts</button>
+        <button type="button" class="sm-tab active" data-tab="all">🛒 All Items</button>
+        <button type="button" class="sm-tab" data-tab="new">🆕 New Arrivals</button>
+        <button type="button" class="sm-tab" data-tab="liked">❤️ Popular</button>
+        <button type="button" class="sm-tab" data-tab="ordered">🔥 Everyday Picks</button>
+        <button type="button" class="sm-tab" data-tab="discount">🏷️ Discounts</button>
       </div>
 
       <!-- Single scroll column: products + cart below -->
@@ -3455,18 +2916,18 @@
               Your Cart
               <span class="cart-count-pill" id="cartBadge">0</span>
             </div>
-            <button class="btn-cart-clear" onclick="clearCart()"><i class="fas fa-trash-alt"
-                style="margin-right:5px"></i>Clear all</button>
+            <button type="button" class="btn-cart-clear" onclick="clearCart()"><i class="fas fa-trash-alt"
+                style="margin-right:5px" aria-hidden="true"></i>Clear all</button>
           </div>
           <div class="cart-rows" id="cartList"></div>
           <div class="cart-total-bar">
             <div class="ctb-left">
               <span>Order Total</span>
-              <span class="ctb-total" id="cartTotal">Rwf 0</span>
+              <span class="ctb-total" id="cartTotal">RWF 0</span>
             </div>
             <div class="ctb-right">
-              <button class="btn-checkout" id="checkoutBtn" onclick="openCheckout()">
-                <i class="fas fa-credit-card"></i>Proceed to Checkout
+              <button type="button" class="btn-checkout" id="checkoutBtn" onclick="openCheckout()">
+                <i class="fas fa-clipboard-check" aria-hidden="true"></i>Review &amp; Send Order
               </button>
             </div>
           </div>
@@ -3476,82 +2937,83 @@
   </div>
 
   <!-- ════ CHECKOUT MODAL ════ -->
-  <div class="mov" id="checkoutModal">
+  <div class="mov" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="co-sname">
     <div class="mbox">
-      <button class="mclose" onclick="closeModal('checkoutModal')"><i class="fas fa-times"></i></button>
+      <button type="button" class="mclose" aria-label="Close" onclick="closeModal('checkoutModal')"><i
+          class="fas fa-times" aria-hidden="true"></i></button>
 
       <!-- Store hero image -->
       <div class="co-hero">
-        <img id="co-img" src="" alt="">
+        <img id="co-img" alt="">
         <div class="co-hero-grad"></div>
         <div class="co-hero-info">
           <h3 id="co-sname"></h3>
-          <p><i class="fas fa-map-marker-alt" style="color:var(--gold)"></i><span id="co-loc"></span></p>
+          <p><i class="fas fa-map-marker-alt" style="color:var(--gold)" aria-hidden="true"></i><span id="co-loc"></span></p>
         </div>
       </div>
 
       <!-- Success screen -->
       <div class="ss" id="coSS">
-        <div class="ss-icon"><i class="fas fa-check"></i></div>
-        <h3>Order Placed! 🎉</h3>
-        <p>Your order has been submitted successfully. The supermarket team will confirm and arrange your delivery
-          shortly.</p>
+        <div class="ss-icon"><i class="fas fa-check" aria-hidden="true"></i></div>
+        <h3>Order request received</h3>
+        <p>We received your request — the supermarket will contact you by phone or WhatsApp to confirm your order.</p>
         <div class="ss-checks">
-          <div><i class="fas fa-check-circle"></i>Order confirmation sent to your email</div>
-          <div><i class="fas fa-check-circle"></i>Response expected within 1–2 hours</div>
-          <div><i class="fas fa-check-circle"></i>Payment collected upon delivery or pickup</div>
+          <div><i class="fas fa-check-circle" aria-hidden="true"></i>The store confirms prices, stock and delivery with you</div>
+          <div><i class="fas fa-check-circle" aria-hidden="true"></i>You pay the supermarket directly — nothing is paid online</div>
         </div>
-        <button class="btn-main" onclick="closeCheckoutSuccess()"><i class="fas fa-store"></i>Continue Shopping</button>
+        <button type="button" class="btn-main" onclick="closeCheckoutSuccess()"><i class="fas fa-store"
+            aria-hidden="true"></i>Continue Browsing</button>
       </div>
 
       <!-- Order form -->
       <div class="co-body" id="coFW">
         <!-- Adjustable cart summary -->
         <div class="co-summary">
-          <div class="co-sum-title"><i class="fas fa-receipt"></i>Order Summary — <span id="co-item-count">0</span>
+          <div class="co-sum-title"><i class="fas fa-receipt" aria-hidden="true"></i>Order Summary — <span
+              id="co-item-count">0</span>
             item(s)</div>
           <div id="coItems"></div>
-          <div class="co-total-row"><span>Grand Total</span><span class="co-total-val" id="coGrandTotal">Rwf 0</span>
+          <div class="co-total-row"><span>Grand Total</span><span class="co-total-val" id="coGrandTotal">RWF 0</span>
           </div>
         </div>
 
         <form id="checkoutForm" onsubmit="submitCheckout(event)">
           <!-- User details -->
           <div class="frow">
-            <div class="fg"><label>Full Name *</label><input type="text" name="customerName" required
-                placeholder="Jean Claude"></div>
-            <div class="fg"><label>Phone Number *</label><input type="tel" name="customerPhone" required
-                placeholder="078..."></div>
+            <div class="fg"><label for="co-name">Full Name *</label><input type="text" id="co-name"
+                name="customerName" required autocomplete="name" placeholder="Jean Claude"></div>
+            <div class="fg"><label for="co-phone">Phone / WhatsApp *</label><input type="tel" id="co-phone"
+                name="customerPhone" required inputmode="tel" autocomplete="tel" pattern="[+0-9 ]{9,16}"
+                maxlength="16" placeholder="078 000 0000"
+                title="Phone number, e.g. 078 000 0000 or +250 78 000 0000"></div>
           </div>
-          <div class="fg"><label>Email Address *</label><input type="email" name="customerEmail" required
-              placeholder="you&#64;example.com"></div>
-          <div class="fg"><label>Supermarket</label><input type="text" id="co-store-inp" name="supermarketName"
-              readonly></div>
-          <div class="fg"><label>Delivery Location *</label><input type="text" name="deliveryAddress" required
-              placeholder="e.g. Remera, KN 5 Rd, House 12"></div>
+          <div class="fg"><label for="co-email">Email (optional)</label><input type="email" id="co-email"
+              name="customerEmail" autocomplete="email" placeholder="you&#64;example.com"></div>
+          <div class="fg"><label for="co-store-inp">Supermarket</label><input type="text" id="co-store-inp"
+              name="supermarketName" readonly></div>
+          <div class="fg"><label for="co-addr">Delivery Location *</label><input type="text" id="co-addr"
+              name="deliveryAddress" required placeholder="e.g. Remera, KN 5 Rd, House 12"></div>
           <div class="frow">
             <div class="fg">
-              <label>Delivery Option *</label>
-              <select name="deliveryOption" required>
-                <option value="">Select…</option>
-                <option>🏠 Home Delivery</option>
-                <option>🏪 In-Store Pickup</option>
-                <option>📦 Schedule for Later</option>
+              <label for="co-del">Delivery Option *</label>
+              <select id="co-del" name="deliveryOption" required>
+                <option value="">Select...</option>
+                <option value="Home Delivery">🏠 Home Delivery (by the store)</option>
+                <option value="In-Store Pickup">🏪 In-Store Pickup</option>
               </select>
             </div>
             <div class="fg">
-              <label>Payment Method *</label>
-              <select name="paymentMethod" required>
-                <option value="">Select…</option>
-                <option>📱 Mobile Money (MoMo)</option>
-                <option>💵 Cash on Delivery</option>
-                <option>🏦 Bank Transfer</option>
-                <option>💳 Credit / Debit Card</option>
+              <label for="co-pay">Preferred Payment *</label>
+              <select id="co-pay" name="paymentMethod" required>
+                <option value="">Select...</option>
+                <option value="Mobile Money (MoMo)">📱 Mobile Money (MoMo)</option>
+                <option value="Cash">💵 Cash</option>
+                <option value="Bank Transfer">🏦 Bank Transfer</option>
               </select>
             </div>
           </div>
-          <div class="fg"><label>Special Notes</label><textarea name="specialNotes"
-              placeholder="Preferred delivery time, special packaging, allergies, or any other instructions…"></textarea>
+          <div class="fg"><label for="co-notes">Special Notes</label><textarea id="co-notes" name="specialNotes"
+              placeholder="Preferred delivery time, special packaging, allergies, or any other instructions..."></textarea>
           </div>
           <!-- Hidden fields -->
           <input type="hidden" name="page" value="Supermarkets-CartCheckout">
@@ -3559,147 +3021,65 @@
           <input type="hidden" name="cartTotal" id="co-total-h">
           <input type="hidden" name="storeName" id="co-store-h">
           <input type="hidden" name="dealDetails" id="co-deal-h">
-          <button type="submit" class="btn-main" id="coBtn"><i class="fas fa-paper-plane"></i>Confirm &amp; Place
-            Order</button>
-        </form>
-      </div>
-    </div>
-  </div>
-
-  <!-- VENDOR MODAL -->
-  <div id="vendorModal"
-    style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);backdrop-filter:blur(10px);z-index:9999;align-items:center;justify-content:center;padding:20px">
-    <div
-      style="background:#fff;border-radius:24px;max-width:560px;width:100%;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);position:relative;animation:vpop .4s cubic-bezier(.34,1.56,.64,1)">
-      <style>
-        @keyframes vpop {
-          from {
-            opacity: 0;
-            transform: scale(.92) translateY(18px)
-          }
-
-          to {
-            opacity: 1;
-            transform: none
-          }
-        }
-      </style>
-      <div style="background:linear-gradient(135deg,#0b1640,#10b981);padding:28px 32px 22px;color:#fff">
-        <button onclick="closeVendorModal()"
-          style="position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.2);border:none;cursor:pointer;color:#fff;font-size:15px;display:flex;align-items:center;justify-content:center"><i
-            class="fas fa-times"></i></button>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:800;margin-bottom:4px">🏭 Partner
-          With Us</h3>
-        <p style="font-size:.88rem;opacity:.75">Join Dili-Zone and reach thousands of customers.</p>
-      </div>
-      <div style="padding:24px 32px 28px;max-height:70vh;overflow-y:auto">
-        <div id="vSuccess" style="display:none;text-align:center;padding:20px 0">
-          <div style="font-size:52px;margin-bottom:12px">✅</div>
-          <h4 style="color:#0b1640;margin-bottom:8px">Application Received!</h4>
-          <p style="font-size:.88rem;color:#4a4a6a">Our team will contact you within 24–48 hours.</p><button
-            onclick="closeVendorModal()"
-            style="margin-top:16px;padding:12px 32px;background:#10b981;color:#fff;border:none;border-radius:50px;font-weight:700;cursor:pointer">Done</button>
-        </div>
-        <form id="vendorForm" onsubmit="submitVendor(event)">
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
-            <div><label
-                style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">First
-                Name</label><input type="text" name="vFirstName" required placeholder="Jean"
-                style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none">
-            </div>
-            <div><label
-                style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">Last
-                Name</label><input type="text" name="vLastName" required placeholder="Pierre"
-                style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none">
-            </div>
-          </div>
-          <div style="margin-bottom:12px"><label
-              style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">Business
-              Sector</label><select name="vSector" required
-              style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none">
-              <option value="">Select sector</option>
-              <option>Restaurants &amp; Bars</option>
-              <option>Hotels &amp; Accommodation</option>
-              <option>Supermarkets &amp; Grocery</option>
-              <option>Shops &amp; Retail</option>
-              <option>Services</option>
-              <option>Industries &amp; Manufacturing</option>
-              <option>Other</option>
-            </select></div>
-          <div style="margin-bottom:12px"><label
-              style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">Email</label><input
-              type="email" name="vEmail" required placeholder="yourname&#64;company.com"
-              style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none">
-          </div>
-          <div style="margin-bottom:12px"><label
-              style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">Phone
-              / WhatsApp</label><input type="tel" name="vPhone" required placeholder="078..."
-              style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none">
-          </div>
-          <div style="margin-bottom:12px"><label
-              style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">Business
-              Address</label><input type="text" name="vAddress" placeholder="e.g. Kiyovu, Kigali"
-              style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none">
-          </div>
-          <div style="margin-bottom:12px"><label
-              style="display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:#4a4a6a;margin-bottom:5px">Reason
-              of Interest</label><textarea name="vReason" rows="3" placeholder="Tell us about your business..."
-              style="width:100%;padding:11px 13px;border:1.5px solid #e8e6e2;border-radius:9px;font-size:14px;outline:none;resize:vertical"></textarea>
-          </div>
-          <button type="submit" id="vSubmitBtn"
-            style="width:100%;padding:14px;background:#10b981;color:#fff;border:none;border-radius:50px;font-weight:700;font-size:1rem;cursor:pointer;margin-top:6px">Submit
-            Application <i class="fas fa-arrow-right"></i></button>
+          <p class="form-err" id="coErr" role="alert" hidden></p>
+          <button type="submit" class="btn-main" id="coBtn"><i class="fas fa-paper-plane"
+              aria-hidden="true"></i>Send Order Request</button>
+          <p class="form-note">You pay the supermarket directly — Dili-Zone never takes payment online.</p>
         </form>
       </div>
     </div>
   </div>
 
   <script>
-    const SHEET_URL = 'https://script.google.com/macros/s/AKfycbx8VuBmrkDKAvPieeqXtB3Sk9ctbDGVt8HSxoBp9-03ui_V9MXoVuMZ96rlm7ytTdrb/exec';
-    document.getElementById('yr').textContent = new Date().getFullYear();
+    /* Demo data — replace with each supermarket's real offers.
+       Prices are whole RWF; the labels on the page are built from these numbers. */
+    const rwf = n => 'RWF ' + Number(n).toLocaleString('en-US');
+    const esc = s => (window.DZ && DZ.esc) ? DZ.esc(s) : String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-    /* ── ALL DEALS ── */
+    /* ── ALL DEALS ── (discount label is computed from price / oldPrice unless `offer` is set) */
     const ALL_DEALS = [
-      { id: 'd1', name: 'Assorted Fresh Local Fruits Basket (3kg)', store: 'Sawa Citi Supermarket', discount: '30% OFF', price: 'Rwf 8,500', oldPrice: 'Rwf 12,500', save: 'Save Rwf 4,000', timer: '12h:40m', img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&q=80', desc: 'Hand-picked local fruits — avocados, passion fruits, mangoes, bananas. Perfect for a family of 4.' },
-      { id: 'd2', name: 'Inyange Fresh Milk – Whole Carton (12×1L)', store: 'Simba Supermarket', discount: '15% OFF', price: 'Rwf 10,200', oldPrice: 'Rwf 12,000', save: 'Save Rwf 1,800', timer: '', img: 'https://images.unsplash.com/photo-1601332906325-10eb0a6ea230?w=600&q=80', desc: 'Premium Inyange whole pasteurized milk — full carton of 12×1L bottles, delivered chilled.' },
-      { id: 'd3', name: 'Freshly Baked Baguettes & Croissants', store: 'Woodlands Supermarket', discount: 'Buy 2 Get 1', price: 'Rwf 3,000', oldPrice: 'Rwf 4,500', save: 'Save Rwf 1,500', timer: '2h:15m', img: 'https://images.unsplash.com/photo-1550989460-0adf9ea622e2?w=600&q=80', desc: 'Baked fresh every morning. Buy 2 and get a 3rd absolutely free.' },
-      { id: 'd4', name: 'Ariel Laundry Detergent Powder (5kg)', store: 'Frulep Supermarket', discount: '20% OFF', price: 'Rwf 12,500', oldPrice: 'Rwf 15,600', save: 'Save Rwf 3,100', timer: '', img: 'https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?w=600&q=80', desc: 'Original Ariel 5kg. Works in all water temperatures, hand and machine washing.' },
-      { id: 'd5', name: 'Farm-Fresh Eggs Tray (30 eggs)', store: 'Simba Supermarket', discount: '18% OFF', price: 'Rwf 3,700', oldPrice: 'Rwf 4,500', save: 'Save Rwf 800', timer: '8h:00m', img: 'https://images.unsplash.com/photo-1518562180175-34a163b1a9a6?w=600&q=80', desc: 'Locally sourced farm-fresh eggs, collected daily. Tray of 30.' },
-      { id: 'd6', name: 'Imported Olive Oil Extra Virgin (750ml)', store: 'Sawa Citi Supermarket', discount: '17% OFF', price: 'Rwf 12,500', oldPrice: 'Rwf 15,000', save: 'Save Rwf 2,500', timer: '', img: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=600&q=80', desc: 'Cold-pressed extra virgin olive oil from Spain. Perfect for cooking and salads.' },
-      { id: 'd7', name: 'Premium Coffee Beans 250g', store: 'Woodlands Supermarket', discount: '12% OFF', price: 'Rwf 7,500', oldPrice: 'Rwf 8,500', save: 'Save Rwf 1,000', timer: '5h:30m', img: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&q=80', desc: 'Single-origin Rwandan coffee beans, medium roast. Rich and aromatic.' },
-      { id: 'd8', name: 'Greek Yogurt 500g (2-pack)', store: 'Sawa Citi Supermarket', discount: '25% OFF', price: 'Rwf 4,800', oldPrice: 'Rwf 6,400', save: 'Save Rwf 1,600', timer: '3h:45m', img: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80', desc: 'Creamy Greek-style yogurt, high protein. Ideal for breakfast and snacks.' },
+      { id: 'd1', cat: 'Fresh Produce', name: 'Assorted Fresh Local Fruits Basket (3kg)', store: 'Sawa Citi Supermarket', price: 8500, oldPrice: 12500, img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&q=80', desc: 'Hand-picked local fruits — avocados, passion fruits, mangoes, bananas. Perfect for a family of 4.' },
+      { id: 'd2', cat: 'Dairy & Eggs', name: 'Inyange Fresh Milk – Whole Carton (12×1L)', store: 'Simba Supermarket', price: 10200, oldPrice: 12000, img: 'https://images.unsplash.com/photo-1563636619-e9143da7973b?w=600&q=80', desc: 'Inyange whole pasteurized milk — full carton of 12×1L.' },
+      { id: 'd3', cat: 'Bakery', name: 'Freshly Baked Baguettes & Croissants', store: 'Woodlands Supermarket', offer: 'Buy 2 Get 1', price: 3000, oldPrice: 4500, img: 'https://images.unsplash.com/photo-1550989460-0adf9ea622e2?w=600&q=80', desc: 'Baked fresh every morning. Buy 2 and get a 3rd free.' },
+      { id: 'd4', cat: 'Household', name: 'Ariel Laundry Detergent Powder (5kg)', store: 'Woodlands Supermarket', price: 12500, oldPrice: 15600, img: 'https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?w=600&q=80', desc: 'Ariel 5kg washing powder, for hand and machine washing.' },
+      { id: 'd5', cat: 'Dairy & Eggs', name: 'Farm-Fresh Eggs Tray (30 eggs)', store: 'Simba Supermarket', price: 3700, oldPrice: 4500, img: 'https://images.unsplash.com/photo-1518562180175-34a163b1a9a6?w=600&q=80', desc: 'Locally sourced farm-fresh eggs. Tray of 30.' },
+      { id: 'd6', cat: 'Pantry', name: 'Imported Olive Oil Extra Virgin (750ml)', store: 'Sawa Citi Supermarket', price: 12500, oldPrice: 15000, img: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=600&q=80', desc: 'Extra virgin olive oil, 750ml bottle. For cooking and salads.' },
+      { id: 'd7', cat: 'Beverages', name: 'Premium Coffee Beans 250g', store: 'Woodlands Supermarket', price: 7500, oldPrice: 8500, img: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&q=80', desc: 'Rwandan coffee beans, medium roast.' },
+      { id: 'd8', cat: 'Dairy & Eggs', name: 'Greek Yogurt 500g (2-pack)', store: 'Sawa Citi Supermarket', price: 4800, oldPrice: 6400, img: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80', desc: 'Creamy Greek-style yogurt. Two 500g tubs.' },
     ];
+    const dealPct = d => Math.round((d.oldPrice - d.price) / d.oldPrice * 100);
+    const dealLabel = d => d.offer || (dealPct(d) + '% OFF');
 
     /* ── STORES ── */
     const STORES = {
       'Simba Supermarket': {
-        img: 'https://images.unsplash.com/photo-1534723452862-4c874018d66d?w=900&q=80', location: 'Gishushu, Kigali', rating: '4.8', products: [
+        img: 'https://images.unsplash.com/photo-1534723452862-4c874018d66d?w=900&q=80', location: 'Gishushu, Kigali', delivery: true, products: [
           { name: 'Organic Avocados (6pcs)', price: 1200, oldPrice: null, badge: 'new', tab: 'new', img: 'https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=400' },
           { name: 'Local Honey 500g', price: 4500, oldPrice: 5500, badge: 'discount', tab: 'discount', img: 'https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=400' },
           { name: 'Fresh Baguette', price: 800, oldPrice: null, badge: 'ordered', tab: 'ordered', img: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400' },
           { name: 'Premium Coffee Beans 250g', price: 8500, oldPrice: null, badge: 'liked', tab: 'liked', img: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400' },
-          { name: 'Farm-Fresh Eggs (Tray 30)', price: 3800, oldPrice: 4500, badge: 'discount', tab: 'discount', img: 'https://images.unsplash.com/photo-1518562180175-34a163b1a9a6?w=400' },
-          { name: 'Inyange Milk 1L', price: 950, oldPrice: null, badge: 'ordered', tab: 'ordered', img: 'https://images.unsplash.com/photo-1550583724-1255d1426639?w=400' },
+          { name: 'Farm-Fresh Eggs (Tray 30)', price: 3700, oldPrice: 4500, badge: 'discount', tab: 'discount', img: 'https://images.unsplash.com/photo-1518562180175-34a163b1a9a6?w=400' },
+          { name: 'Inyange Milk 1L', price: 1000, oldPrice: null, badge: 'ordered', tab: 'ordered', img: 'https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400' },
           { name: 'Basmati Rice 5kg', price: 9000, oldPrice: null, badge: 'liked', tab: 'liked', img: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400' },
           { name: 'Ariel Detergent 2kg', price: 6200, oldPrice: 7000, badge: 'discount', tab: 'discount', img: 'https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?w=400' },
         ]
       },
       'Sawa Citi Supermarket': {
-        img: 'https://images.unsplash.com/photo-1541334969287-202a0b16f2cc?w=900&q=80', location: 'Remera, Kigali', rating: '4.7', products: [
+        img: 'https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=900&q=80', location: 'Remera, Kigali', delivery: true, products: [
           { name: 'Greek Yogurt 500g', price: 3200, oldPrice: null, badge: 'new', tab: 'new', img: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400' },
           { name: 'Imported Olive Oil 750ml', price: 12500, oldPrice: 15000, badge: 'discount', tab: 'discount', img: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400' },
           { name: 'Basmati Rice 5kg', price: 9000, oldPrice: null, badge: 'ordered', tab: 'ordered', img: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400' },
-          { name: 'Fresh Strawberries 500g', price: 3500, oldPrice: 4500, badge: 'discount', tab: 'discount', img: 'https://images.unsplash.com/photo-1464960351845-d3ec242e6da2?w=400' },
+          { name: 'Fresh Strawberries 500g', price: 3500, oldPrice: 4500, badge: 'discount', tab: 'discount', img: 'https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=400' },
           { name: 'Freshly Baked Sourdough', price: 2200, oldPrice: null, badge: 'liked', tab: 'liked', img: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400' },
           { name: 'Tropical Juice 1L', price: 4800, oldPrice: null, badge: 'liked', tab: 'liked', img: 'https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=400' },
           { name: 'Assorted Fruits Basket 3kg', price: 8500, oldPrice: 12500, badge: 'discount', tab: 'discount', img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=400' },
         ]
       },
       'Woodlands Supermarket': {
-        img: 'https://images.unsplash.com/photo-1533900298318-6b8da08a523e?w=900&q=80', location: 'Nyarutarama, Kigali', rating: '4.5', products: [
+        img: 'https://images.unsplash.com/photo-1533900298318-6b8da08a523e?w=900&q=80', location: 'Nyarutarama, Kigali', delivery: false, products: [
           { name: 'Fresh Tomatoes 2kg', price: 1500, oldPrice: null, badge: 'new', tab: 'new', img: 'https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=400' },
           { name: 'Ariel Detergent 5kg', price: 12500, oldPrice: 15600, badge: 'discount', tab: 'discount', img: 'https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?w=400' },
-          { name: 'Whole Milk 1L', price: 1100, oldPrice: null, badge: 'ordered', tab: 'ordered', img: 'https://images.unsplash.com/photo-1550583724-1255d1426639?w=400' },
+          { name: 'Whole Milk 1L', price: 1100, oldPrice: null, badge: 'ordered', tab: 'ordered', img: 'https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400' },
           { name: 'Croissants 4pcs', price: 2800, oldPrice: null, badge: 'liked', tab: 'liked', img: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400' },
           { name: 'Coffee Beans 250g', price: 7500, oldPrice: 8500, badge: 'discount', tab: 'discount', img: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400' },
           { name: 'Fresh Baguettes (2pcs)', price: 1600, oldPrice: null, badge: 'ordered', tab: 'ordered', img: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400' },
@@ -3710,7 +3090,7 @@
     let cart = [], currentStore = '', activeTab = 'all';
 
     document.addEventListener('DOMContentLoaded', () => {
-      initScrollAnim(); initHamburger(); initBtt(); initCarousel(); initCategoryFilter(); initTabNav(); buildAllDealsGrid();
+      initStats(); initScrollAnim(); initBtt(); initCarousel(); initCategoryFilter(); initTabNav(); initActions(); buildAllDealsGrid();
       ['dealModal', 'storeModal', 'checkoutModal'].forEach(id => {
         document.getElementById(id).addEventListener('click', e => {
           if (e.target.id === id) { id === 'storeModal' ? closeStoreModal() : closeModal(id); }
@@ -3718,52 +3098,52 @@
       });
     });
 
-    /* ── HEADER SCROLL ── */
-    const header = document.getElementById('mainHeader');
-    window.addEventListener('scroll', () => {
-      header.classList.toggle('scrolled', window.scrollY > 40);
-    }, { passive: true });
+    /* ── STATS: every number on the page comes from the data above ── */
+    function initStats() {
+      const cards = [...document.querySelectorAll('.smarket-card')];
+      const catsOf = c => (c.dataset.categories || '').split(',').map(s => s.trim());
+      document.getElementById('statStores').textContent = cards.length;
+      document.getElementById('statDeals').textContent = ALL_DEALS.length;
+      const pcts = ALL_DEALS.filter(d => !d.offer).map(dealPct);
+      if (pcts.length) document.getElementById('statMax').textContent = 'Up to ' + Math.max(...pcts) + '%';
+      document.querySelectorAll('.grocery-cat').forEach(tile => {
+        const cat = tile.dataset.category;
+        const n = cat === 'all' ? cards.length : cards.filter(c => catsOf(c).includes(cat)).length;
+        tile.querySelector('.g-cat-count').textContent = n + (n === 1 ? ' store' : ' stores');
+      });
+    }
 
     /* ── SCROLL ANIM ── */
     function initScrollAnim() {
+      const els = document.querySelectorAll('.fu');
+      if (!('IntersectionObserver' in window)) { els.forEach(el => el.classList.add('on')); return; }
       const ob = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); ob.unobserve(e.target); } }), { threshold: .08, rootMargin: '0px 0px -40px 0px' });
-      document.querySelectorAll('.fu').forEach(el => ob.observe(el));
+      els.forEach(el => ob.observe(el));
     }
 
-    /* ── HAMBURGER ── */
-    function initHamburger() {
-      const toggle = document.getElementById('menuToggle');
-      const navWrapper = document.getElementById('navWrapper');
-      const overlay = document.getElementById('navOverlay');
-      const mobMenu = document.getElementById('mobMenu');
-      const mobOv = document.getElementById('mobOv');
-
-      if (!toggle) return;
-
-      const closeMenu = () => {
-        toggle.classList.remove('open');
-        if (navWrapper) navWrapper.classList.remove('open');
-        if (overlay) overlay.classList.remove('open');
-        if (mobMenu) mobMenu.classList.remove('open');
-        if (mobOv) mobOv.classList.remove('open');
-        document.body.style.overflow = '';
-      };
-
-      const toggleMenu = () => {
-        toggle.classList.toggle('open');
-        if (navWrapper) navWrapper.classList.toggle('open');
-        if (overlay) overlay.classList.toggle('open');
-        if (mobMenu) mobMenu.classList.toggle('open');
-        if (mobOv) mobOv.classList.toggle('open');
-        document.body.style.overflow = (navWrapper && navWrapper.classList.contains('open')) || (mobMenu && mobMenu.classList.contains('open')) ? 'hidden' : '';
-      };
-
-      toggle.addEventListener('click', toggleMenu);
-      if (overlay) overlay.addEventListener('click', closeMenu);
-      if (mobOv) mobOv.addEventListener('click', closeMenu);
-
-      document.querySelectorAll('.navbar a, .mob-menu a').forEach(a => {
-        a.addEventListener('click', closeMenu);
+    /* ── CLICK ACTIONS (data-attributes, so product names never break the markup) ── */
+    function initActions() {
+      document.addEventListener('click', e => {
+        const dealBtn = e.target.closest('[data-deal]');
+        if (dealBtn) { const d = ALL_DEALS.find(x => x.id === dealBtn.dataset.deal); if (d) openDealModal(d); return; }
+        const storeBtn = e.target.closest('[data-open-store]');
+        if (storeBtn) { openStoreModal(storeBtn.dataset.openStore); return; }
+        const dot = e.target.closest('[data-dot]');
+        if (dot) { goDot(Number(dot.dataset.dot)); return; }
+        const act = e.target.closest('[data-act]');
+        if (!act) return;
+        const name = act.dataset.name;
+        switch (act.dataset.act) {
+          case 'add': addToCart(name); break;
+          case 'card-minus': changeQtyCard(name, -1); break;
+          case 'card-plus': changeQtyCard(name, 1); break;
+          case 'cart-minus': cartQty(name, -1); break;
+          case 'cart-plus': cartQty(name, 1); break;
+          case 'cart-del': cartDel(name); break;
+          case 'co-minus': coQty(name, -1); break;
+          case 'co-plus': coQty(name, 1); break;
+          case 'co-del': coDel(name); break;
+        }
       });
     }
 
@@ -3781,46 +3161,51 @@
     function dealCardHTML(d) {
       return `<div class="deal-card">
     <div class="deal-img">
-      <span class="disc-badge">${d.discount}</span>
-      <img src="${d.img}" alt="${d.name}" loading="lazy">
-      ${d.timer ? `<div class="deal-timer"><i class="fas fa-clock"></i>${d.timer}</div>` : ''}
+      <span class="disc-badge">${esc(dealLabel(d))}</span>
+      <img src="${esc(d.img)}" alt="${esc(d.name)}" loading="lazy">
     </div>
     <div class="deal-body">
-      <div class="deal-store">${d.store}</div>
-      <div class="deal-name">${d.name}</div>
-      <div class="deal-price"><span class="price-new">${d.price}</span><span class="price-old">${d.oldPrice}</span></div>
-      <button class="btn-deal" onclick='openDealModal(${JSON.stringify(d)})'><i class="fas fa-shopping-cart"></i>Request Deal</button>
+      <div class="deal-store">${esc(d.store)}</div>
+      <div class="deal-name">${esc(d.name)}</div>
+      <div class="deal-price"><span class="price-new">${rwf(d.price)}</span><span class="price-old">${rwf(d.oldPrice)}</span></div>
+      <button type="button" class="btn-deal" data-deal="${esc(d.id)}"><i class="fas fa-shopping-cart" aria-hidden="true"></i>Request Deal</button>
     </div>
   </div>`;
     }
 
     function buildCarousel() {
-      document.getElementById('dealsTrack').innerHTML = ALL_DEALS.slice(0, 4).map(dealCardHTML).join('');
+      document.getElementById('dealsTrack').innerHTML = ALL_DEALS.map(dealCardHTML).join('');
       buildDots(); updateCarousel(); resetAuto();
     }
 
-    function buildAllDealsGrid() {
-      document.getElementById('allDealsGrid').innerHTML = ALL_DEALS.map(dealCardHTML).join('');
+    function buildAllDealsGrid(list, title) {
+      document.getElementById('allDealsGrid').innerHTML = (list || ALL_DEALS).map(dealCardHTML).join('');
+      document.getElementById('adpTitle').textContent = title || 'All Grocery Deals';
     }
 
+    function carMax() { return Math.max(0, ALL_DEALS.length - getCarVis()); }
     function updateCarousel() {
       requestAnimationFrame(() => {
         const track = document.getElementById('dealsTrack');
         const cards = track.querySelectorAll('.deal-card');
         if (!cards.length) return;
-        const vis = getCarVis(), max = Math.max(0, cards.length - vis);
+        const vis = getCarVis(), max = carMax();
         carIdx = Math.min(Math.max(carIdx, 0), max);
         track.style.transform = `translateX(-${carIdx * (cards[0].offsetWidth + 20)}px)`;
-        document.querySelectorAll('.cdot').forEach((d, i) => d.classList.toggle('on', i === Math.floor(carIdx / vis)));
+        const page = carIdx >= max ? Math.ceil(cards.length / vis) - 1 : Math.floor(carIdx / vis);
+        document.querySelectorAll('.cdot').forEach((d, i) => d.classList.toggle('on', i === page));
       });
     }
     function buildDots() {
-      const vis = getCarVis(), cards = document.getElementById('dealsTrack').querySelectorAll('.deal-card');
-      const pages = Math.ceil(cards.length / vis);
-      document.getElementById('carDots').innerHTML = Array.from({ length: pages }, (_, i) => `<div class="cdot${i === 0 ? ' on' : ''}" onclick="goDot(${i})"></div>`).join('');
+      const pages = Math.ceil(ALL_DEALS.length / getCarVis());
+      document.getElementById('carDots').innerHTML = Array.from({ length: pages }, (_, i) => `<div class="cdot${i === 0 ? ' on' : ''}" data-dot="${i}"></div>`).join('');
     }
     function goDot(i) { carIdx = i * getCarVis(); updateCarousel(); resetAuto(); }
-    function resetAuto() { clearInterval(carAutoT); carAutoT = setInterval(() => { carIdx++; updateCarousel(); }, 5000); }
+    function resetAuto() {
+      clearInterval(carAutoT);
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      carAutoT = setInterval(() => { carIdx = carIdx >= carMax() ? 0 : carIdx + 1; updateCarousel(); }, 5000);
+    }
     function initCarousel() {
       buildCarousel();
       document.getElementById('carPrev').addEventListener('click', () => { carIdx--; updateCarousel(); resetAuto(); });
@@ -3832,84 +3217,164 @@
     function toggleAllDeals() {
       const panel = document.getElementById('allDealsPanel'), btn = document.getElementById('viewAllBtn');
       const open = panel.classList.toggle('show');
-      btn.innerHTML = open ? 'Hide deals <i class="fas fa-chevron-up"></i>' : 'View all deals <i class="fas fa-arrow-right"></i>';
+      if (open) buildAllDealsGrid();
+      btn.innerHTML = open ? 'Hide deals <i class="fas fa-chevron-up" aria-hidden="true"></i>' : 'View all deals <i class="fas fa-arrow-right" aria-hidden="true"></i>';
       if (open) panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
-    /* ── CATEGORY FILTER ── */
-    function initCategoryFilter() {
-      document.querySelectorAll('.grocery-cat').forEach(cat => {
-        cat.addEventListener('click', () => {
-          document.querySelectorAll('.grocery-cat').forEach(c => c.classList.remove('active'));
-          cat.classList.add('active');
-          const sel = cat.dataset.category;
-          document.querySelectorAll('.smarket-card').forEach(card => {
-            const cats = card.dataset.categories || '';
-            card.style.display = (sel === 'all' || cats.split(',').map(s => s.trim()).includes(sel)) ? '' : 'none';
-          });
-          if (sel !== 'all') document.getElementById('storeDirectory').scrollIntoView({ behavior: 'smooth' });
-        });
+    /* ── FILTERING: one function for the aisle tiles and the hero search ── */
+    function filterStores(q, cat) {
+      let shown = 0;
+      document.querySelectorAll('.smarket-card').forEach(card => {
+        const store = STORES[card.dataset.store];
+        const text = (card.textContent + ' ' + (store ? store.products.map(p => p.name).join(' ') : '')).toLowerCase();
+        const cats = (card.dataset.categories || '').split(',').map(s => s.trim());
+        const show = (!cat || cats.includes(cat)) && (!q || text.includes(q));
+        card.style.display = show ? '' : 'none';
+        if (show) shown++;
+      });
+      return shown;
+    }
+    function markCategory(cat) {
+      document.querySelectorAll('.grocery-cat').forEach(c => {
+        const on = c.dataset.category === (cat || 'all');
+        c.classList.toggle('active', on);
+        c.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
     }
 
-    /* ── HERO SEARCH ── */
+    function initCategoryFilter() {
+      document.querySelectorAll('.grocery-cat').forEach(tile => {
+        tile.setAttribute('role', 'button');
+        tile.setAttribute('tabindex', '0');
+        tile.setAttribute('aria-pressed', tile.classList.contains('active') ? 'true' : 'false');
+        const pick = () => {
+          const sel = tile.dataset.category === 'all' ? '' : tile.dataset.category;
+          markCategory(sel);
+          filterStores('', sel);
+          const catSel = document.getElementById('catSel');
+          catSel.value = [...catSel.options].some(o => o.value === sel) ? sel : '';
+          if (sel) document.getElementById('storeDirectory').scrollIntoView({ behavior: 'smooth' });
+        };
+        tile.addEventListener('click', pick);
+        tile.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+      });
+    }
+
+    /* ── HERO SEARCH: looks through deals, stores and store products ── */
     function doSearch() {
-      const q = (document.getElementById('heroSrc').value || '').trim().toLowerCase();
-      if (!q) { document.getElementById('dealsSection').scrollIntoView({ behavior: 'smooth' }); return; }
-      const cards = document.querySelectorAll('.smarket-card');
-      let found = 0;
-      cards.forEach(c => { const show = c.innerText.toLowerCase().includes(q); c.style.display = show ? '' : 'none'; if (show) found++; });
-      if (!found) cards.forEach(c => c.style.display = '');
-      document.getElementById('storeDirectory').scrollIntoView({ behavior: 'smooth' });
+      const raw = (document.getElementById('heroSrc').value || '').trim();
+      const q = raw.toLowerCase();
+      const cat = document.getElementById('catSel').value;
+      const panel = document.getElementById('allDealsPanel');
+      if (!q && !cat) {
+        filterStores('', ''); markCategory('');
+        document.getElementById('dealsSection').scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
+      const deals = ALL_DEALS.filter(d => (!cat || d.cat === cat) && (!q || (d.name + ' ' + d.store + ' ' + d.desc + ' ' + d.cat).toLowerCase().includes(q)));
+      const stores = filterStores(q, cat);
+      if (!deals.length && !stores) {
+        filterStores('', ''); markCategory('');
+        if (window.DZ) DZ.toast('No deals or stores match your search yet — showing everything.');
+        document.getElementById('storeDirectory').scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
+      if (!stores) filterStores('', '');
+      markCategory(stores ? cat : '');
+      if (deals.length) {
+        buildAllDealsGrid(deals, deals.length + (deals.length === 1 ? ' deal' : ' deals') + ' for “' + (raw || cat) + '”');
+        panel.classList.add('show');
+        document.getElementById('viewAllBtn').innerHTML = 'Hide deals <i class="fas fa-chevron-up" aria-hidden="true"></i>';
+        panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      } else {
+        document.getElementById('storeDirectory').scrollIntoView({ behavior: 'smooth' });
+      }
     }
     document.getElementById('heroSrc').addEventListener('keydown', e => { if (e.key === 'Enter') doSearch(); });
 
     /* ── MODAL HELPERS ── */
     function openModal(id) { document.getElementById(id).classList.add('open'); document.body.style.overflow = 'hidden'; }
-    function closeModal(id) { document.getElementById(id).classList.remove('open'); document.body.style.overflow = ''; }
+    /* closeModal() with no id (Escape key, via the shared script) closes the top-most open modal */
+    function closeModal(id) {
+      if (!id) {
+        const top = ['checkoutModal', 'dealModal', 'storeModal'].find(m => document.getElementById(m).classList.contains('open'));
+        if (!top) return;
+        if (top === 'storeModal') { closeStoreModal(); return; }
+        id = top;
+      }
+      document.getElementById(id).classList.remove('open');
+      /* keep the page locked while another modal is still open underneath */
+      if (!document.querySelector('.mov.open, .dz-modal.open')) document.body.style.overflow = '';
+    }
+    function showFormError(id, show) {
+      const el = document.getElementById(id);
+      el.textContent = 'We could not send this — please check your internet connection and try again, or message us on WhatsApp.';
+      el.hidden = !show;
+      if (show && window.DZ) DZ.toast('Not sent — please check your connection and try again.', true);
+    }
+    function sendToSheet(fields) {
+      return (window.DZ && DZ.send) ? DZ.send(fields) : Promise.reject(new Error('unavailable'));
+    }
 
     /* ── DEAL MODAL ── */
     function openDealModal(d) {
-      document.getElementById('ddm-img').src = d.img;
-      document.getElementById('ddm-disc').textContent = d.discount;
+      const img = document.getElementById('ddm-img');
+      img.src = d.img; img.alt = d.name;
+      document.getElementById('ddm-disc').textContent = dealLabel(d);
       document.getElementById('ddm-store-chip').textContent = d.store;
       document.getElementById('ddm-title').textContent = d.name;
-      document.getElementById('ddm-pnew').textContent = d.price;
-      document.getElementById('ddm-pold').textContent = d.oldPrice;
-      document.getElementById('ddm-save').textContent = d.save || '';
+      document.getElementById('ddm-pnew').textContent = rwf(d.price);
+      document.getElementById('ddm-pold').textContent = rwf(d.oldPrice);
+      document.getElementById('ddm-save').textContent = 'Save ' + rwf(d.oldPrice - d.price);
       document.getElementById('ddm-desc').textContent = d.desc || '';
-      document.getElementById('ddm-store-input').value = d.store;
-      document.getElementById('ddm-item-h').value = d.name;
-      document.getElementById('ddm-disc-h').value = d.discount;
       document.getElementById('dealSS').classList.remove('show');
       document.getElementById('dealFW').style.display = '';
+      document.getElementById('dealErr').hidden = true;
       document.getElementById('dealForm').reset();
       document.getElementById('ddm-store-input').value = d.store;
-      document.getElementById('ddm-item-h').value = d.name;
-      document.getElementById('ddm-disc-h').value = d.discount;
+      document.getElementById('ddm-item-h').value = d.name + ' — ' + rwf(d.price) + ' (was ' + rwf(d.oldPrice) + ')';
+      document.getElementById('ddm-disc-h').value = dealLabel(d);
       openModal('dealModal');
     }
-    async function submitDeal(e) {
+    function submitDeal(e) {
       e.preventDefault();
-      const btn = document.getElementById('dealBtn'); btn.disabled = true; btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending…';
-      const p = new URLSearchParams(new FormData(e.target)); 
-      p.set('timestamp', new Date().toLocaleString());
-      p.set('companyName', document.getElementById('ddm-store-input').value);
-      try {
-        await fetch(SHEET_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: p.toString() });
-        document.getElementById('dealFW').style.display = 'none'; document.getElementById('dealSS').classList.add('show');
-      } catch { alert('Failed. Please try again.'); }
-      finally { btn.disabled = false; btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Request'; }
+      const fd = new FormData(e.target);
+      const btn = document.getElementById('dealBtn');
+      btn.disabled = true; btn.innerHTML = '<i class="fas fa-spinner fa-spin" aria-hidden="true"></i> Sending...';
+      showFormError('dealErr', false);
+      sendToSheet({
+        page: 'Supermarkets-DealRequest',
+        customerName: fd.get('customerName') || '',
+        customerPhone: "'" + (fd.get('customerPhone') || ''),
+        customerEmail: fd.get('customerEmail') || '',
+        supermarketName: fd.get('supermarketName') || '',
+        companyName: fd.get('supermarketName') || '',
+        dealItem: fd.get('dealItem') || '',
+        dealDiscount: fd.get('dealDiscount') || '',
+        deliveryAddress: fd.get('deliveryAddress') || '',
+        deliveryOption: fd.get('deliveryOption') || '',
+        paymentMethod: fd.get('paymentMethod') || '',
+        specialNotes: fd.get('specialNotes') || ''
+      }).then(() => {
+        document.getElementById('dealFW').style.display = 'none';
+        document.getElementById('dealSS').classList.add('show');
+      }).catch(() => {
+        showFormError('dealErr', true);
+      }).finally(() => {
+        btn.disabled = false; btn.innerHTML = '<i class="fas fa-paper-plane" aria-hidden="true"></i>Send Request';
+      });
     }
 
     /* ── STORE MODAL ── */
     function openStoreModal(storeName) {
       const store = STORES[storeName]; if (!store) return;
       currentStore = storeName; cart = []; activeTab = 'all';
-      document.getElementById('sm-img').src = store.img;
+      const smImg = document.getElementById('sm-img');
+      smImg.src = store.img; smImg.alt = storeName;
       document.getElementById('sm-name').textContent = storeName;
       document.getElementById('sm-loc').textContent = store.location;
-      document.getElementById('sm-rating').innerHTML = `<i class="fas fa-star"></i>${store.rating}`;
+      document.getElementById('sm-del').textContent = store.delivery ? 'Delivery available' : 'In-store pickup';
       document.querySelectorAll('.sm-tab').forEach(t => t.classList.toggle('active', t.dataset.tab === 'all'));
       renderProducts(store.products, 'all');
       renderCartSection();
@@ -3935,28 +3400,29 @@
         return;
       }
       const bc = { new: 'bt-new', liked: 'bt-liked', ordered: 'bt-ordered', discount: 'bt-discount' };
+      const bl = { new: 'New', liked: 'Popular', ordered: 'Everyday', discount: 'Deal' };
       grid.innerHTML = filtered.map(p => {
         const item = cart.find(c => c.name === p.name);
         const qty = item ? item.qty : 0;
-        const k = safeKey(p.name);
+        const k = safeKey(p.name), n = esc(p.name);
         return `<div class="prod-card">
       <div class="prod-img-wrap">
-        <img src="${p.img}" alt="${p.name}" loading="lazy">
-        <span class="prod-badge ${bc[p.badge] || 'bt-new'}">${p.badge}</span>
+        <img src="${esc(p.img)}" alt="${n}" loading="lazy">
+        <span class="prod-badge ${bc[p.badge] || 'bt-new'}">${bl[p.badge] || 'New'}</span>
       </div>
       <div class="prod-body">
-        <div class="prod-name">${p.name}</div>
+        <div class="prod-name">${n}</div>
         <div class="prod-prices">
-          <span class="pp-new">Rwf ${p.price.toLocaleString()}</span>
-          ${p.oldPrice ? `<span class="pp-old">Rwf ${p.oldPrice.toLocaleString()}</span>` : ''}
+          <span class="pp-new">${rwf(p.price)}</span>
+          ${p.oldPrice ? `<span class="pp-old">${rwf(p.oldPrice)}</span>` : ''}
         </div>
-        <button class="btn-atc" id="atc-${k}" onclick='addToCart(${JSON.stringify(p.name)},${p.price},${JSON.stringify(p.img || '')})' style="${qty > 0 ? 'display:none' : ''}">
-          <i class="fas fa-plus"></i> Add to Cart
+        <button type="button" class="btn-atc" id="atc-${k}" data-act="add" data-name="${n}" style="${qty > 0 ? 'display:none' : ''}">
+          <i class="fas fa-plus" aria-hidden="true"></i> Add to Cart
         </button>
         <div class="pqc ${qty > 0 ? 'show' : ''}" id="pqc-${k}">
-          <button class="pqb" onclick='changeQtyCard(${JSON.stringify(p.name)},-1)'>−</button>
+          <button type="button" class="pqb" data-act="card-minus" data-name="${n}" aria-label="Remove one ${n}">−</button>
           <span class="pqn" id="pqn-${k}">${qty}</span>
-          <button class="pqb" onclick='changeQtyCard(${JSON.stringify(p.name)},1)'>+</button>
+          <button type="button" class="pqb" data-act="card-plus" data-name="${n}" aria-label="Add one more ${n}">+</button>
         </div>
       </div>
     </div>`;
@@ -3974,9 +3440,12 @@
       if (pqn) pqn.textContent = qty;
     }
 
-    function addToCart(name, price, img) {
+    function addToCart(name) {
+      const store = STORES[currentStore];
+      const p = store && store.products.find(x => x.name === name);
+      if (!p) return;
       const ex = cart.find(i => i.name === name);
-      if (ex) { ex.qty++; } else { cart.push({ name, price, qty: 1, img }); }
+      if (ex) { ex.qty++; } else { cart.push({ name: p.name, price: p.price, qty: 1, img: p.img || '' }); }
       updateCard(name);
       renderCartSection();
       /* Scroll cart into view smoothly */
@@ -4015,33 +3484,38 @@
       const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
       const count = cart.reduce((s, i) => s + i.qty, 0);
       document.getElementById('cartBadge').textContent = count;
-      document.getElementById('cartTotal').textContent = `Rwf ${total.toLocaleString()}`;
+      document.getElementById('cartTotal').textContent = rwf(total);
 
       if (!cart.length) { cs.classList.remove('show'); return; }
       cs.classList.add('show');
 
-      document.getElementById('cartList').innerHTML = cart.map(i => `
+      document.getElementById('cartList').innerHTML = cart.map(i => {
+        const n = esc(i.name);
+        return `
     <div class="cir">
-      <img class="cir-img" src="${i.img || ''}" alt="${i.name}" onerror="this.style.display='none'">
+      <img class="cir-img" src="${esc(i.img)}" alt="" loading="lazy">
       <div class="cir-info">
-        <div class="cir-name">${i.name}</div>
-        <div class="cir-unit">Rwf ${i.price.toLocaleString()} each</div>
+        <div class="cir-name">${n}</div>
+        <div class="cir-unit">${rwf(i.price)} each</div>
       </div>
       <div class="cir-qty">
-        <button class="cibtn" onclick='cartQty(${JSON.stringify(i.name)},-1)'>−</button>
+        <button type="button" class="cibtn" data-act="cart-minus" data-name="${n}" aria-label="Remove one ${n}">−</button>
         <span class="ciq">${i.qty}</span>
-        <button class="cibtn" onclick='cartQty(${JSON.stringify(i.name)},1)'>+</button>
+        <button type="button" class="cibtn" data-act="cart-plus" data-name="${n}" aria-label="Add one more ${n}">+</button>
       </div>
-      <div class="cip">Rwf ${(i.price * i.qty).toLocaleString()}</div>
-      <button class="cidel" title="Remove" onclick='cartDel(${JSON.stringify(i.name)})'><i class="fas fa-times"></i></button>
-    </div>`).join('');
+      <div class="cip">${rwf(i.price * i.qty)}</div>
+      <button type="button" class="cidel" data-act="cart-del" data-name="${n}" aria-label="Remove ${n} from cart"><i class="fas fa-times" aria-hidden="true"></i></button>
+    </div>`;
+      }).join('');
     }
 
     /* ── CHECKOUT ── */
     function openCheckout() {
       if (!cart.length) return;
       const store = STORES[currentStore];
-      document.getElementById('co-img').src = store ? store.img : '';
+      const coImg = document.getElementById('co-img');
+      if (store) { coImg.src = store.img; coImg.alt = currentStore; }
+      document.getElementById('coErr').hidden = true;
       document.getElementById('co-sname').textContent = currentStore;
       document.getElementById('co-loc').textContent = store ? store.location : '';
       document.getElementById('co-store-inp').value = currentStore;
@@ -4058,73 +3532,88 @@
     function syncCoCart() {
       const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
       const count = cart.reduce((s, i) => s + i.qty, 0);
-      document.getElementById('coGrandTotal').textContent = `Rwf ${total.toLocaleString()}`;
+      document.getElementById('coGrandTotal').textContent = rwf(total);
       document.getElementById('co-item-count').textContent = count;
-      document.getElementById('co-cart-h').value = cart.map(i => `${i.name} x${i.qty} = Rwf ${(i.price * i.qty).toLocaleString()}`).join(' | ');
-      document.getElementById('co-total-h').value = `Rwf ${total.toLocaleString()}`;
+      document.getElementById('co-cart-h').value = cart.map(i => `${i.name} x${i.qty} = ${rwf(i.price * i.qty)}`).join(' | ');
+      document.getElementById('co-total-h').value = rwf(total);
       /* Deal details = items with discounts */
       const deals = cart.filter(i => STORES[currentStore] && STORES[currentStore].products.find(p => p.name === i.name && p.oldPrice));
-      document.getElementById('co-deal-h').value = deals.length ? deals.map(i => { const p = STORES[currentStore].products.find(x => x.name === i.name); return `${i.name}: Rwf ${p.price} (was Rwf ${p.oldPrice})`; }).join(' | ') : 'No specific deals';
-      document.getElementById('coItems').innerHTML = cart.map(i => `
+      document.getElementById('co-deal-h').value = deals.length ? deals.map(i => { const p = STORES[currentStore].products.find(x => x.name === i.name); return `${i.name}: ${rwf(p.price)} (was ${rwf(p.oldPrice)})`; }).join(' | ') : 'No specific deals';
+      document.getElementById('coItems').innerHTML = cart.map(i => {
+        const n = esc(i.name);
+        return `
     <div class="co-row">
-      <img class="co-rimg" src="${i.img || ''}" alt="${i.name}" onerror="this.style.display='none'">
-      <div class="co-rname">${i.name}</div>
+      <img class="co-rimg" src="${esc(i.img)}" alt="" loading="lazy">
+      <div class="co-rname">${n}</div>
       <div class="co-rqty">
-        <button class="cqbtn" onclick='coQty(${JSON.stringify(i.name)},-1)'>−</button>
+        <button type="button" class="cqbtn" data-act="co-minus" data-name="${n}" aria-label="Remove one ${n}">−</button>
         <span class="cqnum">${i.qty}</span>
-        <button class="cqbtn" onclick='coQty(${JSON.stringify(i.name)},1)'>+</button>
+        <button type="button" class="cqbtn" data-act="co-plus" data-name="${n}" aria-label="Add one more ${n}">+</button>
       </div>
-      <div class="co-rprice">Rwf ${(i.price * i.qty).toLocaleString()}</div>
-      <button class="co-rdel" onclick='coDel(${JSON.stringify(i.name)})'><i class="fas fa-times"></i></button>
-    </div>`).join('');
+      <div class="co-rprice">${rwf(i.price * i.qty)}</div>
+      <button type="button" class="co-rdel" data-act="co-del" data-name="${n}" aria-label="Remove ${n} from order"><i class="fas fa-times" aria-hidden="true"></i></button>
+    </div>`;
+      }).join('');
     }
 
     function coQty(name, d) {
       const item = cart.find(i => i.name === name); if (!item) return;
       item.qty += d; if (item.qty <= 0) cart = cart.filter(i => i.name !== name);
-      if (!cart.length) { closeModal('checkoutModal'); renderCartSection(); return; }
-      syncCoCart(); renderCartSection(); updateCard(name);
+      updateCard(name); renderCartSection();
+      if (!cart.length) { closeModal('checkoutModal'); return; }
+      syncCoCart();
     }
     function coDel(name) {
       cart = cart.filter(i => i.name !== name);
-      if (!cart.length) { closeModal('checkoutModal'); renderCartSection(); return; }
-      syncCoCart(); renderCartSection(); updateCard(name);
+      updateCard(name); renderCartSection();
+      if (!cart.length) { closeModal('checkoutModal'); return; }
+      syncCoCart();
     }
 
-    async function submitCheckout(e) {
+    function submitCheckout(e) {
       e.preventDefault();
+      if (!cart.length) return;
+      syncCoCart();
+      const fd = new FormData(e.target);
       const btn = document.getElementById('coBtn');
-      btn.disabled = true; btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Placing Order…';
-      const p = new URLSearchParams(new FormData(e.target));
-      p.set('timestamp', new Date().toLocaleString());
-      p.set('companyName', document.getElementById('co-store-inp').value);
-      try {
-        await fetch(SHEET_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: p.toString() });
+      const note = (fd.get('specialNotes') || '').trim();
+      const total = fd.get('cartTotal') || '';
+      btn.disabled = true; btn.innerHTML = '<i class="fas fa-spinner fa-spin" aria-hidden="true"></i> Sending...';
+      showFormError('coErr', false);
+      sendToSheet({
+        page: 'Supermarkets-CartCheckout',
+        customerName: fd.get('customerName') || '',
+        customerPhone: "'" + (fd.get('customerPhone') || ''),
+        customerEmail: fd.get('customerEmail') || '',
+        supermarketName: fd.get('supermarketName') || '',
+        companyName: fd.get('supermarketName') || '',
+        storeName: fd.get('storeName') || '',
+        cartItems: fd.get('cartItems') || '',
+        cartTotal: total,
+        dealDetails: fd.get('dealDetails') || '',
+        deliveryAddress: fd.get('deliveryAddress') || '',
+        deliveryOption: fd.get('deliveryOption') || '',
+        paymentMethod: fd.get('paymentMethod') || '',
+        /* the sheet has no "total" column, so the total always travels with the note */
+        specialNotes: 'Total: ' + total + (note ? ' | Note: ' + note : '')
+      }).then(() => {
         document.getElementById('coFW').style.display = 'none';
         document.getElementById('coSS').classList.add('show');
         cart = [];
         renderCartSection();
-      } catch { alert('Failed to place order. Please try again.'); }
-      finally { btn.disabled = false; btn.innerHTML = '<i class="fas fa-paper-plane"></i> Confirm &amp; Place Order'; }
+        /* reset the steppers in the store behind this modal */
+        const s = STORES[currentStore];
+        if (s) renderProducts(s.products, activeTab);
+      }).catch(() => {
+        showFormError('coErr', true);
+      }).finally(() => {
+        btn.disabled = false; btn.innerHTML = '<i class="fas fa-paper-plane" aria-hidden="true"></i>Send Order Request';
+      });
     }
 
     function closeCheckoutSuccess() { closeModal('checkoutModal'); closeStoreModal(); }
-
-    /* ── VENDOR ── */
-    function openVendorModal() { document.getElementById('vendorModal').style.display = 'flex'; document.getElementById('vSuccess').style.display = 'none'; document.getElementById('vendorForm').style.display = ''; document.getElementById('vendorForm').reset(); document.body.style.overflow = 'hidden'; }
-    function closeVendorModal() { document.getElementById('vendorModal').style.display = 'none'; document.body.style.overflow = ''; }
-    document.getElementById('vendorModal').addEventListener('click', e => { if (e.target === document.getElementById('vendorModal')) closeVendorModal(); });
-    async function submitVendor(e) {
-      e.preventDefault(); const btn = document.getElementById('vSubmitBtn'); btn.textContent = 'Submitting…'; btn.disabled = true;
-      const fd = new FormData(e.target);
-      const p = new URLSearchParams({ page: 'VendorApplication', timestamp: new Date().toLocaleString(), firstName: fd.get('vFirstName'), lastName: fd.get('vLastName'), sector: fd.get('vSector'), email: fd.get('vEmail'), phone: "'" + fd.get('vPhone'), address: fd.get('vAddress'), reason: fd.get('vReason') });
-      try {
-        await fetch(SHEET_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: p.toString() });
-        document.getElementById('vSuccess').style.display = 'block'; e.target.style.display = 'none';
-      } catch { alert('Error. Please try again.'); }
-      finally { btn.textContent = 'Submit Application'; btn.disabled = false; }
-    }
   </script>
+  <script src="js/dz-core.js" defer></script>
 </body>
 
 </html>
